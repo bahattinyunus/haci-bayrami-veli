@@ -21,6 +21,8 @@ DATASET_FILES = {
     "dusunurler": "dusunurler-matrisi.json",
     "secere": "secere-graf.json",
     "siirler": "siirler.json",
+    "kavramlar": "kavramlar-sozlugu.json",
+    "mekanlar": "mekanlar-haritasi.json",
 }
 
 

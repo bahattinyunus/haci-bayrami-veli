@@ -309,7 +309,8 @@ haci-bayrami-veli/
 ├── .gitignore                                  # Geçici dosya ve önbellek dışlamaları
 ├── .github/
 │   └── workflows/
-│       └── validate.yml                        # Otomatik şema, bağlantı ve paket doğrulama CI
+│       ├── validate.yml                        # Otomatik şema, bağlantı, test ve paket doğrulama CI
+│       └── pages.yml                           # GitHub Pages otomatik site yayını
 ├── docs/
 │   ├── 01-biyografi-ve-donem.md                # 1352–1430 kronoloji ve siyasi arka plan
 │   ├── 02-1402-krizi-ve-bedreddin-mukayesesi.md# Fetret Devri kriz sosyolojisi
@@ -317,7 +318,9 @@ haci-bayrami-veli/
 │   ├── 04-iktisat-ahi-ahlaki-ve-sof.md         # Ankara tiftik ekonomisi, burçak imecesi, vakıf
 │   ├── 05-mekan-diyalektigi-augustus-camii.md  # Mimari, epigrafi ve şehir hafızası
 │   ├── 06-halifeler-ve-kultur-ekosistemi.md    # Akşemseddin, Yazıcıoğlu, Eşrefoğlu, Şeyhî
-│   └── 07-epistemik-metodoloji.md              # T1–T4 kaynak katmanlama ilkeleri
+│   ├── 07-epistemik-metodoloji.md              # T1–T4 kaynak katmanlama ilkeleri
+│   ├── 08-kavramlar-ve-istilahlar-sozlugu.md   # Tasavvufî, iktisadî ve epistemolojik kavramlar
+│   └── 09-cografi-ag-ve-mekan-haritasi.md      # Ankara–Marmara–Balkanlar tarihsel coğrafya ağı
 ├── aydinlar-ve-okumalar/
 │   ├── 01-klasik-osmanli-tanikliklari.md       # Âşıkpaşazâde, Taşköprîzâde, Evliya, Sarı Abdullah
 │   ├── 02-cumhuriyet-aydinlari.md              # Tanpınar, Köprülü, Gölpınarlı, Topçu, Karakoç
@@ -332,20 +335,26 @@ haci-bayrami-veli/
 │   ├── kronoloji.json                          # Yapılandırılmış zaman çizelgesi verisi
 │   ├── dusunurler-matrisi.json                 # Aydın ve araştırmacı görüşleri indeksi
 │   ├── secere-graf.json                        # Halife ve kol ilişkileri (graf görselleştirme için)
-│   └── siirler.json                            # Yapılandırılmış şiir, sözlükçe ve şerh külliyatı
+│   ├── siirler.json                            # Yapılandırılmış şiir, sözlükçe ve şerh külliyatı
+│   ├── kavramlar-sozlugu.json                  # Kavramlar, etimoloji ve çapraz referans sözlüğü
+│   └── mekanlar-haritasi.json                  # Tarihsel merkezler, koordinatlar ve güzergâh ağı
 ├── schemas/
 │   ├── entry-metadata.schema.json              # Kanonik madde ve kaynak doğrulama şeması
 │   ├── kronoloji.schema.json                   # Kronoloji veri kümesi şeması
 │   ├── dusunurler-matrisi.schema.json          # Düşünürler matrisi veri kümesi şeması
 │   ├── secere-graf.schema.json                 # Bayramiyye şecere grafiği şeması
-│   └── siirler.schema.json                     # Şiir külliyatı veri kümesi şeması
+│   ├── siirler.schema.json                     # Şiir külliyatı veri kümesi şeması
+│   ├── kavramlar-sozlugu.schema.json           # Kavramlar sözlüğü veri kümesi şeması
+│   └── mekanlar-haritasi.schema.json           # Tarihsel coğrafya ağı veri kümesi şeması
 ├── scripts/
 │   ├── build_site_data.py                      # data/*.json -> site/data-bundle.js üretici
-│   └── validate_archive.py                     # Şema, bağlantı, çapa ve bütünlük doğrulayıcı
+│   └── validate_archive.py                     # Şema, çapraz referans, bağlantı ve paket doğrulayıcı
+├── tests/
+│   └── test_archive.py                         # Standart kütüphane tabanlı birim testleri
 └── site/
-    ├── index.html                              # İnteraktif araştırma arşivi arayüzü
-    ├── styles.css                              # Okuma odaklı, koyu/açık tema destekli stil
-    ├── app.js                                  # Kronoloji, düşünür, şecere ve şiir modülleri
+    ├── index.html                              # 6 modüllü interaktif araştırma arşivi arayüzü
+    ├── styles.css                              # Okuma odaklı, koyu/açık tema ve yazdırma destekli stil
+    ├── app.js                                  # Küresel arama, hash yönlendirme, harita, graf, atıf
     └── data-bundle.js                          # Otomatik üretilen veri paketi (elle düzenlenmez)
 ```
 
@@ -360,6 +369,8 @@ haci-bayrami-veli/
 | | [05-mekan-diyalektigi-augustus-camii.md](docs/05-mekan-diyalektigi-augustus-camii.md) | Ulus katmanlaşması, *Monumentum Ancyranum* ve Ankara Sentezi |
 | | [06-halifeler-ve-kultur-ekosistemi.md](docs/06-halifeler-ve-kultur-ekosistemi.md) | Akşemseddin, Ömer Sikkînî, Yazıcıoğlu kardeşler, Eşrefoğlu, Şeyhî |
 | | [07-epistemik-metodoloji.md](docs/07-epistemik-metodoloji.md) | T1–T4 doğrulama protokolü, menkıbe okuma ilkeleri ve şema eşlemesi |
+| | [08-kavramlar-ve-istilahlar-sozlugu.md](docs/08-kavramlar-ve-istilahlar-sozlugu.md) | Tasavvufî, iktisadî, siyasî ve epistemolojik kavramlar sözlüğü |
+| | [09-cografi-ag-ve-mekan-haritasi.md](docs/09-cografi-ag-ve-mekan-haritasi.md) | Solfasol–Ankara–Kayseri–Bursa–Edirne–İstanbul–Balkanlar coğrafi ağı |
 | **Aydınlar ve Okumalar** | [01-klasik-osmanli-tanikliklari.md](aydinlar-ve-okumalar/01-klasik-osmanli-tanikliklari.md) | 15.–18. yy Osmanlı kronik, tabakat ve şerh geleneği |
 | | [02-cumhuriyet-aydinlari.md](aydinlar-ve-okumalar/02-cumhuriyet-aydinlari.md) | Tanpınar, Aynî, Köprülü, Gölpınarlı, Topçu, Karakoç |
 | | [03-akademik-tarih-ve-sosyoloji.md](aydinlar-ve-okumalar/03-akademik-tarih-ve-sosyoloji.md) | Barkan, İnalcık, Bayramoğlu, Ocak, Cebecioğlu, Kara |
@@ -378,10 +389,13 @@ Depo harici Python bağımlılığı gerektirmez (standart kütüphane, Python 3
 # 1. Veri paketini yeniden üret (data/*.json -> site/data-bundle.js)
 python scripts/build_site_data.py
 
-# 2. Şema, referans bütünlüğü, Markdown bağlantı/çapa ve paket doğrulamasını çalıştır
+# 2. Şema, çapraz referans, Markdown bağlantı/çapa ve paket doğrulamasını çalıştır
 python scripts/validate_archive.py
 
-# 3. İnteraktif web arşivini doğrudan tarayıcıda aç (file:// uyumludur)
+# 3. Birim testlerini çalıştır
+python -m unittest discover -s tests -v
+
+# 4. İnteraktif web arşivini doğrudan tarayıcıda aç (file:// uyumludur)
 # site/index.html
 ```
 

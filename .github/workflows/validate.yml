@@ -29,6 +29,9 @@ jobs:
       - name: Validate schemas, references, and Markdown links
         run: python scripts/validate_archive.py
 
+      - name: Run archive unit tests
+        run: python -m unittest discover -s tests -v
+
       - name: Syntax-check web archive scripts
         run: |
           node --check site/app.js

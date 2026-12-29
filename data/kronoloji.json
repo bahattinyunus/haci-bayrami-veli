@@ -327,6 +327,40 @@
       ]
     },
     {
+      "id": "hbv-0021",
+      "title": "Akşemseddin, Eşrefoğlu ve Ömer Sikkînî ile Kolların Yerleşmesi",
+      "year_start": 1459,
+      "year_end": 1475,
+      "approximate": false,
+      "hijri": "H. 863–880",
+      "period": "15. yüzyıl ikinci yarısı",
+      "location": "Göynük / İznik / Ankara",
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["semsiyye", "melamet", "kadirilik", "silsile"],
+      "summary": "Akşemseddin (ö. 1459), Eşrefoğlu Rûmî (ö. 1469) ve Bıçakçı Ömer Dede'nin (ö. 1475) vefatına kadar geçen süreçte Bayramiyye'nin Şemsiyye, Melâmiyye ve Eşrefiyye damarları Anadolu'nun dört yanında kalıcı kurumsal yapılara dönüştü.",
+      "sources": [
+        { "author": "Abdülbaki Gölpınarlı", "work": "Melâmîlik ve Melâmîler", "year": "1931" },
+        { "author": "TDV İslâm Ansiklopedisi", "work": "Bayramiyye maddesi" }
+      ]
+    },
+    {
+      "id": "hbv-0022",
+      "title": "Hamza Bâlî ve Balkanlar'da Hamzavî/Melâmî Ağı",
+      "year_start": 1561,
+      "year_end": null,
+      "approximate": false,
+      "hijri": "H. 968",
+      "period": "16. yüzyıl ortası",
+      "location": "Bosna / İstanbul",
+      "epistemic_tier": "T4-ANALIZ",
+      "themes": ["melamet", "balkanlar", "hamzaviyye"],
+      "summary": "Hüsameddin Ankaravî'nin halifesi Hamza Bâlî'nin 1561'de İstanbul'da idamı, Bayramî Melâmîliği'nin Bosna ve Rumeli esnaf çevrelerindeki sivil direncini ve kültürel hafızasını derinleştirdi.",
+      "sources": [
+        { "author": "Abdülbaki Gölpınarlı", "work": "Melâmîlik ve Melâmîler", "year": "1931" },
+        { "author": "Nathalie Clayer & Alexandre Popovic", "work": "Balkanlar'da Tarikat Ağları ve Melâmîlik" }
+      ]
+    },
+    {
       "id": "hbv-0020",
       "title": "Cami Onarımı ve Evliya Çelebi'nin Ankara Gözlemleri",
       "year_start": 1648,
@@ -341,6 +375,38 @@
       "sources": [
         { "author": "Evliya Çelebi", "work": "Seyahatnâme", "year": "17. yy", "note": "Ankara bölümü" },
         { "author": "TDV İslâm Ansiklopedisi", "work": "Hacı Bayram-ı Velî Külliyesi maddesi" }
+      ]
+    },
+    {
+      "id": "hbv-0023",
+      "title": "Mehmet Ali Aynî'nin İlk Modern Monografisi",
+      "year_start": 1925,
+      "year_end": null,
+      "approximate": false,
+      "hijri": "H. 1343",
+      "period": "Erken Cumhuriyet",
+      "location": "İstanbul",
+      "epistemic_tier": "T4-ANALIZ",
+      "themes": ["cumhuriyet", "literatur", "ahlak"],
+      "summary": "Darülfünun müderrisi Mehmet Ali Aynî'nin Hacı Bayram Velî monografisi, konuyu menkıbe tekrarı dışına çıkararak modern felsefe ve tasavvuf tarihi yöntemleriyle inceleyen ilk müstakil eser oldu.",
+      "sources": [
+        { "author": "Mehmet Ali Aynî", "work": "Hacı Bayram Velî", "year": "1925" }
+      ]
+    },
+    {
+      "id": "hbv-0024",
+      "title": "Fuat Bayramoğlu'nun Arşiv ve Vakfiye Temelli Monografisi",
+      "year_start": 1983,
+      "year_end": null,
+      "approximate": false,
+      "hijri": "H. 1403",
+      "period": "20. yüzyıl son çeyreği",
+      "location": "Ankara",
+      "epistemic_tier": "T1-ARSIV",
+      "themes": ["arsiv", "vakıf", "secere", "metodoloji"],
+      "summary": "Türk Tarih Kurumu tarafından yayımlanan iki ciltlik Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı eseri, Osmanlı arşiv belgeleri, vakfiyeler ve fermanlarla literatürü belgeli tarih zeminine oturttu.",
+      "sources": [
+        { "author": "Fuat Bayramoğlu", "work": "Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı", "year": "1983" }
       ]
     }
   ]

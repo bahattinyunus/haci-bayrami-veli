@@ -21,6 +21,13 @@ VALID_CATEGORIES = {
     "batili-literatur",
 }
 VALID_AUTH_STATUS = {"mutabakat", "guclu-kabul", "tartismali"}
+VALID_KAVRAM_CATEGORIES = {
+    "tasavvuf",
+    "iktisat-emek",
+    "siyaset-toplum",
+    "edebiyat-semiyotik",
+    "epistemoloji",
+}
 
 REQUIRED_FILES = [
     "README.md",
@@ -28,6 +35,7 @@ REQUIRED_FILES = [
     "CONTRIBUTING.md",
     ".gitignore",
     ".github/workflows/validate.yml",
+    ".github/workflows/pages.yml",
     "docs/01-biyografi-ve-donem.md",
     "docs/02-1402-krizi-ve-bedreddin-mukayesesi.md",
     "docs/03-bayramiyye-seceresi-ve-kollari.md",
@@ -35,6 +43,8 @@ REQUIRED_FILES = [
     "docs/05-mekan-diyalektigi-augustus-camii.md",
     "docs/06-halifeler-ve-kultur-ekosistemi.md",
     "docs/07-epistemik-metodoloji.md",
+    "docs/08-kavramlar-ve-istilahlar-sozlugu.md",
+    "docs/09-cografi-ag-ve-mekan-haritasi.md",
     "aydinlar-ve-okumalar/01-klasik-osmanli-tanikliklari.md",
     "aydinlar-ve-okumalar/02-cumhuriyet-aydinlari.md",
     "aydinlar-ve-okumalar/03-akademik-tarih-ve-sosyoloji.md",
@@ -47,13 +57,18 @@ REQUIRED_FILES = [
     "data/dusunurler-matrisi.json",
     "data/secere-graf.json",
     "data/siirler.json",
+    "data/kavramlar-sozlugu.json",
+    "data/mekanlar-haritasi.json",
     "schemas/entry-metadata.schema.json",
     "schemas/kronoloji.schema.json",
     "schemas/dusunurler-matrisi.schema.json",
     "schemas/secere-graf.schema.json",
     "schemas/siirler.schema.json",
+    "schemas/kavramlar-sozlugu.schema.json",
+    "schemas/mekanlar-haritasi.schema.json",
     "scripts/build_site_data.py",
     "scripts/validate_archive.py",
+    "tests/test_archive.py",
     "site/index.html",
     "site/styles.css",
     "site/app.js",
@@ -317,6 +332,82 @@ def main() -> int:
             if doc_path and not (ROOT / doc_path).exists():
                 errors.append(f"data/siirler.json [{entry.get('id')}]: doc_path bulunamadı: {doc_path}")
 
+    # Kavramlar Sözlüğü
+    pending_related_checks: list[tuple[str, str, list[str]]] = []
+    kav = load_json("data/kavramlar-sozlugu.json")
+    if isinstance(kav, dict):
+        entries = kav.get("entries", [])
+        dataset_counts["kavramlar"] = len(entries)
+        kav_cat_ids = {c.get("id") for c in kav.get("categories", []) if isinstance(c, dict)}
+        for entry in entries:
+            validate_entry_base(entry, "data/kavramlar-sozlugu.json", seen_ids, tier_counts, errors)
+            eid = entry.get("id")
+            cat = entry.get("category")
+            if cat not in VALID_KAVRAM_CATEGORIES or cat not in kav_cat_ids:
+                errors.append(f"data/kavramlar-sozlugu.json [{eid}]: geçersiz category: {cat!r}")
+            for req in ("term", "definition", "bayrami_context"):
+                if not isinstance(entry.get(req), str) or not entry[req].strip():
+                    errors.append(f"data/kavramlar-sozlugu.json [{eid}]: '{req}' boş veya eksik.")
+            doc_path = entry.get("doc_path")
+            if doc_path and not (ROOT / doc_path).exists():
+                errors.append(f"data/kavramlar-sozlugu.json [{eid}]: doc_path bulunamadı: {doc_path}")
+            rel_ids = entry.get("related_ids")
+            if isinstance(rel_ids, list):
+                pending_related_checks.append(("data/kavramlar-sozlugu.json", str(eid), rel_ids))
+
+    # Mekânlar Haritası
+    mek = load_json("data/mekanlar-haritasi.json")
+    if isinstance(mek, dict):
+        regions = mek.get("regions", [])
+        region_ids = {r.get("id") for r in regions if isinstance(r, dict)}
+        places = mek.get("places", [])
+        routes = mek.get("routes", [])
+        dataset_counts["mekanlar"] = len(places)
+        dataset_counts["guzergahlar"] = len(routes)
+        place_ids: set[str] = set()
+        for place in places:
+            validate_entry_base(place, "data/mekanlar-haritasi.json", seen_ids, tier_counts, errors)
+            pid = place.get("id")
+            if isinstance(pid, str):
+                place_ids.add(pid)
+            if place.get("region") not in region_ids:
+                errors.append(f"data/mekanlar-haritasi.json [{pid}]: tanımsız region: {place.get('region')!r}")
+            for req in ("name", "role", "summary"):
+                if not isinstance(place.get(req), str) or not place[req].strip():
+                    errors.append(f"data/mekanlar-haritasi.json [{pid}]: '{req}' boş veya eksik.")
+            lat = place.get("lat")
+            lon = place.get("lon")
+            if not isinstance(lat, (int, float)) or not (20 <= lat <= 50):
+                errors.append(f"data/mekanlar-haritasi.json [{pid}]: geçersiz lat: {lat!r}")
+            if not isinstance(lon, (int, float)) or not (15 <= lon <= 45):
+                errors.append(f"data/mekanlar-haritasi.json [{pid}]: geçersiz lon: {lon!r}")
+            doc_path = place.get("doc_path")
+            if doc_path and not (ROOT / doc_path).exists():
+                errors.append(f"data/mekanlar-haritasi.json [{pid}]: doc_path bulunamadı: {doc_path}")
+            rel_ids = place.get("related_ids")
+            if isinstance(rel_ids, list):
+                pending_related_checks.append(("data/mekanlar-haritasi.json", str(pid), rel_ids))
+
+        for idx, rt in enumerate(routes):
+            src = rt.get("source")
+            tgt = rt.get("target")
+            if src not in place_ids:
+                errors.append(f"data/mekanlar-haritasi.json route[{idx}]: tanımsız source: {src!r}")
+            if tgt not in place_ids:
+                errors.append(f"data/mekanlar-haritasi.json route[{idx}]: tanımsız target: {tgt!r}")
+            if src == tgt:
+                errors.append(f"data/mekanlar-haritasi.json route[{idx}]: self-loop tespit edildi ({src}).")
+            if rt.get("epistemic_tier") not in VALID_TIERS:
+                errors.append(f"data/mekanlar-haritasi.json route[{idx}]: geçersiz epistemic_tier.")
+            if not isinstance(rt.get("label"), str) or not rt["label"].strip():
+                errors.append(f"data/mekanlar-haritasi.json route[{idx}]: 'label' boş.")
+
+    # Cross-reference check for all related_ids
+    for src_file, owner_id, rel_ids in pending_related_checks:
+        for rid in rel_ids:
+            if rid not in seen_ids:
+                errors.append(f"{src_file} [{owner_id}]: tanımsız related_id referansı: {rid!r}")
+
     # 4. Validate Markdown relative links and anchors
     md_files = [
         ROOT / "README.md",
@@ -385,7 +476,10 @@ def main() -> int:
         f"düşünürler={dataset_counts.get('dusunurler', 0)}, "
         f"şecere_düğüm={dataset_counts.get('secere_nodes', 0)}, "
         f"şecere_kenar={dataset_counts.get('secere_edges', 0)}, "
-        f"şiirler={dataset_counts.get('siirler', 0)}"
+        f"şiirler={dataset_counts.get('siirler', 0)}, "
+        f"kavramlar={dataset_counts.get('kavramlar', 0)}, "
+        f"mekânlar={dataset_counts.get('mekanlar', 0)}, "
+        f"güzergâhlar={dataset_counts.get('guzergahlar', 0)}"
     )
     print(
         "Epistemik dağılım: "

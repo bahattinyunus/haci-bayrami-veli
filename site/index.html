@@ -3,10 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Hacı Bayram-ı Veli (1352–1430) ve Bayramiyye geleneği için dört katmanlı kaynak doğrulamalı açık kaynaklı interaktif araştırma arşivi." />
   <title>Hacı Bayram-ı Veli — İnteraktif Araştırma Arşivi</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Ana içeriğe atla</a>
+
   <header class="site-header">
     <div class="container header-inner">
       <div>
@@ -18,14 +21,22 @@
         </p>
       </div>
       <div class="header-actions">
+        <button id="global-search-btn" class="btn-primary" type="button" aria-label="Tüm arşivde ara (Ctrl+K)">
+          <span>Arşivde Ara</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button id="cite-archive-btn" class="btn-secondary" type="button" aria-label="Arşive atıf kopyala">
+          Atıf Kopyala
+        </button>
         <button id="theme-toggle" class="btn-secondary" type="button" aria-label="Tema değiştir">
           Koyu Tema
         </button>
-        <a class="btn-link" href="../README.md">README'ye Dön</a>
+        <a class="btn-link" href="../README.md">README</a>
       </div>
     </div>
 
     <div class="container stats-bar" id="stats-bar" aria-label="Arşiv istatistikleri"></div>
+    <div class="container tier-bar-wrap" id="tier-bar-wrap" aria-label="Epistemik katman dağılımı"></div>
   </header>
 
   <nav class="tabs-bar" aria-label="Arşiv bölümleri">
@@ -42,26 +53,38 @@
       <button class="tab-btn" role="tab" aria-selected="false" data-tab="siirler">
         Şiir &amp; Şerh Okuyucu
       </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="kavramlar">
+        Kavramlar Sözlüğü
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="mekanlar">
+        Coğrafi Ağ &amp; Mekânlar
+      </button>
     </div>
   </nav>
 
-  <main class="container main-content">
-    <!-- Kronoloji -->
+  <main id="main-content" class="container main-content">
+    <!-- Tab 1: Kronoloji -->
     <section id="tab-kronoloji" class="tab-panel active" role="tabpanel">
       <div class="panel-controls">
         <input
           id="kron-search"
           type="search"
           class="search-input"
-          placeholder="Olay, mekân, tema veya kaynak ara..."
+          placeholder="Olay, mekân, tema (#ahi) veya kaynak ara..."
           aria-label="Kronoloji içinde ara"
         />
-        <div class="chip-group" id="kron-tier-filters" role="group" aria-label="Epistemik katman filtresi"></div>
+        <div class="control-right">
+          <div class="chip-group" id="kron-tier-filters" role="group" aria-label="Epistemik katman filtresi"></div>
+          <button id="kron-sort-btn" class="btn-secondary btn-sm" type="button" title="Sıralamayı ters çevir">
+            Eskiden Yeniye ↑
+          </button>
+        </div>
       </div>
+      <div class="result-meta" id="kron-meta"></div>
       <div id="kron-list" class="timeline-list"></div>
     </section>
 
-    <!-- Düşünürler -->
+    <!-- Tab 2: Düşünürler -->
     <section id="tab-dusunurler" class="tab-panel" role="tabpanel" hidden>
       <div class="panel-controls">
         <input
@@ -73,14 +96,23 @@
         />
         <div class="chip-group" id="dus-cat-filters" role="group" aria-label="Kategori filtresi"></div>
       </div>
+      <div class="panel-subcontrols">
+        <div class="chip-group" id="dus-tier-filters" role="group" aria-label="Düşünür epistemik katman filtresi"></div>
+        <div class="result-meta" id="dus-meta"></div>
+      </div>
       <div id="dus-grid" class="card-grid"></div>
     </section>
 
-    <!-- Şecere -->
+    <!-- Tab 3: Şecere -->
     <section id="tab-secere" class="tab-panel" role="tabpanel" hidden>
       <div class="panel-controls">
         <div class="chip-group" id="sec-branch-filters" role="group" aria-label="Bayramiyye kolu filtresi"></div>
-        <span class="hint-text">Ayrıntı için herhangi bir düğüme tıklayın.</span>
+        <div class="control-right">
+          <button id="sec-zoom-out" class="btn-secondary btn-sm" type="button" aria-label="Uzaklaştır">−</button>
+          <button id="sec-zoom-reset" class="btn-secondary btn-sm" type="button" aria-label="Sıfırla">100%</button>
+          <button id="sec-zoom-in" class="btn-secondary btn-sm" type="button" aria-label="Yakınlaştır">+</button>
+          <span class="hint-text">Bağlantıları vurgulamak için bir düğüme tıklayın.</span>
+        </div>
       </div>
       <div class="lineage-layout">
         <div class="svg-wrapper">
@@ -92,11 +124,43 @@
       </div>
     </section>
 
-    <!-- Şiirler -->
+    <!-- Tab 4: Şiirler -->
     <section id="tab-siirler" class="tab-panel" role="tabpanel" hidden>
       <div class="poem-layout">
         <div class="poem-sidebar" id="poem-list" aria-label="Şiir listesi"></div>
         <article class="poem-viewer" id="poem-viewer" aria-live="polite"></article>
+      </div>
+    </section>
+
+    <!-- Tab 5: Kavramlar Sözlüğü -->
+    <section id="tab-kavramlar" class="tab-panel" role="tabpanel" hidden>
+      <div class="panel-controls">
+        <input
+          id="kav-search"
+          type="search"
+          class="search-input"
+          placeholder="Kavram, etimoloji, tanım veya tema ara..."
+          aria-label="Kavramlar sözlüğünde ara"
+        />
+        <div class="chip-group" id="kav-cat-filters" role="group" aria-label="Kavram kategorisi filtresi"></div>
+      </div>
+      <div class="result-meta" id="kav-meta"></div>
+      <div id="kav-grid" class="card-grid"></div>
+    </section>
+
+    <!-- Tab 6: Coğrafi Ağ & Mekânlar -->
+    <section id="tab-mekanlar" class="tab-panel" role="tabpanel" hidden>
+      <div class="panel-controls">
+        <div class="chip-group" id="mek-region-filters" role="group" aria-label="Bölge filtresi"></div>
+        <span class="hint-text">Tarihsel rol ve güzergâhlar için haritadaki merkezlere tıklayın.</span>
+      </div>
+      <div class="lineage-layout">
+        <div class="svg-wrapper map-wrapper">
+          <svg id="geo-svg" viewBox="0 0 960 520" role="img" aria-label="Bayramiyye tarihsel coğrafya haritası"></svg>
+        </div>
+        <aside id="place-drawer" class="detail-drawer" aria-live="polite">
+          <p class="drawer-empty">Ayrıntılar için haritadan bir merkez seçin.</p>
+        </aside>
       </div>
     </section>
   </main>
@@ -113,6 +177,31 @@
       </p>
     </div>
   </footer>
+
+  <!-- Global Search Modal -->
+  <div id="search-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="search-modal-title" class="sr-only">Tüm Arşivde Ara</h2>
+        <input
+          id="global-search-input"
+          type="search"
+          class="modal-search-input"
+          placeholder="Tüm arşivde ara: kronoloji, düşünürler, şecere, şiirler, kavramlar, mekânlar..."
+          autocomplete="off"
+        />
+        <button id="search-modal-close" class="btn-secondary btn-sm" type="button" aria-label="Kapat">Esc</button>
+      </div>
+      <div id="global-search-results" class="modal-results"></div>
+      <div class="modal-footer">
+        <span>↑↓ gezin · Enter aç · Esc kapat</span>
+        <span id="global-search-count"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
   <script src="data-bundle.js"></script>
   <script src="app.js"></script>

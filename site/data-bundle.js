@@ -537,6 +537,63 @@ window.HBV_ARCHIVE_DATA = {
         ]
       },
       {
+        "id": "hbv-0021",
+        "title": "Akşemseddin, Eşrefoğlu ve Ömer Sikkînî ile Kolların Yerleşmesi",
+        "year_start": 1459,
+        "year_end": 1475,
+        "approximate": false,
+        "hijri": "H. 863–880",
+        "period": "15. yüzyıl ikinci yarısı",
+        "location": "Göynük / İznik / Ankara",
+        "epistemic_tier": "T2-KRONIK",
+        "themes": [
+          "semsiyye",
+          "melamet",
+          "kadirilik",
+          "silsile"
+        ],
+        "summary": "Akşemseddin (ö. 1459), Eşrefoğlu Rûmî (ö. 1469) ve Bıçakçı Ömer Dede'nin (ö. 1475) vefatına kadar geçen süreçte Bayramiyye'nin Şemsiyye, Melâmiyye ve Eşrefiyye damarları Anadolu'nun dört yanında kalıcı kurumsal yapılara dönüştü.",
+        "sources": [
+          {
+            "author": "Abdülbaki Gölpınarlı",
+            "work": "Melâmîlik ve Melâmîler",
+            "year": "1931"
+          },
+          {
+            "author": "TDV İslâm Ansiklopedisi",
+            "work": "Bayramiyye maddesi"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0022",
+        "title": "Hamza Bâlî ve Balkanlar'da Hamzavî/Melâmî Ağı",
+        "year_start": 1561,
+        "year_end": null,
+        "approximate": false,
+        "hijri": "H. 968",
+        "period": "16. yüzyıl ortası",
+        "location": "Bosna / İstanbul",
+        "epistemic_tier": "T4-ANALIZ",
+        "themes": [
+          "melamet",
+          "balkanlar",
+          "hamzaviyye"
+        ],
+        "summary": "Hüsameddin Ankaravî'nin halifesi Hamza Bâlî'nin 1561'de İstanbul'da idamı, Bayramî Melâmîliği'nin Bosna ve Rumeli esnaf çevrelerindeki sivil direncini ve kültürel hafızasını derinleştirdi.",
+        "sources": [
+          {
+            "author": "Abdülbaki Gölpınarlı",
+            "work": "Melâmîlik ve Melâmîler",
+            "year": "1931"
+          },
+          {
+            "author": "Nathalie Clayer & Alexandre Popovic",
+            "work": "Balkanlar'da Tarikat Ağları ve Melâmîlik"
+          }
+        ]
+      },
+      {
         "id": "hbv-0020",
         "title": "Cami Onarımı ve Evliya Çelebi'nin Ankara Gözlemleri",
         "year_start": 1648,
@@ -562,6 +619,55 @@ window.HBV_ARCHIVE_DATA = {
           {
             "author": "TDV İslâm Ansiklopedisi",
             "work": "Hacı Bayram-ı Velî Külliyesi maddesi"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0023",
+        "title": "Mehmet Ali Aynî'nin İlk Modern Monografisi",
+        "year_start": 1925,
+        "year_end": null,
+        "approximate": false,
+        "hijri": "H. 1343",
+        "period": "Erken Cumhuriyet",
+        "location": "İstanbul",
+        "epistemic_tier": "T4-ANALIZ",
+        "themes": [
+          "cumhuriyet",
+          "literatur",
+          "ahlak"
+        ],
+        "summary": "Darülfünun müderrisi Mehmet Ali Aynî'nin Hacı Bayram Velî monografisi, konuyu menkıbe tekrarı dışına çıkararak modern felsefe ve tasavvuf tarihi yöntemleriyle inceleyen ilk müstakil eser oldu.",
+        "sources": [
+          {
+            "author": "Mehmet Ali Aynî",
+            "work": "Hacı Bayram Velî",
+            "year": "1925"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0024",
+        "title": "Fuat Bayramoğlu'nun Arşiv ve Vakfiye Temelli Monografisi",
+        "year_start": 1983,
+        "year_end": null,
+        "approximate": false,
+        "hijri": "H. 1403",
+        "period": "20. yüzyıl son çeyreği",
+        "location": "Ankara",
+        "epistemic_tier": "T1-ARSIV",
+        "themes": [
+          "arsiv",
+          "vakıf",
+          "secere",
+          "metodoloji"
+        ],
+        "summary": "Türk Tarih Kurumu tarafından yayımlanan iki ciltlik Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı eseri, Osmanlı arşiv belgeleri, vakfiyeler ve fermanlarla literatürü belgeli tarih zeminine oturttu.",
+        "sources": [
+          {
+            "author": "Fuat Bayramoğlu",
+            "work": "Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı",
+            "year": "1983"
           }
         ]
       }
@@ -2104,6 +2210,1121 @@ window.HBV_ARCHIVE_DATA = {
             "year": "1931"
           }
         ]
+      }
+    ]
+  },
+  "kavramlar": {
+    "meta": {
+      "title": "Bayramiyye Kavramlar ve Istılahlar Sözlüğü",
+      "version": "1.0.0",
+      "description": "Hacı Bayram-ı Veli ve Bayramiyye literatüründeki tasavvufî, iktisadî, siyasî, edebî ve epistemolojik anahtar kavramların yapılandırılmış sözlüğü."
+    },
+    "categories": [
+      {
+        "id": "tasavvuf",
+        "label": "Tasavvuf & Silsile"
+      },
+      {
+        "id": "iktisat-emek",
+        "label": "İktisat & Emek Etiği"
+      },
+      {
+        "id": "siyaset-toplum",
+        "label": "Siyaset & Toplum"
+      },
+      {
+        "id": "edebiyat-semiyotik",
+        "label": "Edebiyat & Semiyotik"
+      },
+      {
+        "id": "epistemoloji",
+        "label": "Epistemoloji & Metodoloji"
+      }
+    ],
+    "entries": [
+      {
+        "id": "hbv-0401",
+        "title": "Câmiu't-Turuk (Tarikatları Birleştiren Sentez)",
+        "term": "Câmiu't-Turuk",
+        "etymology": "Arapça câmi' (toplayan) + turuk (yollar, tarikatlar)",
+        "category": "tasavvuf",
+        "period": "15. yüzyıl",
+        "epistemic_tier": "T4-ANALIZ",
+        "themes": [
+          "bayramiyye",
+          "sentez",
+          "zikir"
+        ],
+        "definition": "Farklı tasavvuf usullerini tek bir kurumsal çatı altında uzlaştıran sentez yaklaşımı.",
+        "bayrami_context": "Bayramiyye, Nakşibendîliğin hafî (sessiz) zikir ve zihinsel disiplinini, Halvetî-Safevi çizgisinin cehrî (sesli) zikir ve aşk neşvesiyle birleştiren ilk büyük yerli Anadolu sentezidir.",
+        "doc_path": "docs/03-bayramiyye-seceresi-ve-kollari.md",
+        "related_ids": [
+          "hbv-0011",
+          "hbv-0118",
+          "hbv-0202"
+        ],
+        "sources": [
+          {
+            "author": "Mustafa Kara",
+            "work": "Tasavvuf ve Tarikatlar Tarihi"
+          },
+          {
+            "author": "TDV İslâm Ansiklopedisi",
+            "work": "Bayramiyye maddesi"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0402",
+        "title": "Melâmet (Gösterişsizlik ve İçsel Disiplin)",
+        "term": "Melâmet",
+        "etymology": "Arapça levm (kınama) kökünden; nefsi kınama ve gösterişten kaçınma",
+        "category": "tasavvuf",
+        "period": "15.–17. yüzyıl",
+        "epistemic_tier": "T2-KRONIK",
+        "themes": [
+          "melamet",
+          "riyasizlik",
+          "esnaf"
+        ],
+        "definition": "İbadet ve iyilikleri gizleme, keramet ve tarikat merasimiyle övünmeme, halk içinde sade bir zanaatkâr gibi yaşama meşrebi.",
+        "bayrami_context": "Hacı Bayram-ı Veli'nin halifesi Ömer Sikkînî (Bıçakçı Ömer Dede) üzerinden İkinci Devre Melâmîliği (Melâmiyye-i Bayramiyye) kurumsallaşmış, taç ve hırka yerine alın teri ve sohbet merkeze alınmıştır.",
+        "doc_path": "docs/03-bayramiyye-seceresi-ve-kollari.md",
+        "related_ids": [
+          "hbv-0104",
+          "hbv-0110",
+          "hbv-0204"
+        ],
+        "sources": [
+          {
+            "author": "Abdülbaki Gölpınarlı",
+            "work": "Melâmîlik ve Melâmîler",
+            "year": "1931"
+          },
+          {
+            "author": "Sarı Abdullah Efendi",
+            "work": "Semerâtü'l-Fuâd",
+            "year": "17. yy"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0403",
+        "title": "El Kârda, Gönül Yârda",
+        "term": "El Kârda, Gönül Yârda",
+        "etymology": "Nakşî 'dest be-kâr dil be-yâr' ilkesinin Anadolu Türkçesindeki yerleşik ifadesi",
+        "category": "iktisat-emek",
+        "period": "15. yüzyıl",
+        "epistemic_tier": "T4-ANALIZ",
+        "themes": [
+          "emek",
+          "iktisat",
+          "ahi"
+        ],
+        "definition": "Dünyevi üretim ve zanaatla meşgul olurken kalbi manevi uyanıklıkta tutma ilkesi.",
+        "bayrami_context": "Hacı Bayram-ı Veli tekkeyi vakıf rantına bağımlı bir atalet alanı olmaktan çıkarıp tarım ve esnaf üretiminin merkezine bağlamıştır; Nurettin Topçu bu çizgiyi 'aktif tevekkül' olarak yorumlar.",
+        "doc_path": "docs/04-iktisat-ahi-ahlaki-ve-sof.md",
+        "related_ids": [
+          "hbv-0011",
+          "hbv-0111",
+          "hbv-0113"
+        ],
+        "sources": [
+          {
+            "author": "Ömer Lütfi Barkan",
+            "work": "Kolonizatör Türk Dervişleri ve Zaviyeler",
+            "year": "1942"
+          },
+          {
+            "author": "Nurettin Topçu",
+            "work": "Hareket ve Ahlâk Felsefesi"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0404",
+        "title": "Burçak İmecesi",
+        "term": "Burçak İmecesi",
+        "etymology": "Türkçe burçak (baklagil bitkisi) + imece (ortaklaşa çalışma)",
+        "category": "iktisat-emek",
+        "period": "1412–1430",
+        "epistemic_tier": "T2-KRONIK",
+        "themes": [
+          "imece",
+          "tarim",
+          "dayanisma"
+        ],
+        "definition": "Hacı Bayram-ı Veli ve müritlerinin Ankara çevresinde birlikte burçak ekip hasat ederek geçimlerini ve yoksulların iaşesini sağlamaları.",
+        "bayrami_context": "1402 yenilgisi sonrası tarımsal üretimin ve güvenin çöktüğü Orta Anadolu'da, şeyhin bizzat tarlada çalışması hem emeği kutsamış hem de kolektif dayanışma ekonomisini somutlaştırmıştır.",
+        "doc_path": "docs/04-iktisat-ahi-ahlaki-ve-sof.md",
+        "related_ids": [
+          "hbv-0011",
+          "hbv-0113",
+          "hbv-0202"
+        ],
+        "sources": [
+          {
+            "author": "Ömer Lütfi Barkan",
+            "work": "Kolonizatör Türk Dervişleri ve Zaviyeler",
+            "year": "1942"
+          },
+          {
+            "author": "Fuat Bayramoğlu",
+            "work": "Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı",
+            "year": "1983"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0405",
+        "title": "Sof (Ankara Tiftik Dokumacılığı)",
+        "term": "Sof",
+        "etymology": "Arapça sûf (yün) kökünden; Ankara keçisi tiftiğinden dokunan yüksek nitelikli kumaş",
+        "category": "iktisat-emek",
+        "period": "15.–17. yüzyıl",
+        "epistemic_tier": "T1-ARSIV",
+        "themes": [
+          "sof",
+          "ankara",
+          "ahi",
+          "ticaret"
+        ],
+        "definition": "Ankara'ya özgü tiftik keçisi yününden dokunan, Avrupa ve Osmanlı pazarlarında yüksek değer gören ince kumaş.",
+        "bayrami_context": "Hacı Bayram Camii çevresi, Ankara'nın Ahi loncaları ve sof ticaretinin kalbiydi. Evliya Çelebi ve Halil İnalcık, Bayramî ahlâkı ile sof esnafının üretim disiplini arasındaki organik bağı vurgular.",
+        "doc_path": "docs/04-iktisat-ahi-ahlaki-ve-sof.md",
+        "related_ids": [
+          "hbv-0020",
+          "hbv-0105",
+          "hbv-0114"
+        ],
+        "sources": [
+          {
+            "author": "Evliya Çelebi",
+            "work": "Seyahatnâme",
+            "year": "17. yy"
+          },
+          {
+            "author": "Halil İnalcık",
+            "work": "Osmanlı İmparatorluğu Klasik Çağ (1300–1600)"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0406",
+        "title": "Kolonizatör Türk Dervişleri",
+        "term": "Kolonizatör Derviş",
+        "etymology": "Ömer Lütfi Barkan'ın 1942 tarihli iktisat tarihi kavramsallaştırması",
+        "category": "iktisat-emek",
+        "period": "14.–16. yüzyıl (1942 tezi)",
+        "epistemic_tier": "T4-ANALIZ",
+        "themes": [
+          "zaviye",
+          "iskan",
+          "iktisat"
+        ],
+        "definition": "Zaviyeler aracılığıyla boş veya tahrip olmuş arazileri tarıma açan, yol güvenliğini ve sosyal yardımlaşmayı örgütleyen üretici derviş zümreleri.",
+        "bayrami_context": "Barkan'ın arşiv belgelerine dayanan bu tezi, Hacı Bayram-ı Veli'nin Ankara'da kurduğu imece ve zaviye modelinin yalnızca mistik değil, kurucu bir sosyo-ekonomik işletme olduğunu ortaya koyar.",
+        "doc_path": "docs/04-iktisat-ahi-ahlaki-ve-sof.md",
+        "related_ids": [
+          "hbv-0011",
+          "hbv-0113"
+        ],
+        "sources": [
+          {
+            "author": "Ömer Lütfi Barkan",
+            "work": "Kolonizatör Türk Dervişleri ve Zaviyeler",
+            "year": "1942"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0407",
+        "title": "Fetret Devri (1402–1413)",
+        "term": "Fetret Devri",
+        "etymology": "Arapça fetret (duraklama, ara dönem, otorite boşluğu)",
+        "category": "siyaset-toplum",
+        "period": "1402–1413",
+        "epistemic_tier": "T4-ANALIZ",
+        "themes": [
+          "kriz",
+          "fetret-devri",
+          "ankara"
+        ],
+        "definition": "1402 Ankara Savaşı'nda Yıldırım Bayezid'in Timur'a yenilmesiyle başlayan ve şehzadeler arasındaki taht mücadeleleriyle süren 11 yıllık siyasi parçalanma dönemi.",
+        "bayrami_context": "Ankara'nın bizzat savaşın merkezinde yıkıma uğradığı bu travma çağında Hacı Bayram-ı Veli, toplumsal umudu ve yerel kurumsal düzeni yeniden ören sivil bir çekim merkezi olmuştur.",
+        "doc_path": "docs/02-1402-krizi-ve-bedreddin-mukayesesi.md",
+        "related_ids": [
+          "hbv-0008",
+          "hbv-0114",
+          "hbv-0117"
+        ],
+        "sources": [
+          {
+            "author": "Halil İnalcık",
+            "work": "Osmanlı İmparatorluğu Klasik Çağ (1300–1600)"
+          },
+          {
+            "author": "Ahmet Hamdi Tanpınar",
+            "work": "Beş Şehir (Ankara)"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0408",
+        "title": "Vergi Muafiyeti ve 'Bir Buçuk Mürit' Öz-Eleştirisi",
+        "term": "Bir Buçuk Mürit",
+        "etymology": "Osmanlı tekâlif muafiyeti ve Hacı Bayram'ın çadır imtihanı anlatısı",
+        "category": "siyaset-toplum",
+        "period": "1420'ler",
+        "epistemic_tier": "T3-MENKIBE",
+        "themes": [
+          "vergi-muafiyeti",
+          "oz-elestiri",
+          "devlet"
+        ],
+        "definition": "II. Murad'ın Bayramî dervişlerine tanıdığı vergi muafiyetinin suiistimal edilmesi üzerine Hacı Bayram'ın sahte müritleri ayıkladığı sembolik imtihan anlatısı.",
+        "bayrami_context": "Anlatı hem Osmanlı maliyesindeki muafiyet gerilimlerini yansıtır (İnalcık) hem de dinî kimliğin ekonomik çıkar aracına dönüşmesine karşı sert bir sivil öz-eleştiri modeli sunar.",
+        "doc_path": "docs/02-1402-krizi-ve-bedreddin-mukayesesi.md",
+        "related_ids": [
+          "hbv-0015",
+          "hbv-0102",
+          "hbv-0114"
+        ],
+        "sources": [
+          {
+            "author": "Taşköprîzâde Ahmed Efendi",
+            "work": "eş-Şakâiku'n-Nu'mâniyye",
+            "year": "16. yy"
+          },
+          {
+            "author": "Halil İnalcık",
+            "work": "Osmanlı İmparatorluğu Klasik Çağ (1300–1600)"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0409",
+        "title": "Şemsiyye ve Melâmiyye Ayrışması",
+        "term": "Şemsiyye / Melâmiyye",
+        "etymology": "Akşemseddin (Şems) ve Melâmet (Ömer Sikkînî) kollarının adlandırmaları",
+        "category": "siyaset-toplum",
+        "period": "15.–16. yüzyıl",
+        "epistemic_tier": "T4-ANALIZ",
+        "themes": [
+          "semsiyye",
+          "melamet",
+          "sosyoloji"
+        ],
+        "definition": "Hacı Bayram-ı Veli sonrasında tarikatın iki ana sosyolojik yörüngeye ayrılması: medrese ve devletle uyumlu Şemsiyye ile esnaf merkezli, sivil-eleştirel Melâmiyye.",
+        "bayrami_context": "Hans Joachim Kissling ve Ahmet Yaşar Ocak, tek bir kurucudan böylesine farklı iki damarın doğabilmesini Hacı Bayram'ın dogmatik olmayan, mizaç temelli kapsayıcı pedagojisine bağlar.",
+        "doc_path": "docs/03-bayramiyye-seceresi-ve-kollari.md",
+        "related_ids": [
+          "hbv-0116",
+          "hbv-0120",
+          "hbv-0203",
+          "hbv-0204"
+        ],
+        "sources": [
+          {
+            "author": "Ahmet Yaşar Ocak",
+            "work": "Türk Sufiliğine Bakışlar"
+          },
+          {
+            "author": "Hans Joachim Kissling",
+            "work": "Osmanlı Tarikatları Üzerine Araştırmalar"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0410",
+        "title": "Mekân Diyalektiği (Monumentum Ancyranum & Hacı Bayram Camii)",
+        "term": "Mekân Diyalektiği",
+        "etymology": "Roma İmparatoru Augustus Tapınağı ile 1427–1428 tarihli caminin duvar komşuluğu",
+        "category": "siyaset-toplum",
+        "period": "M.Ö. 1. yy – 1428",
+        "epistemic_tier": "T1-ARSIV",
+        "themes": [
+          "mimari",
+          "augustus",
+          "ankara"
+        ],
+        "definition": "Antik Roma imparatorluk anıtı Augustus Tapınağı ile Anadolu dervişinin mütevazı camisinin aynı duvarı ve avluyu paylaşmasının ürettiği tarihsel süreklilik.",
+        "bayrami_context": "Ahmet Hamdi Tanpınar'ın Beş Şehir'de ölümsüzleştirdiği bu komşuluk, Ankara'nın yalnızca modern bir başkent değil, çok katmanlı bir Anadolu medeniyet sentezi olduğunu görünür kılar.",
+        "doc_path": "docs/05-mekan-diyalektigi-augustus-camii.md",
+        "related_ids": [
+          "hbv-0016",
+          "hbv-0109"
+        ],
+        "sources": [
+          {
+            "author": "Ahmet Hamdi Tanpınar",
+            "work": "Beş Şehir (Ankara)"
+          },
+          {
+            "author": "TDV İslâm Ansiklopedisi",
+            "work": "Hacı Bayram-ı Velî Külliyesi maddesi"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0411",
+        "title": "Şâr (Kalp-Şehir Metaforu)",
+        "term": "Şâr (Kalp-Şehir)",
+        "etymology": "Eski Anadolu Türkçesi şâr < Farsça şehr (şehir, kale-kent)",
+        "category": "edebiyat-semiyotik",
+        "period": "15. yüzyıl",
+        "epistemic_tier": "T2-KRONIK",
+        "themes": [
+          "sehir",
+          "semiyotik",
+          "ontoloji"
+        ],
+        "definition": "İnsan kalbinin mülk (madde) ile melekût (mana) âlemleri arasında kurulmuş bir şehir olarak tasvir edilmesi.",
+        "bayrami_context": "'Çalabım bir şâr yaratmış' ilahisinin merkezî imgesidir. Sarı Abdullah Efendi, İsmail Hakkı Bursevî ve Annemarie Schimmel bu metaforu insan–âlem (mikrokozmos–makrokozmos) köprüsü olarak şerh eder.",
+        "doc_path": "metinler-ve-serhler/01-calabim-bir-sar-yaratmis.md",
+        "related_ids": [
+          "hbv-0301",
+          "hbv-0104",
+          "hbv-0106",
+          "hbv-0119"
+        ],
+        "sources": [
+          {
+            "author": "Sarı Abdullah Efendi",
+            "work": "Semerâtü'l-Fuâd",
+            "year": "17. yy"
+          },
+          {
+            "author": "Annemarie Schimmel",
+            "work": "Mystical Dimensions of Islam"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0412",
+        "title": "Taş Yontma ve Şâkird Metaforu",
+        "term": "Taş Yontma",
+        "etymology": "Eski Anadolu Türkçesi yonmak (yontmak, biçim vermek) + şâkird (çırak)",
+        "category": "edebiyat-semiyotik",
+        "period": "15. yüzyıl",
+        "epistemic_tier": "T4-ANALIZ",
+        "themes": [
+          "emek",
+          "pedagoji",
+          "siir"
+        ],
+        "definition": "Nefis terbiyesinin ve insan-ı kâmil oluşun bir taş ustasının/çırağının taşı sabırla yontup üstadına sunmasına benzetilmesi.",
+        "bayrami_context": "'Şâkirdleri taş yonarlar / Yonup üstâda sunarlar' dizeleri, Ahi zanaatkârlığını tasavvufî epistemolojiye tercüme eder: insan hazır bulunmaz, emekle yontularak inşa edilir.",
+        "doc_path": "metinler-ve-serhler/01-calabim-bir-sar-yaratmis.md",
+        "related_ids": [
+          "hbv-0301",
+          "hbv-0403"
+        ],
+        "sources": [
+          {
+            "author": "İsmail Hakkı Bursevî",
+            "work": "Hacı Bayram-ı Veli İlahi Şerhleri"
+          },
+          {
+            "author": "M. Fuat Köprülü",
+            "work": "Türk Edebiyatında İlk Mutasavvıflar"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0413",
+        "title": "Marifet-i Nefs (Sen Seni Bil)",
+        "term": "Marifet-i Nefs",
+        "etymology": "Arapça ma'rifet (derin bilme) + nefs (öz, benlik)",
+        "category": "epistemoloji",
+        "period": "15. yüzyıl",
+        "epistemic_tier": "T2-KRONIK",
+        "themes": [
+          "epistemoloji",
+          "oz-bilgi",
+          "tevhid"
+        ],
+        "definition": "Hakikati dışsal bir nesne gibi değil, insanın kendi özüne yönelerek ve benlik perdelerini aşarak kavraması ilkesi.",
+        "bayrami_context": "'Bilmek istersen seni' ilahisinde dört aşamalı (yöneliş, ef'âl, sıfât, zât/hayret) bir bilgi kuramı hâline getirilmiştir.",
+        "doc_path": "metinler-ve-serhler/03-bilmek-istersen-seni.md",
+        "related_ids": [
+          "hbv-0303"
+        ],
+        "sources": [
+          {
+            "author": "M. Fuat Köprülü",
+            "work": "Türk Edebiyatında İlk Mutasavvıflar"
+          },
+          {
+            "author": "Fuat Bayramoğlu",
+            "work": "Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı",
+            "year": "1983"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0414",
+        "title": "Tevhîd-i Ef'âl, Sıfât ve Zât",
+        "term": "Üç Mertebeli Tevhid",
+        "etymology": "Arapça tevhîd (birleme) + ef'âl (fiiller), sıfât (nitelikler), zât (öz)",
+        "category": "epistemoloji",
+        "period": "15. yüzyıl",
+        "epistemic_tier": "T2-KRONIK",
+        "themes": [
+          "tevhid",
+          "kelam",
+          "epistemoloji"
+        ],
+        "definition": "Varlıktaki bütün fiillerin, niteliklerin ve nihai özün tek bir ilahi hakikate bağlı olduğunu idrak etme mertebeleri.",
+        "bayrami_context": "Hacı Bayram-ı Veli'nin Kara Medrese'deki müderrislik birikimi ile Yunus Emre'nin sade Türkçesini birleştiren bu kavramsal merdiven, 'Bilmek istersen seni' şiirinin omurgasını oluşturur.",
+        "doc_path": "metinler-ve-serhler/03-bilmek-istersen-seni.md",
+        "related_ids": [
+          "hbv-0003",
+          "hbv-0303",
+          "hbv-0413"
+        ],
+        "sources": [
+          {
+            "author": "Taşköprîzâde Ahmed Efendi",
+            "work": "eş-Şakâiku'n-Nu'mâniyye",
+            "year": "16. yy"
+          },
+          {
+            "author": "Fuat Bayramoğlu",
+            "work": "Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı",
+            "year": "1983"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0415",
+        "title": "Hafî ve Cehrî Zikir Dengesi",
+        "term": "Hafî / Cehrî Zikir",
+        "etymology": "Arapça hafî (gizli, sessiz) ve cehrî (açık, sesli)",
+        "category": "tasavvuf",
+        "period": "15. yüzyıl",
+        "epistemic_tier": "T2-KRONIK",
+        "themes": [
+          "zikir",
+          "bayramiyye",
+          "pedagoji"
+        ],
+        "definition": "İçsel tefekküre dayalı sessiz zikir ile topluluk coşkusunu besleyen sesli zikrin mizaçlara göre birlikte uygulanması.",
+        "bayrami_context": "Hacı Bayram-ı Veli'nin farklı karakterdeki öğrencileri (ör. Akşemseddin ve Ömer Sikkînî) tek tip kalıba sokmadan yetiştirmesini sağlayan esnek pedagojik yöntemdir.",
+        "doc_path": "docs/03-bayramiyye-seceresi-ve-kollari.md",
+        "related_ids": [
+          "hbv-0117",
+          "hbv-0401"
+        ],
+        "sources": [
+          {
+            "author": "Ethem Cebecioğlu",
+            "work": "Hacı Bayram-ı Veli"
+          },
+          {
+            "author": "Mustafa Kara",
+            "work": "Tasavvuf ve Tarikatlar Tarihi"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0416",
+        "title": "Celvet (Halk İçinde Hak ile Olmak)",
+        "term": "Celvet / Celvetiyye",
+        "etymology": "Arapça celvet (görünme, açığa çıkma); halvetin (inzivanın) zıddı ve tamamlayıcısı",
+        "category": "tasavvuf",
+        "period": "15.–17. yüzyıl",
+        "epistemic_tier": "T2-KRONIK",
+        "themes": [
+          "celvetiyye",
+          "toplum",
+          "silsile"
+        ],
+        "definition": "Halvet (inziva) eğitiminden geçen sufinin toplumun içine dönerek hizmet ve üretim içinde manevi huzuru koruması.",
+        "bayrami_context": "Hacı Bayram → Akbıyık Sultan → Üftâde → Aziz Mahmud Hüdâyî → İsmail Hakkı Bursevî hattıyla Bayramî mirasının Üsküdar ve Bursa merkezli Celvetiyye geleneğine evrilmesini ifade eder.",
+        "doc_path": "docs/03-bayramiyye-seceresi-ve-kollari.md",
+        "related_ids": [
+          "hbv-0210",
+          "hbv-0211",
+          "hbv-0212",
+          "hbv-0213"
+        ],
+        "sources": [
+          {
+            "author": "Mustafa Kara",
+            "work": "Tasavvuf ve Tarikatlar Tarihi"
+          },
+          {
+            "author": "İsmail Hakkı Bursevî",
+            "work": "Hacı Bayram-ı Veli İlahi Şerhleri"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0417",
+        "title": "Dört Katmanlı Epistemik Doğrulama (T1–T4)",
+        "term": "T1–T4 Doğrulama Protokolü",
+        "etymology": "Arşiv belgesi (T1), Kronik/Tabakat (T2), Menkıbe (T3) ve Modern Analiz (T4) ayrımı",
+        "category": "epistemoloji",
+        "period": "Modern Metodoloji",
+        "epistemic_tier": "T4-ANALIZ",
+        "themes": [
+          "metodoloji",
+          "kaynak-tenkidi",
+          "menkibe"
+        ],
+        "definition": "Tarihsel bir iddiayı kesin arşiv belgesinden menkıbevî rivayete ve çağdaş sosyolojik yoruma kadar kaynak türüne göre etiketleme disiplini.",
+        "bayrami_context": "Bu arşivin omurgasıdır: menkıbeleri (T3) toptan reddetmez ama onları T1 arşiv kayıtları gibi sunmaz; kültürel ve sembolik değerini kendi katmanında çözümler.",
+        "doc_path": "docs/07-epistemik-metodoloji.md",
+        "related_ids": [
+          "hbv-0115",
+          "hbv-0116"
+        ],
+        "sources": [
+          {
+            "author": "Fuat Bayramoğlu",
+            "work": "Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı",
+            "year": "1983"
+          },
+          {
+            "author": "Ahmet Yaşar Ocak",
+            "work": "Türk Sufiliğine Bakışlar"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0418",
+        "title": "Fütüvvet ve Ahîlik",
+        "term": "Fütüvvet / Ahîlik",
+        "etymology": "Arapça fetâ (yiğit, cömert genç) ve Türkçe akı / Arapça ahî (kardeş)",
+        "category": "iktisat-emek",
+        "period": "13.–15. yüzyıl",
+        "epistemic_tier": "T4-ANALIZ",
+        "themes": [
+          "ahi",
+          "lonca",
+          "ankara"
+        ],
+        "definition": "Anadolu şehirlerinde esnaf ve zanaatkârları mesleki kalite, dayanışma, misafirperverlik ve ahlaki denetim etrafında örgütleyen kurumsal yapı.",
+        "bayrami_context": "1354 öncesinde bir 'Ahi Cumhuriyeti' gibi yönetilen Ankara'da Hacı Bayram-ı Veli, Ahîliğin üretim ahlâkını Bayramiyye'nin ilim ve irfan disipliniyle sentezleyerek kurumsal sürekliliği sağlamıştır.",
+        "doc_path": "docs/04-iktisat-ahi-ahlaki-ve-sof.md",
+        "related_ids": [
+          "hbv-0002",
+          "hbv-0101",
+          "hbv-0114",
+          "hbv-0120"
+        ],
+        "sources": [
+          {
+            "author": "Halil İnalcık",
+            "work": "Osmanlı İmparatorluğu Klasik Çağ (1300–1600)"
+          },
+          {
+            "author": "Âşıkpaşazâde",
+            "work": "Tevârîh-i Âl-i Osmân",
+            "year": "15. yy sonu"
+          }
+        ]
+      }
+    ]
+  },
+  "mekanlar": {
+    "meta": {
+      "title": "Hacı Bayram-ı Veli ve Bayramiyye Tarihsel Coğrafya Ağı",
+      "version": "1.0.0",
+      "description": "Solfasol ve Ankara merkezinden Kayseri, Bursa, Aksaray, Edirne, Göynük, Gelibolu, İznik, İstanbul ve Balkanlar'a uzanan kültürel-manevî coğrafya."
+    },
+    "regions": [
+      {
+        "id": "ankara-merkez",
+        "label": "Ankara Merkezi",
+        "color": "#8c4a27"
+      },
+      {
+        "id": "ic-anadolu",
+        "label": "İç Anadolu & İrşad Kökü",
+        "color": "#8a6d1f"
+      },
+      {
+        "id": "marmara-bursa",
+        "label": "Bursa – İznik – Gelibolu – İstanbul",
+        "color": "#1e5f74"
+      },
+      {
+        "id": "trakya-balkan",
+        "label": "Edirne – Trakya – Balkanlar",
+        "color": "#6d2e46"
+      }
+    ],
+    "places": [
+      {
+        "id": "hbv-0501",
+        "title": "Solfasol (Zülfazl), Ankara",
+        "name": "Solfasol",
+        "region": "ankara-merkez",
+        "role": "Doğum Yeri (~1352)",
+        "period": "14. yüzyıl ortası",
+        "lat": 40.008,
+        "lon": 32.912,
+        "epistemic_tier": "T2-KRONIK",
+        "themes": [
+          "dogum",
+          "ankara",
+          "biyografi"
+        ],
+        "summary": "Numan bin Ahmed'in (Hacı Bayram-ı Veli) dünyaya geldiği, Ankara'nın kuzeydoğusundaki tarihi köy. Tarım ve kırsal emek kültürünün ilk izlerini taşır.",
+        "doc_path": "docs/01-biyografi-ve-donem.md",
+        "related_ids": [
+          "hbv-0001",
+          "hbv-0202"
+        ],
+        "sources": [
+          {
+            "author": "Taşköprîzâde Ahmed Efendi",
+            "work": "eş-Şakâiku'n-Nu'mâniyye",
+            "year": "16. yy"
+          },
+          {
+            "author": "Fuat Bayramoğlu",
+            "work": "Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı",
+            "year": "1983"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0502",
+        "title": "Kara Medrese & Hacı Bayram Külliyesi, Ulus",
+        "name": "Ankara (Ulus Külliyesi)",
+        "region": "ankara-merkez",
+        "role": "Müderrislik, Bayramiyye Merkezi & Türbe",
+        "period": "1375–1430 ve sonrası",
+        "lat": 39.944,
+        "lon": 32.858,
+        "epistemic_tier": "T1-ARSIV",
+        "themes": [
+          "ankara",
+          "mimari",
+          "augustus",
+          "medrese",
+          "sof"
+        ],
+        "summary": "Hacı Bayram-ı Veli'nin ilim tedrisatı, burçak imecesi, sof esnafı ve 1427–1428 tarihli camisiyle Augustus Tapınağı'na komşu kurduğu ana medeniyet merkezi.",
+        "doc_path": "docs/05-mekan-diyalektigi-augustus-camii.md",
+        "related_ids": [
+          "hbv-0003",
+          "hbv-0011",
+          "hbv-0016",
+          "hbv-0017",
+          "hbv-0020"
+        ],
+        "sources": [
+          {
+            "author": "Fuat Bayramoğlu",
+            "work": "Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı",
+            "year": "1983"
+          },
+          {
+            "author": "Ahmet Hamdi Tanpınar",
+            "work": "Beş Şehir (Ankara)"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0503",
+        "title": "Kayseri (Somuncu Baba Buluşması)",
+        "name": "Kayseri",
+        "region": "ic-anadolu",
+        "role": "İntisap ve 'Bayram' Mahlası (~1399–1400)",
+        "period": "14.–15. yüzyıl geçişi",
+        "lat": 38.731,
+        "lon": 35.478,
+        "epistemic_tier": "T2-KRONIK",
+        "themes": [
+          "somuncu-baba",
+          "irşad",
+          "mahlas"
+        ],
+        "summary": "Numan bin Ahmed'in Şeyh Hâmid-i Velî (Somuncu Baba) ile bir Kurban Bayramı günü buluşarak zahiri müderrislikten bâtıni irfan eğitimine geçtiği şehir.",
+        "doc_path": "docs/01-biyografi-ve-donem.md",
+        "related_ids": [
+          "hbv-0005",
+          "hbv-0006",
+          "hbv-0201"
+        ],
+        "sources": [
+          {
+            "author": "Taşköprîzâde Ahmed Efendi",
+            "work": "eş-Şakâiku'n-Nu'mâniyye",
+            "year": "16. yy"
+          },
+          {
+            "author": "Lâmiî Çelebi",
+            "work": "Nefehâtü'l-Üns Tercümesi",
+            "year": "16. yy"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0504",
+        "title": "Aksaray (İrşad İcazeti Merkezi)",
+        "name": "Aksaray",
+        "region": "ic-anadolu",
+        "role": "Somuncu Baba'nın Vefatı ve İcazet (1412)",
+        "period": "1412",
+        "lat": 38.368,
+        "lon": 34.036,
+        "epistemic_tier": "T2-KRONIK",
+        "themes": [
+          "icazet",
+          "somuncu-baba",
+          "silsile"
+        ],
+        "summary": "Şam ve Hicaz yolculuğu sonrasında Somuncu Baba'nın yerleştiği ve 1412'de vefat etmeden önce Hacı Bayram-ı Veli'ye irşad icazeti verdiği merkez.",
+        "doc_path": "docs/01-biyografi-ve-donem.md",
+        "related_ids": [
+          "hbv-0009",
+          "hbv-0010",
+          "hbv-0201",
+          "hbv-0215"
+        ],
+        "sources": [
+          {
+            "author": "Lâmiî Çelebi",
+            "work": "Nefehâtü'l-Üns Tercümesi",
+            "year": "16. yy"
+          },
+          {
+            "author": "TDV İslâm Ansiklopedisi",
+            "work": "Somuncu Baba maddesi"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0505",
+        "title": "Bursa (Ulu Camii ve Celvetî Hattı)",
+        "name": "Bursa",
+        "region": "marmara-bursa",
+        "role": "Erken Tedris, Somuncu Baba & Celvetî Mirası",
+        "period": "14.–18. yüzyıl",
+        "lat": 40.183,
+        "lon": 29.061,
+        "epistemic_tier": "T2-KRONIK",
+        "themes": [
+          "bursa",
+          "celvetiyye",
+          "somuncu-baba"
+        ],
+        "summary": "Somuncu Baba'nın Ulu Camii açılışındaki sırrına ve daha sonra Akbıyık Sultan, Üftâde ve İsmail Hakkı Bursevî üzerinden Bayramî-Celvetî şerh geleneğine ev sahipliği yapan şehir.",
+        "doc_path": "docs/03-bayramiyye-seceresi-ve-kollari.md",
+        "related_ids": [
+          "hbv-0004",
+          "hbv-0007",
+          "hbv-0118",
+          "hbv-0210",
+          "hbv-0211",
+          "hbv-0213"
+        ],
+        "sources": [
+          {
+            "author": "Mustafa Kara",
+            "work": "Tasavvuf ve Tarikatlar Tarihi"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0506",
+        "title": "Edirne (Eski Cami ve II. Murad Görüşmesi)",
+        "name": "Edirne",
+        "region": "trakya-balkan",
+        "role": "Başkent Ziyareti, Vaaz ve Devlet–Tarikat Uzlaşısı",
+        "period": "1420'ler",
+        "lat": 41.677,
+        "lon": 26.556,
+        "epistemic_tier": "T2-KRONIK",
+        "themes": [
+          "edirne",
+          "devlet",
+          "ii-murad",
+          "fetih"
+        ],
+        "summary": "II. Murad'ın davetiyle gittiği dönemin Osmanlı başkenti. Eski Cami'deki vaazları ve sultanla kurduğu güven ilişkisi, Şeyh Bedreddin sonrası gergin atmosferi barışa çevirmiştir.",
+        "doc_path": "docs/02-1402-krizi-ve-bedreddin-mukayesesi.md",
+        "related_ids": [
+          "hbv-0013",
+          "hbv-0014"
+        ],
+        "sources": [
+          {
+            "author": "Âşıkpaşazâde",
+            "work": "Tevârîh-i Âl-i Osmân",
+            "year": "15. yy sonu"
+          },
+          {
+            "author": "Taşköprîzâde Ahmed Efendi",
+            "work": "eş-Şakâiku'n-Nu'mâniyye",
+            "year": "16. yy"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0507",
+        "title": "Göynük (Akşemseddin ve Ömer Sikkînî)",
+        "name": "Göynük",
+        "region": "marmara-bursa",
+        "role": "Şemsiyye ve Melâmiyye Kurucu Merkezi",
+        "period": "15. yüzyıl",
+        "lat": 40.4,
+        "lon": 30.788,
+        "epistemic_tier": "T2-KRONIK",
+        "themes": [
+          "semsiyye",
+          "melamet",
+          "tip"
+        ],
+        "summary": "Hacı Bayram'ın iki büyük kolunun kurucuları Akşemseddin ve Bıçakçı Ömer Dede'nin (Ömer Sikkînî) yerleştiği ve irşad yürüttüğü Batı Karadeniz/Marmara eşiği.",
+        "doc_path": "docs/06-halifeler-ve-kultur-ekosistemi.md",
+        "related_ids": [
+          "hbv-0203",
+          "hbv-0204"
+        ],
+        "sources": [
+          {
+            "author": "TDV İslâm Ansiklopedisi",
+            "work": "Akşemseddin maddesi"
+          },
+          {
+            "author": "Abdülbaki Gölpınarlı",
+            "work": "Melâmîlik ve Melâmîler",
+            "year": "1931"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0508",
+        "title": "Gelibolu (Yazıcıoğlu Kardeşler Kültür Ocağı)",
+        "name": "Gelibolu",
+        "region": "marmara-bursa",
+        "role": "Türkçe Edebiyat ve Halk Klasikleri Merkezi",
+        "period": "15. yüzyıl ortası",
+        "lat": 40.41,
+        "lon": 26.671,
+        "epistemic_tier": "T2-KRONIK",
+        "themes": [
+          "edebiyat",
+          "turkce",
+          "bayramiyye"
+        ],
+        "summary": "Yazıcıoğlu Mehmed'in Muhammediyye'yi ve Ahmed Bîcan'ın Envârü'l-Âşıkîn'i telif ederek Bayramî kültürünü Anadolu'dan Kırım ve Balkanlar'a yaydığı liman şehri.",
+        "doc_path": "docs/06-halifeler-ve-kultur-ekosistemi.md",
+        "related_ids": [
+          "hbv-0018",
+          "hbv-0205",
+          "hbv-0206"
+        ],
+        "sources": [
+          {
+            "author": "M. Fuat Köprülü",
+            "work": "Türk Edebiyatında İlk Mutasavvıflar"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0509",
+        "title": "İznik (Eşrefoğlu Rûmî ve Eşrefiyye)",
+        "name": "İznik",
+        "region": "marmara-bursa",
+        "role": "Bayramî–Kâdirî Etkileşim Merkezi",
+        "period": "15. yüzyıl",
+        "lat": 40.429,
+        "lon": 29.721,
+        "epistemic_tier": "T2-KRONIK",
+        "themes": [
+          "kadirilik",
+          "edebiyat"
+        ],
+        "summary": "Hacı Bayram-ı Veli'nin damadı Eşrefoğlu Rûmî'nin Müzekki'n-Nüfûs ve Divan'ı ile Bayramî irfanını Kâdirîlik'in Eşrefiyye koluyla buluşturduğu merkez.",
+        "doc_path": "docs/06-halifeler-ve-kultur-ekosistemi.md",
+        "related_ids": [
+          "hbv-0207"
+        ],
+        "sources": [
+          {
+            "author": "M. Fuat Köprülü",
+            "work": "Türk Edebiyatında İlk Mutasavvıflar"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0510",
+        "title": "İstanbul & Üsküdar (Fetih, Celvetiyye ve Melâmî Şerh)",
+        "name": "İstanbul",
+        "region": "marmara-bursa",
+        "role": "1453 Fethi, Hüdâyî Dergâhı ve Yüksek Kültür",
+        "period": "1453–17. yüzyıl",
+        "lat": 41.015,
+        "lon": 28.979,
+        "epistemic_tier": "T2-KRONIK",
+        "themes": [
+          "fetih",
+          "celvetiyye",
+          "melamet",
+          "siir-serhi"
+        ],
+        "summary": "Akşemseddin'in 1453 fethindeki rehberliği, Aziz Mahmud Hüdâyî'nin Üsküdar dergâhı ve Sarı Abdullah Efendi'nin Semerâtü'l-Fuâd şerhiyle Bayramî mirasının imparatorluk başkentindeki yansıması.",
+        "doc_path": "docs/06-halifeler-ve-kultur-ekosistemi.md",
+        "related_ids": [
+          "hbv-0019",
+          "hbv-0203",
+          "hbv-0212",
+          "hbv-0220"
+        ],
+        "sources": [
+          {
+            "author": "Taşköprîzâde Ahmed Efendi",
+            "work": "eş-Şakâiku'n-Nu'mâniyye",
+            "year": "16. yy"
+          },
+          {
+            "author": "Sarı Abdullah Efendi",
+            "work": "Semerâtü'l-Fuâd",
+            "year": "17. yy"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0511",
+        "title": "Hayrabolu, Trakya (Ahmed Sârbân)",
+        "name": "Hayrabolu",
+        "region": "trakya-balkan",
+        "role": "Rumeli Melâmîliği Geçiş Hattı",
+        "period": "16. yüzyıl ilk yarısı",
+        "lat": 41.213,
+        "lon": 27.107,
+        "epistemic_tier": "T2-KRONIK",
+        "themes": [
+          "melamet",
+          "trakya"
+        ],
+        "summary": "Ahmed Sârbân aracılığıyla Bayramî Melâmîliği'nin Orta Anadolu'dan Trakya ve Rumeli esnaf çevrelerine taşındığı geçiş noktası.",
+        "doc_path": "docs/03-bayramiyye-seceresi-ve-kollari.md",
+        "related_ids": [
+          "hbv-0217"
+        ],
+        "sources": [
+          {
+            "author": "Abdülbaki Gölpınarlı",
+            "work": "Melâmîlik ve Melâmîler",
+            "year": "1931"
+          }
+        ]
+      },
+      {
+        "id": "hbv-0512",
+        "title": "Bosna / Saraybosna (Hamza Bâlî ve Balkan Ağı)",
+        "name": "Bosna (Saraybosna)",
+        "region": "trakya-balkan",
+        "role": "Balkan Hamzavî / Melâmî Kültür Ağı",
+        "period": "16.–18. yüzyıl",
+        "lat": 43.856,
+        "lon": 18.413,
+        "epistemic_tier": "T4-ANALIZ",
+        "themes": [
+          "balkanlar",
+          "melamet",
+          "hamzaviyye"
+        ],
+        "summary": "Hamza Bâlî üzerinden Bosna ve Makedonya şehir kültüründe, esnaf çevrelerinde ve sivil dindarlık biçimlerinde derin iz bırakan Bayramî-Melâmî yayılımının batı ucu.",
+        "doc_path": "aydinlar-ve-okumalar/04-batili-literatur-ve-oryantalizm.md",
+        "related_ids": [
+          "hbv-0120",
+          "hbv-0219"
+        ],
+        "sources": [
+          {
+            "author": "Nathalie Clayer & Alexandre Popovic",
+            "work": "Balkanlar'da Tarikat Ağları ve Melâmîlik"
+          }
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "source": "hbv-0501",
+        "target": "hbv-0502",
+        "label": "Solfasol → Ankara (Tahsil ve Müderrislik)",
+        "epistemic_tier": "T2-KRONIK"
+      },
+      {
+        "source": "hbv-0502",
+        "target": "hbv-0503",
+        "label": "Ankara → Kayseri (Somuncu Baba Buluşması)",
+        "epistemic_tier": "T2-KRONIK"
+      },
+      {
+        "source": "hbv-0503",
+        "target": "hbv-0505",
+        "label": "Kayseri → Bursa (Ulu Camii Çevresi)",
+        "epistemic_tier": "T2-KRONIK"
+      },
+      {
+        "source": "hbv-0503",
+        "target": "hbv-0504",
+        "label": "Kayseri → Aksaray (İrşad İcazeti)",
+        "epistemic_tier": "T2-KRONIK"
+      },
+      {
+        "source": "hbv-0504",
+        "target": "hbv-0502",
+        "label": "Aksaray → Ankara (Bayramiyye Kuruluşu)",
+        "epistemic_tier": "T2-KRONIK"
+      },
+      {
+        "source": "hbv-0502",
+        "target": "hbv-0506",
+        "label": "Ankara → Edirne (II. Murad Daveti)",
+        "epistemic_tier": "T2-KRONIK"
+      },
+      {
+        "source": "hbv-0502",
+        "target": "hbv-0507",
+        "label": "Ankara → Göynük (Şemsiyye & Melâmiyye)",
+        "epistemic_tier": "T2-KRONIK"
+      },
+      {
+        "source": "hbv-0507",
+        "target": "hbv-0510",
+        "label": "Göynük → İstanbul (1453 Fethi)",
+        "epistemic_tier": "T2-KRONIK"
+      },
+      {
+        "source": "hbv-0502",
+        "target": "hbv-0508",
+        "label": "Ankara → Gelibolu (Yazıcıoğlu Ekolü)",
+        "epistemic_tier": "T2-KRONIK"
+      },
+      {
+        "source": "hbv-0502",
+        "target": "hbv-0509",
+        "label": "Ankara → İznik (Eşrefoğlu Rûmî)",
+        "epistemic_tier": "T2-KRONIK"
+      },
+      {
+        "source": "hbv-0505",
+        "target": "hbv-0510",
+        "label": "Bursa → Üsküdar (Celvetî Hattı)",
+        "epistemic_tier": "T2-KRONIK"
+      },
+      {
+        "source": "hbv-0506",
+        "target": "hbv-0511",
+        "label": "Edirne → Hayrabolu (Melâmî Yayılımı)",
+        "epistemic_tier": "T2-KRONIK"
+      },
+      {
+        "source": "hbv-0511",
+        "target": "hbv-0512",
+        "label": "Trakya → Bosna (Hamzavî Ağı)",
+        "epistemic_tier": "T4-ANALIZ"
       }
     ]
   }
