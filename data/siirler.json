@@ -1,0 +1,153 @@
+{
+  "meta": {
+    "title": "Hacı Bayram-ı Veli Şiir, Sözlükçe ve Şerh Külliyatı",
+    "version": "1.0.0",
+    "description": "Kamu malı 15. yüzyıl şiirlerinin yapılandırılmış dörtlükleri, sözlükçeleri, nüsha notları ve şerh özetleri."
+  },
+  "entries": [
+    {
+      "id": "hbv-0301",
+      "title": "Çalabım Bir Şâr Yaratmış",
+      "epistemic_tier": "T2-KRONIK",
+      "period": "15. yüzyıl başı",
+      "authenticity_status": "mutabakat",
+      "meter": "8'li hece ölçüsü (4+4), Eski Anadolu Türkçesi",
+      "central_metaphor": "Şehir (şâr), iki cihan ve taş yontma / inşa",
+      "doc_path": "metinler-ve-serhler/01-calabim-bir-sar-yaratmis.md",
+      "variant_notes": "Bazı yazmalarda 'şâr' yerine 'şehr/şehir', 'âresinde/bâzâresinde' yerine 'arasında/pazarında' biçimleri görülür.",
+      "themes": ["ontoloji", "emek", "sehir", "vahdet"],
+      "stanzas": [
+        ["Çalabım bir şâr yaratmış", "İki cihan âresinde", "Bakıcak dîdâr görünür", "Ol şârın kenâresinde"],
+        ["Ol şârda oklar atılır", "Gelür ciğere batılır", "Ârifler sözü satılır", "Ol şârın bâzâresinde"],
+        ["Şâkirdleri taş yonarlar", "Yonup üstâda sunarlar", "Çalab'ın ismin anarlar", "Ol taşın her pâresinde"],
+        ["Ol şârdan oklar atıldı", "Geldi ciğere batıldı", "Benim cânım da satıldı", "Ol şârın bâzâresinde"],
+        ["Bayramî kendüzin bilmez", "Bilüp dîvânelik kılmaz", "Bugün gelen yarın gelmez", "Ol şârın kenâresinde"]
+      ],
+      "glossary": [
+        { "term": "Çalab", "meaning": "Tanrı, Rab" },
+        { "term": "Şâr", "meaning": "Şehir, kale-şehir (insan kalbinin simgesi)" },
+        { "term": "Âresinde", "meaning": "Arasında (mülk ve melekût âlemleri arası)" },
+        { "term": "Dîdâr", "meaning": "Yüz, ilahi cemâl ve tecelli" },
+        { "term": "Şâkird", "meaning": "Çırak, öğrenci, tasavvuf yolcusu" },
+        { "term": "Pâre", "meaning": "Parça, zerre" },
+        { "term": "Kendüzin", "meaning": "Kendini, özünü" }
+      ],
+      "commentary_summary": "Sarı Abdullah Efendi ve İsmail Hakkı Bursevî, 'iki cihan arasındaki şehir'i insan kalbinin madde (mülk) ile mana (melekût) arasındaki köprü konumu olarak şerh eder. 'Şâkirdleri taş yonarlar' dizesi Ahi zanaatkârlığının epistemolojiye tercümesidir: insan hazır değil, emekle yontularak inşa edilen bir şehirdir.",
+      "sources": [
+        { "author": "Sarı Abdullah Efendi", "work": "Semerâtü'l-Fuâd", "year": "17. yy" },
+        { "author": "İsmail Hakkı Bursevî", "work": "Hacı Bayram-ı Veli İlahi Şerhleri" },
+        { "author": "Annemarie Schimmel", "work": "Mystical Dimensions of Islam" }
+      ]
+    },
+    {
+      "id": "hbv-0302",
+      "title": "N'oldu Bu Gönlüm",
+      "epistemic_tier": "T2-KRONIK",
+      "period": "15. yüzyıl başı",
+      "authenticity_status": "guclu-kabul",
+      "meter": "Lirik / tekrirli ilahi formu (mûsikî icrasına uygun)",
+      "central_metaphor": "Gönül yanması ve benlik zırhının kırılması",
+      "doc_path": "metinler-ve-serhler/02-noldu-bu-gonlum.md",
+      "variant_notes": "Tekrirli yapısı toplu zikir ve ilahi icrasına uygundur; kimi nüshalarda 'belâ-yı ekrem' dizesinde varyantlar bulunur.",
+      "themes": ["ask", "benlik", "bayram"],
+      "stanzas": [
+        ["N'oldu bu gönlüm n'oldu bu gönlüm", "Derd ü gamınla doldu bu gönlüm", "Yandı bu gönlüm yandı bu gönlüm", "Yanmada derman buldu bu gönlüm"],
+        ["Gerçi ki yandı gerçeğe yandı", "Rengine aşkın cümle boyandı", "Kendüde buldu kendüde buldu", "Matlabını hoş buldu bu gönlüm"],
+        ["Sevda-yı a'zam sevda-yı a'zam", "Belâ-yı ekrem belâ-yı ekrem", "Bana ne gam hem bana ne gam hem", "Aşkına hayran oldu bu gönlüm"],
+        ["Bayramî imdi Bayramî imdi", "Yâr ile bayram eyledi şimdi", "Hamd ü senâlar hamd ü senâlar", "Yâr ile bayram kıldı bu gönlüm"]
+      ],
+      "glossary": [
+        { "term": "Derd ü gam", "meaning": "Keder, içsel sancı ve hasret" },
+        { "term": "Matlab", "meaning": "Aranan, murat edilen gaye" },
+        { "term": "Sevdâ-yı a'zam", "meaning": "En büyük sevda / aşk" },
+        { "term": "Belâ-yı ekrem", "meaning": "En yüce imtihan / aşk belası" },
+        { "term": "Hamd ü senâ", "meaning": "Şükür ve övgü" }
+      ],
+      "commentary_summary": "Acı ve yanma bu ilahide kaçınılacak bir dert değil, benlik zırhını kıran şifa ('yanmada derman') olarak yorumlanır. Son dörtlükte 'Bayramî' mahlası ile kavuşma sevinci ('bayram') zarif bir tevriyede birleşir.",
+      "sources": [
+        { "author": "Fuat Bayramoğlu", "work": "Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı", "year": "1983" },
+        { "author": "M. Fuat Köprülü", "work": "Türk Edebiyatında İlk Mutasavvıflar" }
+      ]
+    },
+    {
+      "id": "hbv-0303",
+      "title": "Bilmek İstersen Seni",
+      "epistemic_tier": "T2-KRONIK",
+      "period": "15. yüzyıl başı",
+      "authenticity_status": "guclu-kabul",
+      "meter": "7'li hece ölçüsü, didaktik–irfanî ilahi",
+      "central_metaphor": "Can içre can (öz-bilgi / marifet-i nefs)",
+      "doc_path": "metinler-ve-serhler/03-bilmek-istersen-seni.md",
+      "variant_notes": "Üçüncü mısra bazı nüshalarda 'Geç cisminden bul anı' biçiminde kayıtlıdır.",
+      "themes": ["epistemoloji", "oz-bilgi", "tevhid"],
+      "stanzas": [
+        ["Bilmek istersen seni", "Can içre ara cânı", "Geç cânından bul anı", "Sen seni bil sen seni"],
+        ["Kim bildi ef'âlini", "Ol bildi sıfâtını", "Anda gördü zâtını", "Sen seni bil sen seni"],
+        ["Görünen sıfâtındır", "Anı gören zâtındır", "Gayrı ne hâcâtındır", "Sen seni bil sen seni"],
+        ["Kim ki hayrete vardı", "Nûra müstağrak oldu", "Tevhîd-i zâtı buldu", "Sen seni bil sen seni"],
+        ["Bayram özünü bildi", "Bileni anda buldu", "Bulan ol kendi oldu", "Sen seni bil sen seni"]
+      ],
+      "glossary": [
+        { "term": "Can içre can", "meaning": "Görünen canın içindeki hakiki öz" },
+        { "term": "Ef'âl", "meaning": "Fiiller, eylemler (tevhîd-i ef'âl)" },
+        { "term": "Sıfât", "meaning": "Nitelikler (tevhîd-i sıfât)" },
+        { "term": "Zât", "meaning": "Mutlak öz (tevhîd-i zât)" },
+        { "term": "Hayret", "meaning": "Zihinsel kalıpların ötesinde uyanış hâli" }
+      ],
+      "commentary_summary": "'Kendini bilen Rabbini bilir' düsturunu dört basamaklı bir epistemolojiye (yöneliş, ef'âl, sıfât, zât/hayret) tercüme eder. Yunus Emre'nin sade Türkçesini medrese kelam kavramlarıyla buluşturur.",
+      "sources": [
+        { "author": "M. Fuat Köprülü", "work": "Türk Edebiyatında İlk Mutasavvıflar" },
+        { "author": "Fuat Bayramoğlu", "work": "Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı", "year": "1983" }
+      ]
+    },
+    {
+      "id": "hbv-0304",
+      "title": "Hiç Kimse Çekebilmez",
+      "epistemic_tier": "T2-KRONIK",
+      "period": "15. yüzyıl",
+      "authenticity_status": "guclu-kabul",
+      "meter": "Aruz/hece geçişli hikemî beyitler",
+      "central_metaphor": "Pekçe yay (dünya düzeninin çetinliği ve tevekkül)",
+      "doc_path": "metinler-ve-serhler/04-tartismali-ve-atfedilen-siirler.md",
+      "variant_notes": "Farklı mecmualarda değişik beyit sırası ve küçük söyleyiş farklarıyla yer alır.",
+      "themes": ["hikmet", "tevekkul", "sir"],
+      "stanzas": [
+        ["Hiç kimse çekebilmez pekçe yaydır bu", "Hele bu gönüllere gönülce yaydır bu"],
+        ["Sırrın gözetip sakla sakın açma sakın", "Her bir hâle âkıl ol dîvâne yaydır bu"],
+        ["Bayramî'nin sözüdür hakikatli sözüdür", "Âşık olan anlar hep gerçek yaydır bu"]
+      ],
+      "glossary": [
+        { "term": "Pekçe yay", "meaning": "Gerilmesi ve taşınması güç yay; dünya sınavı" },
+        { "term": "Âkıl", "meaning": "Akıllı, ölçülü, basiretli" },
+        { "term": "Sırrın gözetmek", "meaning": "İçsel bilgiyi ve manevi emaneti korumak" }
+      ],
+      "commentary_summary": "Dünya hayatının zorluğunu 'pekçe yay' imgesiyle betimler; insanı hem acziyetini fark etmeye hem de sırrı koruyan akıl–aşk dengesiyle direnç kazanmaya çağırır.",
+      "sources": [
+        { "author": "Fuat Bayramoğlu", "work": "Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı", "year": "1983" },
+        { "author": "TDV İslâm Ansiklopedisi", "work": "Hacı Bayram-ı Velî maddesi" }
+      ]
+    },
+    {
+      "id": "hbv-0305",
+      "title": "Tartışmalı ve Mahlas Karışması İçeren Atıflar (Metin Tenkidi Özeti)",
+      "epistemic_tier": "T4-ANALIZ",
+      "period": "16.–19. yüzyıl mecmuaları",
+      "authenticity_status": "tartismali",
+      "meter": "Çeşitli nazım biçimleri",
+      "central_metaphor": "Bayramî mahlası ortaklığı ve nüsha tenkidi",
+      "doc_path": "metinler-ve-serhler/04-tartismali-ve-atfedilen-siirler.md",
+      "variant_notes": "'Bilmem Nideyim' ve bazı geç dönem cönk kayıtları erken kaynaklarda teyit edilememektedir.",
+      "themes": ["metin-tenkidi", "mahlas", "filoloji"],
+      "stanzas": [],
+      "glossary": [
+        { "term": "Nüsha tenkidi", "meaning": "Farklı el yazması kopyaları karşılaştırarak sahih metne ulaşma yöntemi" },
+        { "term": "Mahlas karışması", "meaning": "Aynı mahlası kullanan farklı şairlerin şiirlerinin tek bir isme atfedilmesi" }
+      ],
+      "commentary_summary": "Fuat Bayramoğlu ve Abdülbaki Gölpınarlı'nın ortaya koyduğu filolojik ölçütlere göre (erken nüsha tanıklığı, 15. yy Eski Anadolu Türkçesi uyumu, kavramsal çekirdek, mahlas ayrımı), geç dönem mecmualardaki pek çok atıf Hacı Bayram'ın kendisine değil sonraki Bayramî geleneğine aittir.",
+      "sources": [
+        { "author": "Fuat Bayramoğlu", "work": "Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı", "year": "1983" },
+        { "author": "Abdülbaki Gölpınarlı", "work": "Melâmîlik ve Melâmîler", "year": "1931" }
+      ]
+    }
+  ]
+}

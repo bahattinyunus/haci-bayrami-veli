@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hacı Bayram-ı Veli — İnteraktif Araştırma Arşivi</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <p class="eyebrow">AÇIK KAYNAKLI DÜŞÜNCE VE TASAVVUF ARŞİVİ</p>
+        <h1>Hacı Bayram-ı Veli <span>(1352–1430)</span></h1>
+        <p class="subtitle">
+          1402 Fetret Devri'nden İstanbul'un fethine ve Balkan Melâmîliğine uzanan
+          ilim, emek ve irfan ekosistemini dört katmanlı kaynak doğrulama ile keşfedin.
+        </p>
+      </div>
+      <div class="header-actions">
+        <button id="theme-toggle" class="btn-secondary" type="button" aria-label="Tema değiştir">
+          Koyu Tema
+        </button>
+        <a class="btn-link" href="../README.md">README'ye Dön</a>
+      </div>
+    </div>
+
+    <div class="container stats-bar" id="stats-bar" aria-label="Arşiv istatistikleri"></div>
+  </header>
+
+  <nav class="tabs-bar" aria-label="Arşiv bölümleri">
+    <div class="container tabs-inner" role="tablist">
+      <button class="tab-btn active" role="tab" aria-selected="true" data-tab="kronoloji">
+        Kronoloji
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="dusunurler">
+        Düşünürler Matrisi
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="secere">
+        Bayramiyye Şeceresi
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="siirler">
+        Şiir &amp; Şerh Okuyucu
+      </button>
+    </div>
+  </nav>
+
+  <main class="container main-content">
+    <!-- Kronoloji -->
+    <section id="tab-kronoloji" class="tab-panel active" role="tabpanel">
+      <div class="panel-controls">
+        <input
+          id="kron-search"
+          type="search"
+          class="search-input"
+          placeholder="Olay, mekân, tema veya kaynak ara..."
+          aria-label="Kronoloji içinde ara"
+        />
+        <div class="chip-group" id="kron-tier-filters" role="group" aria-label="Epistemik katman filtresi"></div>
+      </div>
+      <div id="kron-list" class="timeline-list"></div>
+    </section>
+
+    <!-- Düşünürler -->
+    <section id="tab-dusunurler" class="tab-panel" role="tabpanel" hidden>
+      <div class="panel-controls">
+        <input
+          id="dus-search"
+          type="search"
+          class="search-input"
+          placeholder="Yazar, eser, disiplin veya okuma merceği ara..."
+          aria-label="Düşünürler içinde ara"
+        />
+        <div class="chip-group" id="dus-cat-filters" role="group" aria-label="Kategori filtresi"></div>
+      </div>
+      <div id="dus-grid" class="card-grid"></div>
+    </section>
+
+    <!-- Şecere -->
+    <section id="tab-secere" class="tab-panel" role="tabpanel" hidden>
+      <div class="panel-controls">
+        <div class="chip-group" id="sec-branch-filters" role="group" aria-label="Bayramiyye kolu filtresi"></div>
+        <span class="hint-text">Ayrıntı için herhangi bir düğüme tıklayın.</span>
+      </div>
+      <div class="lineage-layout">
+        <div class="svg-wrapper">
+          <svg id="lineage-svg" viewBox="0 0 980 620" role="img" aria-label="Bayramiyye şecere grafiği"></svg>
+        </div>
+        <aside id="node-drawer" class="detail-drawer" aria-live="polite">
+          <p class="drawer-empty">Ayrıntılı biyografi, merkez ve silsile bağlantılarını görmek için soldaki şecereden bir şahsiyet seçin.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Şiirler -->
+    <section id="tab-siirler" class="tab-panel" role="tabpanel" hidden>
+      <div class="poem-layout">
+        <div class="poem-sidebar" id="poem-list" aria-label="Şiir listesi"></div>
+        <article class="poem-viewer" id="poem-viewer" aria-live="polite"></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>haci-bayrami-veli</strong> · CC BY-SA 4.0 ·
+        Tüm veriler <code>data/*.json</code> kaynaklarından otomatik derlenir.
+      </p>
+      <p class="footer-note">
+        Epistemik katmanlar: <strong>T1-ARSIV</strong> · <strong>T2-KRONIK</strong> ·
+        <strong>T3-MENKIBE</strong> · <strong>T4-ANALIZ</strong>
+      </p>
+    </div>
+  </footer>
+
+  <script src="data-bundle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

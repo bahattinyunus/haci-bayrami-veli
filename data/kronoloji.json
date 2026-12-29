@@ -1,0 +1,347 @@
+{
+  "meta": {
+    "title": "Hacı Bayram-ı Veli ve Bayramiyye Tarihsel Kronolojisi",
+    "version": "1.0.0",
+    "description": "1352'den Bayramiyye ve Melâmiyye mirasının 17. yüzyıl şerh geleneğine uzanan yapılandırılmış zaman çizelgesi."
+  },
+  "entries": [
+    {
+      "id": "hbv-0001",
+      "title": "Solfasol'da Doğum (Numan bin Ahmed)",
+      "year_start": 1352,
+      "year_end": null,
+      "approximate": true,
+      "hijri": "H. 753",
+      "period": "14. yüzyıl ortası",
+      "location": "Solfasol (Zülfazl), Ankara",
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["biyografi", "aile", "ankara"],
+      "summary": "Asıl adı Numan bin Ahmed (babası Koyunluca Ahmed) olan Hacı Bayram-ı Veli, Ankara'nın Solfasol köyünde dünyaya geldi. Geleneksel kaynakların çoğunluğu H. 753 (1352) tarihini verir; modern araştırmacılar yaklaşık işaretini korur.",
+      "sources": [
+        { "author": "Taşköprîzâde Ahmed Efendi", "work": "eş-Şakâiku'n-Nu'mâniyye", "year": "16. yy" },
+        { "author": "Fuat Bayramoğlu", "work": "Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı", "year": "1983" }
+      ]
+    },
+    {
+      "id": "hbv-0002",
+      "title": "Ankara'nın Osmanlı Hâkimiyetine Girişi",
+      "year_start": 1354,
+      "year_end": null,
+      "approximate": true,
+      "hijri": "H. 755",
+      "period": "14. yüzyıl ortası",
+      "location": "Ankara",
+      "epistemic_tier": "T4-ANALIZ",
+      "themes": ["siyaset", "ahi", "ankara"],
+      "summary": "Uzun süre Ahi teşkilatının yönetiminde kalan Ankara'nın Osmanlı egemenliğine girmesiyle şehirde medrese, esnaf ve tasavvuf çevrelerinin iç içe geçtiği yeni bir kurumsal zemin oluştu.",
+      "sources": [
+        { "author": "Halil İnalcık", "work": "Osmanlı İmparatorluğu Klasik Çağ (1300–1600)", "note": "Erken Ankara ve Ahi sürekliliği" }
+      ]
+    },
+    {
+      "id": "hbv-0003",
+      "title": "Kara Medrese'de Tahsil ve Müderrislik",
+      "year_start": 1375,
+      "year_end": 1395,
+      "approximate": true,
+      "hijri": "H. 777–798",
+      "period": "14. yüzyıl son çeyreği",
+      "location": "Ankara",
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["medrese", "ilim", "müderrislik"],
+      "summary": "Ankara'daki Kara Medrese'de (Melike Hatun Medresesi) tefsir, hadis, fıkıh ve kelam tahsil etti; ardından müderris olarak öğrenci yetiştirdi. Bu formasyon Bayramiyye'nin ilim–tasavvuf dengesini belirledi.",
+      "sources": [
+        { "author": "Taşköprîzâde Ahmed Efendi", "work": "eş-Şakâiku'n-Nu'mâniyye", "year": "16. yy" },
+        { "author": "TDV İslâm Ansiklopedisi", "work": "Hacı Bayram-ı Velî maddesi" }
+      ]
+    },
+    {
+      "id": "hbv-0004",
+      "title": "Bursa Medreselerinde Tedris Rivayeti",
+      "year_start": 1395,
+      "year_end": 1399,
+      "approximate": true,
+      "hijri": "H. 798–802",
+      "period": "14. yüzyıl sonu",
+      "location": "Bursa",
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["bursa", "ilim", "müderrislik"],
+      "summary": "Bazı erken kaynaklar Hacı Bayram'ın Ankara dışında Bursa'da da bir süre müderrislik yaptığını kaydeder; ancak görev süresi ve medresenin adı kesinleşmemiştir.",
+      "sources": [
+        { "author": "Lâmiî Çelebi", "work": "Nefehâtü'l-Üns Tercümesi", "year": "16. yy" },
+        { "author": "Ethem Cebecioğlu", "work": "Hacı Bayram-ı Veli" }
+      ]
+    },
+    {
+      "id": "hbv-0005",
+      "title": "Somuncu Baba ile Kayseri'de Buluşma",
+      "year_start": 1399,
+      "year_end": 1400,
+      "approximate": true,
+      "hijri": "H. 802",
+      "period": "14.–15. yüzyıl geçişi",
+      "location": "Kayseri",
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["irşad", "somuncu-baba", "mahlas"],
+      "summary": "Şeyh Hâmid-i Velî'nin (Somuncu Baba) davetiyle Kayseri'ye giderek Kurban Bayramı günü mürşidine kavuştu. Zahiri ilimden bâtıni irfan eğitimine geçişin dönüm noktasıdır.",
+      "sources": [
+        { "author": "Taşköprîzâde Ahmed Efendi", "work": "eş-Şakâiku'n-Nu'mâniyye", "year": "16. yy" },
+        { "author": "Lâmiî Çelebi", "work": "Nefehâtü'l-Üns Tercümesi", "year": "16. yy" }
+      ]
+    },
+    {
+      "id": "hbv-0006",
+      "title": "'Bayram' Mahlasının Verilmesi",
+      "year_start": 1400,
+      "year_end": null,
+      "approximate": true,
+      "hijri": "H. 802",
+      "period": "15. yüzyıl başı",
+      "location": "Kayseri",
+      "epistemic_tier": "T3-MENKIBE",
+      "themes": ["menkıbe", "mahlas", "somuncu-baba"],
+      "summary": "Kurban Bayramı gününde buluşmalarını 'İki bayramı birden kutladık' anlamındaki sözle karşılayan Somuncu Baba'nın Numan bin Ahmed'e 'Bayram' adını verdiği anlatılır.",
+      "sources": [
+        { "author": "Taşköprîzâde Ahmed Efendi", "work": "eş-Şakâiku'n-Nu'mâniyye", "year": "16. yy" },
+        { "author": "TDV İslâm Ansiklopedisi", "work": "Hacı Bayram-ı Velî maddesi" }
+      ]
+    },
+    {
+      "id": "hbv-0007",
+      "title": "Bursa Ulu Camii Çevresi ve Yolculuklar",
+      "year_start": 1400,
+      "year_end": 1402,
+      "approximate": true,
+      "hijri": "H. 802–804",
+      "period": "15. yüzyıl başı",
+      "location": "Bursa",
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["bursa", "silsile", "somuncu-baba"],
+      "summary": "Somuncu Baba'nın refakatinde Bursa Ulu Camii açılış dönemi ve Bursa irşad çevresinde bulundu; bu hat Mustafa Kara tarafından Bursa–Ankara–İstanbul zihniyet omurgasının ilk halkası olarak okunur.",
+      "sources": [
+        { "author": "Mustafa Kara", "work": "Tasavvuf ve Tarikatlar Tarihi" },
+        { "author": "Taşköprîzâde Ahmed Efendi", "work": "eş-Şakâiku'n-Nu'mâniyye", "year": "16. yy" }
+      ]
+    },
+    {
+      "id": "hbv-0008",
+      "title": "Ankara Savaşı ve Fetret Devri'nin Başlaması",
+      "year_start": 1402,
+      "year_end": 1413,
+      "approximate": false,
+      "hijri": "H. 804–816",
+      "period": "1402–1413 (Fetret Devri)",
+      "location": "Çubuk Ovası / Anadolu",
+      "epistemic_tier": "T4-ANALIZ",
+      "themes": ["kriz", "fetret-devri", "ankara"],
+      "summary": "Timur karşısındaki 1402 yenilgisi Osmanlı siyasi birliğini parçaladı ve 11 yıllık Fetret Devri'ni başlattı. Hacı Bayram-ı Veli'nin Ankara'daki toplumsal rehabilitasyon modeli doğrudan bu enkaz üzerinde yükseldi.",
+      "sources": [
+        { "author": "Halil İnalcık", "work": "Osmanlı İmparatorluğu Klasik Çağ (1300–1600)" },
+        { "author": "Ahmet Hamdi Tanpınar", "work": "Beş Şehir (Ankara)" }
+      ]
+    },
+    {
+      "id": "hbv-0009",
+      "title": "Şam ve Hicaz Yolculuğu ('Hacı' Unvanı)",
+      "year_start": 1403,
+      "year_end": 1411,
+      "approximate": true,
+      "hijri": "H. 805–814",
+      "period": "15. yüzyıl ilk çeyreği",
+      "location": "Şam – Hicaz – Aksaray",
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["hac", "yolculuk", "somuncu-baba"],
+      "summary": "Somuncu Baba ile birlikte Şam ve Hicaz güzergâhında seyahat etti, hac farizasını yerine getirerek 'Hacı' unvanını aldı ve ardından Aksaray'a döndü.",
+      "sources": [
+        { "author": "Lâmiî Çelebi", "work": "Nefehâtü'l-Üns Tercümesi", "year": "16. yy" },
+        { "author": "TDV İslâm Ansiklopedisi", "work": "Somuncu Baba maddesi" }
+      ]
+    },
+    {
+      "id": "hbv-0010",
+      "title": "Somuncu Baba'nın Vefatı ve İrşad İcazeti",
+      "year_start": 1412,
+      "year_end": null,
+      "approximate": false,
+      "hijri": "H. 815",
+      "period": "1412",
+      "location": "Aksaray",
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["silsile", "icazet", "somuncu-baba"],
+      "summary": "Şeyh Hâmid-i Velî'nin (Somuncu Baba) Aksaray'da vefatı üzerine Hacı Bayram-ı Veli, irşad icazetiyle Ankara'ya dönerek kendi eğitim ve irfan halkasını kurmaya başladı.",
+      "sources": [
+        { "author": "Lâmiî Çelebi", "work": "Nefehâtü'l-Üns Tercümesi", "year": "16. yy" },
+        { "author": "Fuat Bayramoğlu", "work": "Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı", "year": "1983" }
+      ]
+    },
+    {
+      "id": "hbv-0011",
+      "title": "Ankara'da Bayramiyye'nin Kuruluşu ve Burçak İmecesi",
+      "year_start": 1412,
+      "year_end": 1420,
+      "approximate": true,
+      "hijri": "H. 815–823",
+      "period": "1412–1420'ler",
+      "location": "Ankara",
+      "epistemic_tier": "T4-ANALIZ",
+      "themes": ["bayramiyye", "imece", "iktisat", "ahi"],
+      "summary": "Ankara'da ilim, ziraat (burçak imecesi), Ahi sof dokumacılığı ve sosyal yardımlaşmayı birleştiren yerli Anadolu tarikatı Bayramiyye kurumsal kimliğini kazandı.",
+      "sources": [
+        { "author": "Ömer Lütfi Barkan", "work": "Kolonizatör Türk Dervişleri ve Zaviyeler", "year": "1942" },
+        { "author": "Ethem Cebecioğlu", "work": "Hacı Bayram-ı Veli" }
+      ]
+    },
+    {
+      "id": "hbv-0012",
+      "title": "Şeyh Bedreddin Hadisesi ve Devletin Güvenlik Refleksi",
+      "year_start": 1416,
+      "year_end": 1420,
+      "approximate": false,
+      "hijri": "H. 819–823",
+      "period": "1416–1420",
+      "location": "Rumeli / Batı Anadolu / Serez",
+      "epistemic_tier": "T4-ANALIZ",
+      "themes": ["kriz", "seyh-bedreddin", "devlet"],
+      "summary": "Şeyh Bedreddin hareketinin bastırılması ve 1420'de Serez'de idamı, Osmanlı merkez idaresinde geniş kitleleri etrafında toplayan tüm mutasavvıflara karşı derin bir temkin yarattı.",
+      "sources": [
+        { "author": "Ahmet Yaşar Ocak", "work": "Osmanlı Toplumunda Zındıklar ve Mülhidler" },
+        { "author": "Halil İnalcık", "work": "Osmanlı İmparatorluğu Klasik Çağ (1300–1600)" }
+      ]
+    },
+    {
+      "id": "hbv-0013",
+      "title": "II. Murad'ın Edirne Çağrısı ve Eski Cami Vaazları",
+      "year_start": 1422,
+      "year_end": 1426,
+      "approximate": true,
+      "hijri": "H. 825–829",
+      "period": "1420'ler",
+      "location": "Edirne",
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["devlet", "edirne", "ii-murad"],
+      "summary": "Ankara'daki kalabalık nüfuz sebebiyle II. Murad tarafından Edirne'ye çağrılan Hacı Bayram, Eski Cami'de vaaz vererek şer'î yetkinliğini ve toplumsal barış çizgisini ortaya koydu.",
+      "sources": [
+        { "author": "Âşıkpaşazâde", "work": "Tevârîh-i Âl-i Osmân", "year": "15. yy sonu" },
+        { "author": "Taşköprîzâde Ahmed Efendi", "work": "eş-Şakâiku'n-Nu'mâniyye", "year": "16. yy" }
+      ]
+    },
+    {
+      "id": "hbv-0014",
+      "title": "İstanbul'un Fethi Müjdesi Rivayeti",
+      "year_start": 1425,
+      "year_end": null,
+      "approximate": true,
+      "hijri": "H. 828",
+      "period": "1420'ler",
+      "location": "Edirne",
+      "epistemic_tier": "T3-MENKIBE",
+      "themes": ["menkıbe", "fetih", "aksemseddin"],
+      "summary": "II. Murad'ın sorusu üzerine İstanbul'un fethinin kendisine değil, beşikteki şehzade II. Mehmed ile halifesi Akşemseddin'e nasip olacağını bildirdiği rivayet edilir.",
+      "sources": [
+        { "author": "Taşköprîzâde Ahmed Efendi", "work": "eş-Şakâiku'n-Nu'mâniyye", "year": "16. yy" }
+      ]
+    },
+    {
+      "id": "hbv-0015",
+      "title": "Vergi Muafiyeti ve 'Bir Buçuk Mürit' İmtihanı",
+      "year_start": 1426,
+      "year_end": null,
+      "approximate": true,
+      "hijri": "H. 829",
+      "period": "1420'ler",
+      "location": "Ankara",
+      "epistemic_tier": "T3-MENKIBE",
+      "themes": ["menkıbe", "vergi-muafiyeti", "oz-elestiri"],
+      "summary": "Müritlere tanınan vergi muafiyetinin suiistimal edilmesi üzerine kurulan çadır imtihanında hakiki mürit sayısının 'bir buçuk' olduğu bildirildi. Anlatı, nicelik/çıkar karşısında nitelik ve sadakat eleştirisi taşır.",
+      "sources": [
+        { "author": "Taşköprîzâde Ahmed Efendi", "work": "eş-Şakâiku'n-Nu'mâniyye", "year": "16. yy" },
+        { "author": "Halil İnalcık", "work": "Osmanlı İmparatorluğu Klasik Çağ (1300–1600)", "note": "Mali ve sosyo-ekonomik arka plan yorumu" }
+      ]
+    },
+    {
+      "id": "hbv-0016",
+      "title": "Hacı Bayram Camii'nin İnşası",
+      "year_start": 1427,
+      "year_end": 1428,
+      "approximate": false,
+      "hijri": "H. 831",
+      "period": "1427–1428",
+      "location": "Ulus, Ankara",
+      "epistemic_tier": "T1-ARSIV",
+      "themes": ["mimari", "augustus", "ankara", "vakıf"],
+      "summary": "Mimar Mehmed bin Ebubekir tarafından Augustus Tapınağı'nın (Monumentum Ancyranum) bitişiğinde inşa edilen cami, antik imparatorluk hafızasıyla sivil derviş tevazusunu aynı avluda buluşturdu.",
+      "sources": [
+        { "author": "Fuat Bayramoğlu", "work": "Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı", "year": "1983" },
+        { "author": "TDV İslâm Ansiklopedisi", "work": "Hacı Bayram-ı Velî Külliyesi maddesi" }
+      ]
+    },
+    {
+      "id": "hbv-0017",
+      "title": "Hacı Bayram-ı Veli'nin Vefatı ve Türbesi",
+      "year_start": 1429,
+      "year_end": 1430,
+      "approximate": true,
+      "hijri": "H. 833",
+      "period": "1429–1430",
+      "location": "Ankara",
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["vefat", "aksemseddin", "miras"],
+      "summary": "Ankara'da vefat etti; cenazesini halifesi Akşemseddin yıkadı. Türbesi caminin güneydoğu bitişiğine inşa edilerek yüzyıllar boyunca şehrin manevi ve toplumsal merkezi oldu.",
+      "sources": [
+        { "author": "Taşköprîzâde Ahmed Efendi", "work": "eş-Şakâiku'n-Nu'mâniyye", "year": "16. yy" },
+        { "author": "Fuat Bayramoğlu", "work": "Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı", "year": "1983" }
+      ]
+    },
+    {
+      "id": "hbv-0018",
+      "title": "Muhammediyye'nin Telifi (Yazıcıoğlu Mehmed)",
+      "year_start": 1449,
+      "year_end": null,
+      "approximate": false,
+      "hijri": "H. 853",
+      "period": "15. yüzyıl ortası",
+      "location": "Gelibolu",
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["edebiyat", "bayramiyye", "turkce"],
+      "summary": "Hacı Bayram'ın yetiştirdiği Yazıcıoğlu Mehmed, Anadolu ve Balkanlarda asırlarca okunacak Türkçe manzum klasik Muhammediyye'yi tamamladı.",
+      "sources": [
+        { "author": "M. Fuat Köprülü", "work": "Türk Edebiyatında İlk Mutasavvıflar" },
+        { "author": "TDV İslâm Ansiklopedisi", "work": "Yazıcıoğlu Mehmed maddesi" }
+      ]
+    },
+    {
+      "id": "hbv-0019",
+      "title": "İstanbul'un Fethi ve Akşemseddin'in Rehberliği",
+      "year_start": 1453,
+      "year_end": null,
+      "approximate": false,
+      "hijri": "H. 857",
+      "period": "1453",
+      "location": "İstanbul",
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["fetih", "aksemseddin", "devlet"],
+      "summary": "Halifesi Akşemseddin'in II. Mehmed'e gönderdiği mektuplar ve kuşatma sırasındaki manevi rehberliği, Ankara'daki Bayramî ocağının imparatorluk tarihine bıraktığı en görünür iz oldu.",
+      "sources": [
+        { "author": "Taşköprîzâde Ahmed Efendi", "work": "eş-Şakâiku'n-Nu'mâniyye", "year": "16. yy" },
+        { "author": "TDV İslâm Ansiklopedisi", "work": "Akşemseddin maddesi" }
+      ]
+    },
+    {
+      "id": "hbv-0020",
+      "title": "Cami Onarımı ve Evliya Çelebi'nin Ankara Gözlemleri",
+      "year_start": 1648,
+      "year_end": 1714,
+      "approximate": true,
+      "hijri": "H. 1058–1126",
+      "period": "17.–18. yüzyıl",
+      "location": "Ankara",
+      "epistemic_tier": "T1-ARSIV",
+      "themes": ["mimari", "sof", "sehir-kulturu"],
+      "summary": "17. yüzyılda Evliya Çelebi külliye çevresindeki canlı sof ticaretini ve kamusal maneviyatı kaydetti; 1714 onarımında cami Kütahya çinileri ve kalem işi bezemelerle bugünkü görünümüne yaklaştı.",
+      "sources": [
+        { "author": "Evliya Çelebi", "work": "Seyahatnâme", "year": "17. yy", "note": "Ankara bölümü" },
+        { "author": "TDV İslâm Ansiklopedisi", "work": "Hacı Bayram-ı Velî Külliyesi maddesi" }
+      ]
+    }
+  ]
+}

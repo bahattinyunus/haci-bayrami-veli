@@ -1,0 +1,406 @@
+#!/usr/bin/env python3
+"""Validate repository structure, JSON schemas, references, links, anchors, and bundle sync."""
+
+from __future__ import annotations
+
+import json
+import re
+import sys
+import unicodedata
+from collections import Counter
+from pathlib import Path
+from urllib.parse import unquote
+
+ROOT = Path(__file__).resolve().parent.parent
+ID_PATTERN = re.compile(r"^hbv-[0-9]{4}$")
+VALID_TIERS = {"T1-ARSIV", "T2-KRONIK", "T3-MENKIBE", "T4-ANALIZ"}
+VALID_CATEGORIES = {
+    "klasik-osmanli",
+    "cumhuriyet-aydinlari",
+    "akademik-tarih",
+    "batili-literatur",
+}
+VALID_AUTH_STATUS = {"mutabakat", "guclu-kabul", "tartismali"}
+
+REQUIRED_FILES = [
+    "README.md",
+    "LICENSE",
+    "CONTRIBUTING.md",
+    ".gitignore",
+    ".github/workflows/validate.yml",
+    "docs/01-biyografi-ve-donem.md",
+    "docs/02-1402-krizi-ve-bedreddin-mukayesesi.md",
+    "docs/03-bayramiyye-seceresi-ve-kollari.md",
+    "docs/04-iktisat-ahi-ahlaki-ve-sof.md",
+    "docs/05-mekan-diyalektigi-augustus-camii.md",
+    "docs/06-halifeler-ve-kultur-ekosistemi.md",
+    "docs/07-epistemik-metodoloji.md",
+    "aydinlar-ve-okumalar/01-klasik-osmanli-tanikliklari.md",
+    "aydinlar-ve-okumalar/02-cumhuriyet-aydinlari.md",
+    "aydinlar-ve-okumalar/03-akademik-tarih-ve-sosyoloji.md",
+    "aydinlar-ve-okumalar/04-batili-literatur-ve-oryantalizm.md",
+    "metinler-ve-serhler/01-calabim-bir-sar-yaratmis.md",
+    "metinler-ve-serhler/02-noldu-bu-gonlum.md",
+    "metinler-ve-serhler/03-bilmek-istersen-seni.md",
+    "metinler-ve-serhler/04-tartismali-ve-atfedilen-siirler.md",
+    "data/kronoloji.json",
+    "data/dusunurler-matrisi.json",
+    "data/secere-graf.json",
+    "data/siirler.json",
+    "schemas/entry-metadata.schema.json",
+    "schemas/kronoloji.schema.json",
+    "schemas/dusunurler-matrisi.schema.json",
+    "schemas/secere-graf.schema.json",
+    "schemas/siirler.schema.json",
+    "scripts/build_site_data.py",
+    "scripts/validate_archive.py",
+    "site/index.html",
+    "site/styles.css",
+    "site/app.js",
+    "site/data-bundle.js",
+]
+
+HEADING_RE = re.compile(r"^(#{1,6})\s+(.+?)\s*$")
+LINK_RE = re.compile(r"(?<!!)\[([^\]]+)\]\(([^)]+)\)")
+FENCE_RE = re.compile(r"^(`{3,}|~{3,})")
+
+
+def github_slug(heading: str) -> str:
+    """Approximate GitHub Markdown heading slugification with Turkish character handling."""
+    text = heading.strip()
+    # Strip simple inline Markdown formatting (backticks, emphasis, links)
+    text = re.sub(r"`([^`]*)`", r"\1", text)
+    text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
+    text = text.replace("*", "").replace("_", "")
+    # Map Turkish dotted capital İ -> i before lowercasing to avoid combining dot artifacts
+    text = text.replace("İ", "i").lower()
+    text = unicodedata.normalize("NFC", text)
+
+    chars: list[str] = []
+    for ch in text:
+        cat = unicodedata.category(ch)
+        if ch.isspace() or ch == "-":
+            chars.append("-" if ch.isspace() else "-")
+        elif cat.startswith(("L", "N")):
+            chars.append(ch)
+        # Drop punctuation / symbols (GitHub removes them without inserting hyphens)
+    slug = "".join(chars)
+    slug = slug.strip("-")
+    return slug
+
+
+def extract_headings(md_path: Path) -> set[str]:
+    slugs: set[str] = set()
+    counts: Counter[str] = Counter()
+    in_fence = False
+    fence_char = ""
+    fence_len = 0
+
+    for line in md_path.read_text(encoding="utf-8").splitlines():
+        fence_match = FENCE_RE.match(line.lstrip())
+        if fence_match:
+            token = fence_match.group(1)
+            if not in_fence:
+                in_fence = True
+                fence_char = token[0]
+                fence_len = len(token)
+            elif token[0] == fence_char and len(token) >= fence_len:
+                in_fence = False
+            continue
+        if in_fence:
+            continue
+
+        m = HEADING_RE.match(line)
+        if m:
+            base = github_slug(m.group(2))
+            if not base:
+                continue
+            idx = counts[base]
+            counts[base] += 1
+            slug = base if idx == 0 else f"{base}-{idx}"
+            slugs.add(slug)
+    return slugs
+
+
+def iter_markdown_links(md_path: Path) -> list[tuple[int, str]]:
+    links: list[tuple[int, str]] = []
+    in_fence = False
+    fence_char = ""
+    fence_len = 0
+
+    for lineno, line in enumerate(md_path.read_text(encoding="utf-8").splitlines(), start=1):
+        fence_match = FENCE_RE.match(line.lstrip())
+        if fence_match:
+            token = fence_match.group(1)
+            if not in_fence:
+                in_fence = True
+                fence_char = token[0]
+                fence_len = len(token)
+            elif token[0] == fence_char and len(token) >= fence_len:
+                in_fence = False
+            continue
+        if in_fence:
+            continue
+
+        for match in LINK_RE.finditer(line):
+            links.append((lineno, match.group(2).strip()))
+    return links
+
+
+def validate_entry_base(
+    entry: dict,
+    source_name: str,
+    seen_ids: dict[str, str],
+    tier_counts: Counter[str],
+    errors: list[str],
+) -> None:
+    if not isinstance(entry, dict):
+        errors.append(f"{source_name}: kayıt bir nesne değil.")
+        return
+
+    eid = entry.get("id")
+    if not isinstance(eid, str) or not ID_PATTERN.match(eid):
+        errors.append(f"{source_name}: geçersiz id biçimi: {eid!r}")
+    elif eid in seen_ids:
+        errors.append(f"{source_name}: yinelenen id {eid} (önceki: {seen_ids[eid]})")
+    else:
+        seen_ids[eid] = source_name
+
+    for field in ("title", "period"):
+        val = entry.get(field)
+        if not isinstance(val, str) or not val.strip():
+            errors.append(f"{source_name} [{eid}]: '{field}' boş veya eksik.")
+
+    tier = entry.get("epistemic_tier")
+    if tier not in VALID_TIERS:
+        errors.append(f"{source_name} [{eid}]: geçersiz epistemic_tier: {tier!r}")
+    else:
+        tier_counts[tier] += 1
+
+    if "themes" in entry:
+        if not isinstance(entry["themes"], list) or not all(
+            isinstance(t, str) and t.strip() for t in entry["themes"]
+        ):
+            errors.append(f"{source_name} [{eid}]: 'themes' geçerli string dizisi olmalı.")
+
+    sources = entry.get("sources")
+    if not isinstance(sources, list) or len(sources) < 1:
+        errors.append(f"{source_name} [{eid}]: 'sources' en az 1 kaynak içermeli.")
+    else:
+        for i, src in enumerate(sources):
+            if not isinstance(src, dict):
+                errors.append(f"{source_name} [{eid}]: sources[{i}] nesne değil.")
+                continue
+            for req in ("author", "work"):
+                val = src.get(req)
+                if not isinstance(val, str) or not val.strip():
+                    errors.append(f"{source_name} [{eid}]: sources[{i}].{req} boş veya eksik.")
+
+
+def main() -> int:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+
+    errors: list[str] = []
+
+    # 1. Required files
+    for rel in REQUIRED_FILES:
+        if not (ROOT / rel).exists():
+            errors.append(f"Eksik zorunlu dosya: {rel}")
+
+    # 2. Parse all schemas
+    for schema_path in sorted((ROOT / "schemas").glob("*.json")):
+        try:
+            data = json.loads(schema_path.read_text(encoding="utf-8"))
+            if not isinstance(data, dict) or "$schema" not in data:
+                errors.append(f"{schema_path.relative_to(ROOT)}: '$schema' alanı eksik.")
+        except json.JSONDecodeError as exc:
+            errors.append(f"{schema_path.relative_to(ROOT)}: JSON sözdizimi hatası: {exc}")
+
+    # 3. Validate datasets
+    seen_ids: dict[str, str] = {}
+    tier_counts: Counter[str] = Counter()
+    dataset_counts: dict[str, int] = {}
+
+    def load_json(rel: str) -> dict | None:
+        path = ROOT / rel
+        if not path.exists():
+            return None
+        try:
+            return json.loads(path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as exc:
+            errors.append(f"{rel}: JSON sözdizimi hatası: {exc}")
+            return None
+
+    # Kronoloji
+    kron = load_json("data/kronoloji.json")
+    if isinstance(kron, dict):
+        entries = kron.get("entries", [])
+        dataset_counts["kronoloji"] = len(entries)
+        for entry in entries:
+            validate_entry_base(entry, "data/kronoloji.json", seen_ids, tier_counts, errors)
+            if not isinstance(entry.get("year_start"), int):
+                errors.append(f"data/kronoloji.json [{entry.get('id')}]: year_start tam sayı olmalı.")
+            if not isinstance(entry.get("approximate"), bool):
+                errors.append(f"data/kronoloji.json [{entry.get('id')}]: approximate bool olmalı.")
+            for req in ("location", "summary"):
+                if not isinstance(entry.get(req), str) or not entry[req].strip():
+                    errors.append(f"data/kronoloji.json [{entry.get('id')}]: '{req}' boş veya eksik.")
+
+    # Düşünürler Matrisi
+    dus = load_json("data/dusunurler-matrisi.json")
+    if isinstance(dus, dict):
+        entries = dus.get("entries", [])
+        dataset_counts["dusunurler"] = len(entries)
+        cat_ids = {c.get("id") for c in dus.get("categories", []) if isinstance(c, dict)}
+        for entry in entries:
+            validate_entry_base(entry, "data/dusunurler-matrisi.json", seen_ids, tier_counts, errors)
+            cat = entry.get("category")
+            if cat not in VALID_CATEGORIES or cat not in cat_ids:
+                errors.append(f"data/dusunurler-matrisi.json [{entry.get('id')}]: geçersiz category: {cat!r}")
+            for req in ("name", "discipline", "primary_work", "lens", "summary"):
+                if not isinstance(entry.get(req), str) or not entry[req].strip():
+                    errors.append(f"data/dusunurler-matrisi.json [{entry.get('id')}]: '{req}' boş veya eksik.")
+
+    # Şecere Grafiği
+    sec = load_json("data/secere-graf.json")
+    if isinstance(sec, dict):
+        branches = sec.get("branches", [])
+        branch_ids = {b.get("id") for b in branches if isinstance(b, dict)}
+        nodes = sec.get("nodes", [])
+        edges = sec.get("edges", [])
+        dataset_counts["secere_nodes"] = len(nodes)
+        dataset_counts["secere_edges"] = len(edges)
+        node_ids: set[str] = set()
+        for node in nodes:
+            validate_entry_base(node, "data/secere-graf.json", seen_ids, tier_counts, errors)
+            nid = node.get("id")
+            if isinstance(nid, str):
+                node_ids.add(nid)
+            if node.get("branch") not in branch_ids:
+                errors.append(f"data/secere-graf.json [{nid}]: tanımsız branch: {node.get('branch')!r}")
+            if not isinstance(node.get("generation"), int) or node["generation"] < 0:
+                errors.append(f"data/secere-graf.json [{nid}]: geçersiz generation.")
+            for req in ("name", "role", "center", "summary"):
+                if not isinstance(node.get(req), str) or not node[req].strip():
+                    errors.append(f"data/secere-graf.json [{nid}]: '{req}' boş veya eksik.")
+
+        seen_edges: set[tuple[str, str]] = set()
+        for idx, edge in enumerate(edges):
+            src = edge.get("source")
+            tgt = edge.get("target")
+            if src not in node_ids:
+                errors.append(f"data/secere-graf.json edge[{idx}]: tanımsız source: {src!r}")
+            if tgt not in node_ids:
+                errors.append(f"data/secere-graf.json edge[{idx}]: tanımsız target: {tgt!r}")
+            if src == tgt:
+                errors.append(f"data/secere-graf.json edge[{idx}]: self-loop tespit edildi ({src}).")
+            pair = (src, tgt)
+            if pair in seen_edges:
+                errors.append(f"data/secere-graf.json edge[{idx}]: yinelenen kenar {pair}.")
+            seen_edges.add(pair)
+            if edge.get("epistemic_tier") not in VALID_TIERS:
+                errors.append(f"data/secere-graf.json edge[{idx}]: geçersiz epistemic_tier.")
+            if not isinstance(edge.get("relation"), str) or not edge["relation"].strip():
+                errors.append(f"data/secere-graf.json edge[{idx}]: 'relation' boş.")
+
+    # Şiirler
+    sii = load_json("data/siirler.json")
+    if isinstance(sii, dict):
+        entries = sii.get("entries", [])
+        dataset_counts["siirler"] = len(entries)
+        for entry in entries:
+            validate_entry_base(entry, "data/siirler.json", seen_ids, tier_counts, errors)
+            if entry.get("authenticity_status") not in VALID_AUTH_STATUS:
+                errors.append(f"data/siirler.json [{entry.get('id')}]: geçersiz authenticity_status.")
+            doc_path = entry.get("doc_path")
+            if doc_path and not (ROOT / doc_path).exists():
+                errors.append(f"data/siirler.json [{entry.get('id')}]: doc_path bulunamadı: {doc_path}")
+
+    # 4. Validate Markdown relative links and anchors
+    md_files = [
+        ROOT / "README.md",
+        ROOT / "CONTRIBUTING.md",
+        *sorted((ROOT / "docs").glob("*.md")),
+        *sorted((ROOT / "aydinlar-ve-okumalar").glob("*.md")),
+        *sorted((ROOT / "metinler-ve-serhler").glob("*.md")),
+    ]
+    md_files = [p for p in md_files if p.exists()]
+    heading_cache: dict[Path, set[str]] = {p.resolve(): extract_headings(p) for p in md_files}
+
+    checked_links = 0
+    for md_path in md_files:
+        for lineno, raw_target in iter_markdown_links(md_path):
+            if raw_target.startswith(("http://", "https://", "mailto:", "tel:")):
+                continue
+            checked_links += 1
+            if "#" in raw_target:
+                file_part, anchor_part = raw_target.split("#", 1)
+            else:
+                file_part, anchor_part = raw_target, ""
+
+            if file_part:
+                target_path = (md_path.parent / unquote(file_part)).resolve()
+            else:
+                target_path = md_path.resolve()
+
+            if not target_path.exists():
+                errors.append(
+                    f"{md_path.relative_to(ROOT)}:{lineno}: kırık dosya bağlantısı -> {raw_target}"
+                )
+                continue
+
+            if anchor_part and target_path.suffix.lower() == ".md":
+                decoded_anchor = unquote(anchor_part)
+                norm_anchor = github_slug(decoded_anchor)
+                anchors = heading_cache.get(target_path)
+                if anchors is None:
+                    anchors = extract_headings(target_path)
+                    heading_cache[target_path] = anchors
+                if decoded_anchor not in anchors and norm_anchor not in anchors:
+                    errors.append(
+                        f"{md_path.relative_to(ROOT)}:{lineno}: kırık başlık çapası -> {raw_target}"
+                    )
+
+    # 5. Verify site/data-bundle.js sync
+    try:
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import build_site_data  # type: ignore
+
+        bundle_path = ROOT / "site" / "data-bundle.js"
+        if bundle_path.exists():
+            expected = build_site_data.build_bundle_content()
+            actual = bundle_path.read_text(encoding="utf-8")
+            if actual != expected:
+                errors.append("site/data-bundle.js data/*.json ile güncel değil.")
+    except Exception as exc:
+        errors.append(f"site/data-bundle.js senkronizasyon kontrolü başarısız: {exc}")
+
+    # Report
+    print("=== Hacı Bayram-ı Veli Arşiv Doğrulama Raporu ===")
+    print(f"Markdown dosyası: {len(md_files)} | Denetlenen yerel bağlantı/çapa: {checked_links}")
+    print(
+        "Veri kayıtları: "
+        f"kronoloji={dataset_counts.get('kronoloji', 0)}, "
+        f"düşünürler={dataset_counts.get('dusunurler', 0)}, "
+        f"şecere_düğüm={dataset_counts.get('secere_nodes', 0)}, "
+        f"şecere_kenar={dataset_counts.get('secere_edges', 0)}, "
+        f"şiirler={dataset_counts.get('siirler', 0)}"
+    )
+    print(
+        "Epistemik dağılım: "
+        + ", ".join(f"{t}={tier_counts.get(t, 0)}" for t in sorted(VALID_TIERS))
+    )
+
+    if errors:
+        print(f"\n[BAŞARISIZ] {len(errors)} hata bulundu:")
+        for err in errors:
+            print(f"  - {err}")
+        return 1
+
+    print("\n[TAMAM] Tüm şema, bütünlük, bağlantı, çapa ve paket kontrolleri başarıyla geçti.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

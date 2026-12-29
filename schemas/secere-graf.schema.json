@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/bahattinyunus/haci-bayrami-veli/schemas/secere-graf.schema.json",
+  "title": "HaciBayramiVeliSecereGraf",
+  "type": "object",
+  "required": ["meta", "branches", "nodes", "edges"],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["title", "version", "description"],
+      "properties": {
+        "title": { "type": "string" },
+        "version": { "type": "string" },
+        "description": { "type": "string" }
+      }
+    },
+    "branches": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "color"],
+        "properties": {
+          "id": { "type": "string" },
+          "label": { "type": "string" },
+          "color": { "type": "string" }
+        }
+      }
+    },
+    "nodes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "allOf": [
+          { "$ref": "entry-metadata.schema.json" },
+          {
+            "type": "object",
+            "required": ["name", "role", "branch", "generation", "center", "summary"],
+            "properties": {
+              "name": { "type": "string", "minLength": 1 },
+              "role": { "type": "string", "minLength": 1 },
+              "branch": { "type": "string", "minLength": 1 },
+              "generation": { "type": "integer", "minimum": 0 },
+              "center": { "type": "string", "minLength": 1 },
+              "works": {
+                "type": "array",
+                "items": { "type": "string" }
+              },
+              "summary": { "type": "string", "minLength": 1 }
+            }
+          }
+        ]
+      }
+    },
+    "edges": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["source", "target", "relation", "epistemic_tier"],
+        "properties": {
+          "source": { "type": "string", "pattern": "^hbv-[0-9]{4}$" },
+          "target": { "type": "string", "pattern": "^hbv-[0-9]{4}$" },
+          "relation": { "type": "string", "minLength": 1 },
+          "note": { "type": "string" },
+          "epistemic_tier": {
+            "type": "string",
+            "enum": ["T1-ARSIV", "T2-KRONIK", "T3-MENKIBE", "T4-ANALIZ"]
+          }
+        }
+      }
+    }
+  }
+}

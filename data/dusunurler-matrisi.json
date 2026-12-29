@@ -1,0 +1,337 @@
+{
+  "meta": {
+    "title": "Düşünürler, Klasik Kaynaklar ve Araştırmacılar Matrisi",
+    "version": "1.0.0",
+    "description": "15. yüzyıldan günümüze Hacı Bayram-ı Veli ve Bayramiyye literatürünün disiplinlerarası okuma indeksi."
+  },
+  "categories": [
+    { "id": "klasik-osmanli", "label": "Klasik Osmanlı" },
+    { "id": "cumhuriyet-aydinlari", "label": "Cumhuriyet Aydınları" },
+    { "id": "akademik-tarih", "label": "Akademik Tarih" },
+    { "id": "batili-literatur", "label": "Batılı Literatür" }
+  ],
+  "entries": [
+    {
+      "id": "hbv-0101",
+      "title": "Âşıkpaşazâde — Erken Osmanlı Tarih Yazımı",
+      "name": "Âşıkpaşazâde",
+      "category": "klasik-osmanli",
+      "period": "15. yy sonu",
+      "discipline": "Osmanlı Tarihi",
+      "primary_work": "Tevârîh-i Âl-i Osmân",
+      "lens": "Kuruluş dönemi dört zümresi ve Ankara merkezli manevi otorite",
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["devlet", "ahi", "ankara"],
+      "summary": "Hacı Bayram'ı erken Osmanlı siyasi ve toplumsal ağı içinde konumlandırır; II. Murad devrindeki dikkat ve ardından gelen güven ortamını canlı hafıza içinden aktarır.",
+      "sources": [
+        { "author": "Âşıkpaşazâde", "work": "Tevârîh-i Âl-i Osmân", "year": "15. yy sonu" }
+      ]
+    },
+    {
+      "id": "hbv-0102",
+      "title": "Taşköprîzâde — Ulema ve Meşayih Biyografisi",
+      "name": "Taşköprîzâde Ahmed Efendi",
+      "category": "klasik-osmanli",
+      "period": "16. yy",
+      "discipline": "Osmanlı Ulema Tarihi",
+      "primary_work": "eş-Şakâiku'n-Nu'mâniyye",
+      "lens": "İlim–tasavvuf birliği, Edirne ziyareti ve Fetih müjdesi",
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["medrese", "fetih", "somuncu-baba"],
+      "summary": "Hacı Bayram'ın müderrislik mertebesini, Kayseri'de Somuncu Baba ile buluşmasını ve Edirne Eski Cami vaazını klasik Osmanlı yazımına kazandıran ana biyografik kaynaktır.",
+      "sources": [
+        { "author": "Taşköprîzâde Ahmed Efendi", "work": "eş-Şakâiku'n-Nu'mâniyye", "year": "16. yy" }
+      ]
+    },
+    {
+      "id": "hbv-0103",
+      "title": "Lâmiî Çelebi — Tasavvuf Tabakatı",
+      "name": "Lâmiî Çelebi",
+      "category": "klasik-osmanli",
+      "period": "16. yy",
+      "discipline": "Tasavvuf Tarihi",
+      "primary_work": "Nefehâtü'l-Üns Tercümesi",
+      "lens": "Silsile sürekliliği ve Anadolu irşad ağı",
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["silsile", "somuncu-baba", "bayramiyye"],
+      "summary": "Abdurrahman Câmî'nin klasik tabakatına Anadolu sufilerini ekleyerek Hacı Bayram'ın silsilesini ve halife halkasını sistematik bir haritaya yerleştirir.",
+      "sources": [
+        { "author": "Lâmiî Çelebi", "work": "Nefehâtü'l-Üns Tercümesi", "year": "16. yy" }
+      ]
+    },
+    {
+      "id": "hbv-0104",
+      "title": "Sarı Abdullah Efendi — Melâmet ve Şerh",
+      "name": "Sarı Abdullah Efendi",
+      "category": "klasik-osmanli",
+      "period": "17. yy",
+      "discipline": "Bayramî–Melâmî Şerh Geleneği",
+      "primary_work": "Semerâtü'l-Fuâd",
+      "lens": "Melâmet neşvesi, riyasızlık ve 'şâr' metaforu şerhi",
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["melamet", "siir-serhi", "vahdet"],
+      "summary": "Bürokrat ve Melâmî müellif olarak 'Çalabım bir şâr yaratmış' ilahisinin vahdet-i vücut ve insan-ı kâmil bağlamındaki en derin erken şerhlerinden birini sunar.",
+      "sources": [
+        { "author": "Sarı Abdullah Efendi", "work": "Semerâtü'l-Fuâd", "year": "17. yy" }
+      ]
+    },
+    {
+      "id": "hbv-0105",
+      "title": "Evliya Çelebi — Ankara Şehir ve Sof Kültürü",
+      "name": "Evliya Çelebi",
+      "category": "klasik-osmanli",
+      "period": "17. yy",
+      "discipline": "Seyahat ve Şehir Tarihi",
+      "primary_work": "Seyahatnâme",
+      "lens": "Ankara şehir kültürü, sof ticareti ve kamusal maneviyat",
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["ankara", "sof", "ahi"],
+      "summary": "Hacı Bayram Camii ve Türbesi'nin Ankara'nın yalnızca dinî değil, toplumsal ve ticari kalbi olduğunu gözlemler.",
+      "sources": [
+        { "author": "Evliya Çelebi", "work": "Seyahatnâme", "year": "17. yy", "note": "Ankara bölümü" }
+      ]
+    },
+    {
+      "id": "hbv-0106",
+      "title": "İsmail Hakkı Bursevî — Celvetî İlahi Şerhleri",
+      "name": "İsmail Hakkı Bursevî",
+      "category": "klasik-osmanli",
+      "period": "17.–18. yy",
+      "discipline": "Tefsir ve Tasavvuf Felsefesi",
+      "primary_work": "Hacı Bayram-ı Veli İlahi Şerhleri",
+      "lens": "Mülk ve melekût arasında kalp-şehir ontolojisi",
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["celvetiyye", "siir-serhi", "ontoloji"],
+      "summary": "İlahideki 'iki cihan arasında kurulan şehir' imgesini insan kalbinin madde ve mana âlemleri arasındaki köprü konumu olarak şerh eder.",
+      "sources": [
+        { "author": "İsmail Hakkı Bursevî", "work": "Hacı Bayram-ı Veli İlahi Şerhleri" }
+      ]
+    },
+    {
+      "id": "hbv-0107",
+      "title": "Mehmet Ali Aynî — İlk Modern Monografi",
+      "name": "Mehmet Ali Aynî",
+      "category": "cumhuriyet-aydinlari",
+      "period": "1925",
+      "discipline": "Felsefe ve Tasavvuf Tarihi",
+      "primary_work": "Hacı Bayram Velî",
+      "lens": "Hurafelerden arınmış ahlâk filozofu ve eğitimci",
+      "epistemic_tier": "T4-ANALIZ",
+      "themes": ["ahlak", "egitim", "cumhuriyet"],
+      "summary": "Cumhuriyet'in ilk yıllarında Hacı Bayram üzerine modern yöntemle yazılmış ilk müstakil monografiyi kaleme alarak onu akıl ile sezgiyi uzlaştıran bir düşünür olarak sunar.",
+      "sources": [
+        { "author": "Mehmet Ali Aynî", "work": "Hacı Bayram Velî", "year": "1925" }
+      ]
+    },
+    {
+      "id": "hbv-0108",
+      "title": "M. Fuat Köprülü — Türkçe Kültür Hattı",
+      "name": "M. Fuat Köprülü",
+      "category": "cumhuriyet-aydinlari",
+      "period": "20. yy",
+      "discipline": "Edebiyat Tarihi",
+      "primary_work": "Türk Edebiyatında İlk Mutasavvıflar",
+      "lens": "Yunus Emre dilinin 15. yy taşıyıcısı ve halk kültürü kurucusu",
+      "epistemic_tier": "T4-ANALIZ",
+      "themes": ["turkce", "edebiyat", "yunus-emre"],
+      "summary": "Hacı Bayram'ın duru Türkçe ilahilerini ve halifelerinin (Yazıcıoğlu, Eşrefoğlu) halk klasiklerini Osmanlı kültürünün mayası olarak değerlendirir.",
+      "sources": [
+        { "author": "M. Fuat Köprülü", "work": "Türk Edebiyatında İlk Mutasavvıflar" }
+      ]
+    },
+    {
+      "id": "hbv-0109",
+      "title": "Ahmet Hamdi Tanpınar — Ankara Sentezi",
+      "name": "Ahmet Hamdi Tanpınar",
+      "category": "cumhuriyet-aydinlari",
+      "period": "20. yy",
+      "discipline": "Edebiyat ve Estetik",
+      "primary_work": "Beş Şehir (Ankara)",
+      "lens": "Ankara'nın ruhu, Augustus–Cami sentezi, 1402 sonrası millî terkip",
+      "epistemic_tier": "T4-ANALIZ",
+      "themes": ["ankara", "augustus", "medeniyet"],
+      "summary": "Augustus Tapınağı ile Hacı Bayram Camii'nin yan yanalığını yıkmadan aşan Anadolu sürekliliğinin en güçlü edebî ve tarih felsefesi metnine dönüştürür.",
+      "sources": [
+        { "author": "Ahmet Hamdi Tanpınar", "work": "Beş Şehir", "note": "Ankara bölümü" }
+      ]
+    },
+    {
+      "id": "hbv-0110",
+      "title": "Abdülbaki Gölpınarlı — İkinci Devre Melâmîlik",
+      "name": "Abdülbaki Gölpınarlı",
+      "category": "cumhuriyet-aydinlari",
+      "period": "20. yy",
+      "discipline": "Tasavvuf Tarihi ve Metin Tenkidi",
+      "primary_work": "Melâmîlik ve Melâmîler",
+      "lens": "Emekçi, riyasız ve gösterişsiz vahdet ahlâkı",
+      "epistemic_tier": "T4-ANALIZ",
+      "themes": ["melamet", "emek", "metin-tenkidi"],
+      "summary": "Hacı Bayram'ı İkinci Devre Melâmîliği'nin kaynağı olarak inceler; vakıf parasına tamah etmeyen, el emeğiyle geçinen derviş ahlâkını öne çıkarır.",
+      "sources": [
+        { "author": "Abdülbaki Gölpınarlı", "work": "Melâmîlik ve Melâmîler", "year": "1931" }
+      ]
+    },
+    {
+      "id": "hbv-0111",
+      "title": "Nurettin Topçu — Aktif Tevekkül ve Hareket",
+      "name": "Nurettin Topçu",
+      "category": "cumhuriyet-aydinlari",
+      "period": "20. yy",
+      "discipline": "Ahlâk Felsefesi",
+      "primary_work": "Hareket düşüncesi ve Anadolu ahlâkı",
+      "lens": "Tembelliği reddeden aktif tevekkül ve Anadolu iş ahlâkı",
+      "epistemic_tier": "T4-ANALIZ",
+      "themes": ["emek", "ahlak", "hareket"],
+      "summary": "Çalışmayı manevi terbiyenin çekirdeği sayan Bayramî çizgisini, kapitalist hırs ile Doğu ataleti arasında üçüncü ve sahici bir ahlâk yolu olarak görür.",
+      "sources": [
+        { "author": "Nurettin Topçu", "work": "Hareket ve Ahlâk Felsefesi Yazıları" }
+      ]
+    },
+    {
+      "id": "hbv-0112",
+      "title": "Sezai Karakoç — Sessiz Medeniyet İnşası",
+      "name": "Sezai Karakoç",
+      "category": "cumhuriyet-aydinlari",
+      "period": "20.–21. yy",
+      "discipline": "Medeniyet Düşüncesi",
+      "primary_work": "Diriliş yazıları",
+      "lens": "İrfandan devlet ve fetih bilincine geçiş halkası",
+      "epistemic_tier": "T4-ANALIZ",
+      "themes": ["medeniyet", "fetih", "irfan"],
+      "summary": "Mevlânâ ve Yunus Emre sonrasında Hacı Bayram halkasını, irfanın şehir ve fetih bilincine dönüştüğü sessiz inşa evresi olarak değerlendirir.",
+      "sources": [
+        { "author": "Sezai Karakoç", "work": "Diriliş Yazıları ve Medeniyet Okumaları" }
+      ]
+    },
+    {
+      "id": "hbv-0113",
+      "title": "Ömer Lütfi Barkan — Kolonizatör Derviş Tezi",
+      "name": "Ömer Lütfi Barkan",
+      "category": "akademik-tarih",
+      "period": "1942",
+      "discipline": "İktisat ve Sosyal Tarih",
+      "primary_work": "Kolonizatör Türk Dervişleri ve Zaviyeler",
+      "lens": "İmece, tarım ve sosyal örgütlenme birimi olarak zaviye",
+      "epistemic_tier": "T4-ANALIZ",
+      "themes": ["iktisat", "vakif", "imece"],
+      "summary": "Vakıf belgeleriyle tekke ve zaviyelerin ekonomik işletme ve iskân işlevini ortaya koyar; Hacı Bayram'ın burçak imecesi bu modelin rafine örneğidir.",
+      "sources": [
+        { "author": "Ömer Lütfi Barkan", "work": "Vakıflar Dergisi Sayı II — Kolonizatör Türk Dervişleri", "year": "1942" }
+      ]
+    },
+    {
+      "id": "hbv-0114",
+      "title": "Halil İnalcık — Fetret ve Vergi Dengesi",
+      "name": "Halil İnalcık",
+      "category": "akademik-tarih",
+      "period": "20.–21. yy",
+      "discipline": "Osmanlı Siyasi ve Mali Tarihi",
+      "primary_work": "Osmanlı İmparatorluğu Klasik Çağ (1300–1600)",
+      "lens": "Fetret sonrası toparlanma, Ahi ekonomisi ve vergi-devlet dengesi",
+      "epistemic_tier": "T4-ANALIZ",
+      "themes": ["fetret-devri", "vergi-muafiyeti", "ahi"],
+      "summary": "Bayramî dervişlerine tanınan vergi muafiyetini Osmanlı maliyesi, vakıf sistemi ve tarikat gücü arasındaki yapısal gerilimin göstergesi olarak analiz eder.",
+      "sources": [
+        { "author": "Halil İnalcık", "work": "Osmanlı İmparatorluğu Klasik Çağ (1300–1600)" }
+      ]
+    },
+    {
+      "id": "hbv-0115",
+      "title": "Fuat Bayramoğlu — Belgeli Arşiv Monografisi",
+      "name": "Fuat Bayramoğlu",
+      "category": "akademik-tarih",
+      "period": "1983",
+      "discipline": "Arşiv Monografisi ve Şecere",
+      "primary_work": "Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı",
+      "lens": "Vakfiye, ferman ve şecere temelli belgeli biyografi",
+      "epistemic_tier": "T1-ARSIV",
+      "themes": ["arsiv", "vakif", "secere", "metin-tenkidi"],
+      "summary": "İki ciltlik TTK eseriyle konuyu sözlü kültürden belgeli tarih zeminine taşımış, şiirlerin sahih metin tespiti için temel başvuru kaynağını üretmiştir.",
+      "sources": [
+        { "author": "Fuat Bayramoğlu", "work": "Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı", "year": "1983" }
+      ]
+    },
+    {
+      "id": "hbv-0116",
+      "title": "Ahmet Yaşar Ocak — Zihniyet Tarihi",
+      "name": "Ahmet Yaşar Ocak",
+      "category": "akademik-tarih",
+      "period": "Çağdaş",
+      "discipline": "Din Sosyolojisi ve Zihniyet Tarihi",
+      "primary_work": "Türk Sufiliğine Bakışlar",
+      "lens": "Bedreddin sonrası devlet–tarikat geriliminde denge mimarı",
+      "epistemic_tier": "T4-ANALIZ",
+      "themes": ["seyh-bedreddin", "devlet", "zihniyet"],
+      "summary": "Hacı Bayram'ın başarısını, Sünnî medrese çizgisinden kopmadan hem devlet-uyumlu hem eleştirel sivil kollara kaynaklık eden kapsayıcı şemsiyesinde görür.",
+      "sources": [
+        { "author": "Ahmet Yaşar Ocak", "work": "Türk Sufiliğine Bakışlar" },
+        { "author": "Ahmet Yaşar Ocak", "work": "Osmanlı Toplumunda Zındıklar ve Mülhidler" }
+      ]
+    },
+    {
+      "id": "hbv-0117",
+      "title": "Ethem Cebecioğlu — Pedagoji ve Travma Onarımı",
+      "name": "Ethem Cebecioğlu",
+      "category": "akademik-tarih",
+      "period": "Çağdaş",
+      "discipline": "Akademik Tasavvuf Tarihi",
+      "primary_work": "Hacı Bayram-ı Veli",
+      "lens": "Kriz dönemi psikososyal rehabilitasyon ve farklılaştırılmış pedagoji",
+      "epistemic_tier": "T4-ANALIZ",
+      "themes": ["pedagoji", "kriz", "irsat"],
+      "summary": "1402 yenilgisi sonrası toplumsal travmanın onarılmasını ve her müridin mizacına göre farklı eğitim yollarının açılmasını sistematik biçimde inceler.",
+      "sources": [
+        { "author": "Ethem Cebecioğlu", "work": "Hacı Bayram-ı Veli" }
+      ]
+    },
+    {
+      "id": "hbv-0118",
+      "title": "Mustafa Kara — Bursa–Ankara–İstanbul Hattı",
+      "name": "Mustafa Kara",
+      "category": "akademik-tarih",
+      "period": "Çağdaş",
+      "discipline": "Tasavvuf ve Kültür Coğrafyası",
+      "primary_work": "Tasavvuf ve Tarikatlar Tarihi",
+      "lens": "Osmanlı zihniyet omurgası ve Câmiu't-Turuk sentezi",
+      "epistemic_tier": "T4-ANALIZ",
+      "themes": ["bursa", "ankara", "bayramiyye"],
+      "summary": "Somuncu Baba'dan Hacı Bayram'a ve Akşemseddin'e uzanan hattı Osmanlı kültür coğrafyasının kurucu omurgası olarak tanımlar.",
+      "sources": [
+        { "author": "Mustafa Kara", "work": "Tasavvuf ve Tarikatlar Tarihi" }
+      ]
+    },
+    {
+      "id": "hbv-0119",
+      "title": "Annemarie Schimmel — Kalp-Şehir Sembolizmi",
+      "name": "Annemarie Schimmel",
+      "category": "batili-literatur",
+      "period": "20. yy",
+      "discipline": "Karşılaştırmalı Mistisizm",
+      "primary_work": "Mystical Dimensions of Islam",
+      "lens": "Mikrokozmos–makrokozmos ve 'kalp-şehir' metaforu",
+      "epistemic_tier": "T4-ANALIZ",
+      "themes": ["mistisizm", "semiyotik", "siir"],
+      "summary": "'Çalabım bir şâr yaratmış' ilahisini İslam mistisizmindeki insan–âlem özdeşliğinin Türkçedeki en zarif ifadelerinden biri olarak okur.",
+      "sources": [
+        { "author": "Annemarie Schimmel", "work": "Mystical Dimensions of Islam" }
+      ]
+    },
+    {
+      "id": "hbv-0120",
+      "title": "H. J. Kissling, Babinger, Wittek ve Clayer–Popovic Hattı",
+      "name": "Hans Joachim Kissling (ve Batılı Sosyal Tarih)",
+      "category": "batili-literatur",
+      "period": "20.–21. yy",
+      "discipline": "Osmanlı ve Balkan Sosyal Tarihi",
+      "primary_work": "Osmanlı Tarikatları ve Balkan Melâmî Ağları",
+      "lens": "Tek kökten iki sosyolojik kol, Ahi sürekliliği ve Balkan yayılımı",
+      "epistemic_tier": "T4-ANALIZ",
+      "themes": ["sosyoloji", "balkanlar", "melamet"],
+      "summary": "Kissling Şemsiyye–Melâmiyye ikiliğini, Babinger/Wittek Ahi–lonca sürekliliğini, Clayer ve Popovic ise Balkanlar'daki Hamzavî/Melâmî şehir ağlarını inceler.",
+      "sources": [
+        { "author": "Hans Joachim Kissling", "work": "Osmanlı Tarikatları Üzerine Araştırmalar" },
+        { "author": "Nathalie Clayer & Alexandre Popovic", "work": "Balkanlar'da Tarikat Ağları ve Melâmîlik" }
+      ]
+    }
+  ]
+}

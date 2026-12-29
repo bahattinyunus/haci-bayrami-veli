@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/bahattinyunus/haci-bayrami-veli/schemas/dusunurler-matrisi.schema.json",
+  "title": "HaciBayramiVeliDusunurlerMatrisi",
+  "type": "object",
+  "required": ["meta", "categories", "entries"],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["title", "version", "description"],
+      "properties": {
+        "title": { "type": "string" },
+        "version": { "type": "string" },
+        "description": { "type": "string" }
+      }
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "label"],
+        "properties": {
+          "id": { "type": "string" },
+          "label": { "type": "string" }
+        }
+      }
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "allOf": [
+          { "$ref": "entry-metadata.schema.json" },
+          {
+            "type": "object",
+            "required": ["name", "category", "discipline", "primary_work", "lens", "summary"],
+            "properties": {
+              "name": { "type": "string", "minLength": 1 },
+              "category": {
+                "type": "string",
+                "enum": [
+                  "klasik-osmanli",
+                  "cumhuriyet-aydinlari",
+                  "akademik-tarih",
+                  "batili-literatur"
+                ]
+              },
+              "discipline": { "type": "string", "minLength": 1 },
+              "primary_work": { "type": "string", "minLength": 1 },
+              "lens": { "type": "string", "minLength": 1 },
+              "summary": { "type": "string", "minLength": 1 }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
