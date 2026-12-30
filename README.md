@@ -320,7 +320,8 @@ haci-bayrami-veli/
 │   ├── 06-halifeler-ve-kultur-ekosistemi.md    # Akşemseddin, Yazıcıoğlu, Eşrefoğlu, Şeyhî
 │   ├── 07-epistemik-metodoloji.md              # T1–T4 kaynak katmanlama ilkeleri
 │   ├── 08-kavramlar-ve-istilahlar-sozlugu.md   # Tasavvufî, iktisadî ve epistemolojik kavramlar
-│   └── 09-cografi-ag-ve-mekan-haritasi.md      # Ankara–Marmara–Balkanlar tarihsel coğrafya ağı
+│   ├── 09-cografi-ag-ve-mekan-haritasi.md      # Ankara–Marmara–Balkanlar tarihsel coğrafya ağı
+│   └── 10-kaynakca-ve-literatur-haritasi.md    # 15.–21. yy tarihyazımı ve yapılandırılmış kaynakça
 ├── aydinlar-ve-okumalar/
 │   ├── 01-klasik-osmanli-tanikliklari.md       # Âşıkpaşazâde, Taşköprîzâde, Evliya, Sarı Abdullah
 │   ├── 02-cumhuriyet-aydinlari.md              # Tanpınar, Köprülü, Gölpınarlı, Topçu, Karakoç
@@ -337,7 +338,8 @@ haci-bayrami-veli/
 │   ├── secere-graf.json                        # Halife ve kol ilişkileri (graf görselleştirme için)
 │   ├── siirler.json                            # Yapılandırılmış şiir, sözlükçe ve şerh külliyatı
 │   ├── kavramlar-sozlugu.json                  # Kavramlar, etimoloji ve çapraz referans sözlüğü
-│   └── mekanlar-haritasi.json                  # Tarihsel merkezler, koordinatlar ve güzergâh ağı
+│   ├── mekanlar-haritasi.json                  # Tarihsel merkezler, koordinatlar ve güzergâh ağı
+│   └── kaynakca.json                           # BibTeX/APA/Chicago destekli yapılandırılmış kaynakça
 ├── schemas/
 │   ├── entry-metadata.schema.json              # Kanonik madde ve kaynak doğrulama şeması
 │   ├── kronoloji.schema.json                   # Kronoloji veri kümesi şeması
@@ -345,17 +347,18 @@ haci-bayrami-veli/
 │   ├── secere-graf.schema.json                 # Bayramiyye şecere grafiği şeması
 │   ├── siirler.schema.json                     # Şiir külliyatı veri kümesi şeması
 │   ├── kavramlar-sozlugu.schema.json           # Kavramlar sözlüğü veri kümesi şeması
-│   └── mekanlar-haritasi.schema.json           # Tarihsel coğrafya ağı veri kümesi şeması
+│   ├── mekanlar-haritasi.schema.json           # Tarihsel coğrafya ağı veri kümesi şeması
+│   └── kaynakca.schema.json                    # Yapılandırılmış kaynakça veri kümesi şeması
 ├── scripts/
-│   ├── build_site_data.py                      # data/*.json -> site/data-bundle.js üretici
-│   └── validate_archive.py                     # Şema, çapraz referans, bağlantı ve paket doğrulayıcı
+│   ├── build_site_data.py                      # data/*.json + *.md -> site/data-bundle.js üretici
+│   └── validate_archive.py                     # Şema, çapraz referans, DAG, bağlantı ve paket doğrulayıcı
 ├── tests/
 │   └── test_archive.py                         # Standart kütüphane tabanlı birim testleri
 └── site/
-    ├── index.html                              # 6 modüllü interaktif araştırma arşivi arayüzü
+    ├── index.html                              # 8 modüllü interaktif araştırma arşivi arayüzü
     ├── styles.css                              # Okuma odaklı, koyu/açık tema ve yazdırma destekli stil
-    ├── app.js                                  # Küresel arama, hash yönlendirme, harita, graf, atıf
-    └── data-bundle.js                          # Otomatik üretilen veri paketi (elle düzenlenmez)
+    ├── app.js                                  # Küresel arama, hash yönlendirme, harita, graf, kütüphane, BibTeX
+    └── data-bundle.js                          # Otomatik üretilen veri + belge paketi (elle düzenlenmez)
 ```
 
 ### Dizin Haritası
@@ -371,6 +374,7 @@ haci-bayrami-veli/
 | | [07-epistemik-metodoloji.md](docs/07-epistemik-metodoloji.md) | T1–T4 doğrulama protokolü, menkıbe okuma ilkeleri ve şema eşlemesi |
 | | [08-kavramlar-ve-istilahlar-sozlugu.md](docs/08-kavramlar-ve-istilahlar-sozlugu.md) | Tasavvufî, iktisadî, siyasî ve epistemolojik kavramlar sözlüğü |
 | | [09-cografi-ag-ve-mekan-haritasi.md](docs/09-cografi-ag-ve-mekan-haritasi.md) | Solfasol–Ankara–Kayseri–Bursa–Edirne–İstanbul–Balkanlar coğrafi ağı |
+| | [10-kaynakca-ve-literatur-haritasi.md](docs/10-kaynakca-ve-literatur-haritasi.md) | 15.–21. yy tarihyazımı dönemlendirmesi ve yapılandırılmış kaynakça |
 | **Aydınlar ve Okumalar** | [01-klasik-osmanli-tanikliklari.md](aydinlar-ve-okumalar/01-klasik-osmanli-tanikliklari.md) | 15.–18. yy Osmanlı kronik, tabakat ve şerh geleneği |
 | | [02-cumhuriyet-aydinlari.md](aydinlar-ve-okumalar/02-cumhuriyet-aydinlari.md) | Tanpınar, Aynî, Köprülü, Gölpınarlı, Topçu, Karakoç |
 | | [03-akademik-tarih-ve-sosyoloji.md](aydinlar-ve-okumalar/03-akademik-tarih-ve-sosyoloji.md) | Barkan, İnalcık, Bayramoğlu, Ocak, Cebecioğlu, Kara |

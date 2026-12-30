@@ -25,13 +25,21 @@
           <span>Arşivde Ara</span>
           <kbd>Ctrl K</kbd>
         </button>
+        <button id="open-library-btn" class="btn-secondary" type="button" aria-label="İnceleme Kütüphanesini aç">
+          Kütüphane
+        </button>
         <button id="cite-archive-btn" class="btn-secondary" type="button" aria-label="Arşive atıf kopyala">
           Atıf Kopyala
         </button>
         <button id="theme-toggle" class="btn-secondary" type="button" aria-label="Tema değiştir">
           Koyu Tema
         </button>
-        <a class="btn-link" href="../README.md">README</a>
+        <a
+          class="btn-link"
+          href="https://github.com/bahattinyunus/haci-bayrami-veli"
+          target="_blank"
+          rel="noopener noreferrer"
+        >GitHub</a>
       </div>
     </div>
 
@@ -59,6 +67,12 @@
       <button class="tab-btn" role="tab" aria-selected="false" data-tab="mekanlar">
         Coğrafi Ağ &amp; Mekânlar
       </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="kaynakca">
+        Kaynakça
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="kutuphane">
+        İnceleme Kütüphanesi
+      </button>
     </div>
   </nav>
 
@@ -80,7 +94,10 @@
           </button>
         </div>
       </div>
-      <div class="result-meta" id="kron-meta"></div>
+      <div class="panel-subcontrols">
+        <div class="chip-group" id="kron-era-filters" role="group" aria-label="Dönem filtresi"></div>
+        <div class="result-meta" id="kron-meta"></div>
+      </div>
       <div id="kron-list" class="timeline-list"></div>
     </section>
 
@@ -100,6 +117,7 @@
         <div class="chip-group" id="dus-tier-filters" role="group" aria-label="Düşünür epistemik katman filtresi"></div>
         <div class="result-meta" id="dus-meta"></div>
       </div>
+      <div id="dus-compare-tray" class="compare-tray" hidden aria-live="polite"></div>
       <div id="dus-grid" class="card-grid"></div>
     </section>
 
@@ -111,12 +129,12 @@
           <button id="sec-zoom-out" class="btn-secondary btn-sm" type="button" aria-label="Uzaklaştır">−</button>
           <button id="sec-zoom-reset" class="btn-secondary btn-sm" type="button" aria-label="Sıfırla">100%</button>
           <button id="sec-zoom-in" class="btn-secondary btn-sm" type="button" aria-label="Yakınlaştır">+</button>
-          <span class="hint-text">Bağlantıları vurgulamak için bir düğüme tıklayın.</span>
+          <span class="hint-text">Ata ve halife zincirini vurgulamak için bir düğüme tıklayın.</span>
         </div>
       </div>
       <div class="lineage-layout">
         <div class="svg-wrapper">
-          <svg id="lineage-svg" viewBox="0 0 980 620" role="img" aria-label="Bayramiyye şecere grafiği"></svg>
+          <svg id="lineage-svg" viewBox="0 0 1080 680" role="img" aria-label="Bayramiyye şecere grafiği"></svg>
         </div>
         <aside id="node-drawer" class="detail-drawer" aria-live="polite">
           <p class="drawer-empty">Ayrıntılı biyografi, merkez ve silsile bağlantılarını görmek için soldaki şecereden bir şahsiyet seçin.</p>
@@ -144,7 +162,15 @@
         />
         <div class="chip-group" id="kav-cat-filters" role="group" aria-label="Kavram kategorisi filtresi"></div>
       </div>
-      <div class="result-meta" id="kav-meta"></div>
+      <div class="panel-subcontrols">
+        <div class="chip-group" id="kav-tier-filters" role="group" aria-label="Kavram epistemik katman filtresi"></div>
+        <div class="control-right">
+          <button id="kav-sort-btn" class="btn-secondary btn-sm" type="button" title="Sıralamayı değiştir">
+            Varsayılan Sıra
+          </button>
+          <div class="result-meta" id="kav-meta" style="margin:0"></div>
+        </div>
+      </div>
       <div id="kav-grid" class="card-grid"></div>
     </section>
 
@@ -152,15 +178,68 @@
     <section id="tab-mekanlar" class="tab-panel" role="tabpanel" hidden>
       <div class="panel-controls">
         <div class="chip-group" id="mek-region-filters" role="group" aria-label="Bölge filtresi"></div>
-        <span class="hint-text">Tarihsel rol ve güzergâhlar için haritadaki merkezlere tıklayın.</span>
+        <div class="control-right">
+          <button id="mek-zoom-out" class="btn-secondary btn-sm" type="button" aria-label="Haritayı uzaklaştır">−</button>
+          <button id="mek-zoom-reset" class="btn-secondary btn-sm" type="button" aria-label="Harita yakınlaştırmasını sıfırla">100%</button>
+          <button id="mek-zoom-in" class="btn-secondary btn-sm" type="button" aria-label="Haritayı yakınlaştır">+</button>
+          <span class="hint-text">Güzergâh ve tarihsel rol için bir merkeze tıklayın.</span>
+        </div>
       </div>
       <div class="lineage-layout">
         <div class="svg-wrapper map-wrapper">
-          <svg id="geo-svg" viewBox="0 0 960 520" role="img" aria-label="Bayramiyye tarihsel coğrafya haritası"></svg>
+          <svg id="geo-svg" viewBox="0 0 980 540" role="img" aria-label="Bayramiyye tarihsel coğrafya haritası"></svg>
+          <div class="map-legend">
+            <span><i class="legend-line solid"></i> T2-KRONİK güzergâh</span>
+            <span><i class="legend-line dashed"></i> T4-ANALİZ yayılım hattı</span>
+          </div>
         </div>
         <aside id="place-drawer" class="detail-drawer" aria-live="polite">
           <p class="drawer-empty">Ayrıntılar için haritadan bir merkez seçin.</p>
         </aside>
+      </div>
+      <div id="place-index-strip" class="place-index-strip" aria-label="Hızlı merkez seçimi"></div>
+    </section>
+
+    <!-- Tab 7: Kaynakça -->
+    <section id="tab-kaynakca" class="tab-panel" role="tabpanel" hidden>
+      <div class="panel-controls">
+        <input
+          id="kay-search"
+          type="search"
+          class="search-input"
+          placeholder="Yazar, eser, yıl, dil veya anahtar kelime ara..."
+          aria-label="Kaynakça içinde ara"
+        />
+        <div class="control-right">
+          <button id="kay-export-bib" class="btn-secondary btn-sm" type="button">BibTeX (.bib) İndir</button>
+          <button id="kay-export-json" class="btn-secondary btn-sm" type="button">JSON İndir</button>
+        </div>
+      </div>
+      <div class="panel-subcontrols">
+        <div class="chip-group" id="kay-cat-filters" role="group" aria-label="Kaynak kategorisi filtresi"></div>
+        <div class="chip-group" id="kay-tier-filters" role="group" aria-label="Kaynak epistemik katman filtresi"></div>
+      </div>
+      <div class="panel-subcontrols">
+        <div class="chip-group" id="kay-lang-filters" role="group" aria-label="Dil filtresi"></div>
+        <div class="result-meta" id="kay-meta" style="margin:0"></div>
+      </div>
+      <div id="kay-grid" class="card-grid"></div>
+    </section>
+
+    <!-- Tab 8: İnceleme Kütüphanesi -->
+    <section id="tab-kutuphane" class="tab-panel" role="tabpanel" hidden>
+      <div class="library-layout">
+        <aside class="library-sidebar" aria-label="İnceleme dosyaları">
+          <input
+            id="lib-search"
+            type="search"
+            class="search-input lib-search"
+            placeholder="Dosya veya başlık ara..."
+            aria-label="Kütüphane dosyalarında ara"
+          />
+          <div id="lib-list" class="lib-list"></div>
+        </aside>
+        <article id="lib-viewer" class="doc-article" aria-live="polite"></article>
       </div>
     </section>
   </main>
@@ -169,7 +248,7 @@
     <div class="container footer-inner">
       <p>
         <strong>haci-bayrami-veli</strong> · CC BY-SA 4.0 ·
-        Tüm veriler <code>data/*.json</code> kaynaklarından otomatik derlenir.
+        Tüm veriler ve inceleme dosyaları <code>data/*.json</code> ile <code>*.md</code> kaynaklarından otomatik derlenir.
       </p>
       <p class="footer-note">
         Epistemik katmanlar: <strong>T1-ARSIV</strong> · <strong>T2-KRONIK</strong> ·
@@ -187,10 +266,14 @@
           id="global-search-input"
           type="search"
           class="modal-search-input"
-          placeholder="Tüm arşivde ara: kronoloji, düşünürler, şecere, şiirler, kavramlar, mekânlar..."
+          placeholder="Tüm arşivde ara: kronoloji, düşünür, şecere, şiir, kavram, mekân, kaynakça, inceleme..."
           autocomplete="off"
         />
         <button id="search-modal-close" class="btn-secondary btn-sm" type="button" aria-label="Kapat">Esc</button>
+      </div>
+      <div class="modal-filters">
+        <div class="chip-group" id="modal-module-filters" role="group" aria-label="Arama modül filtresi"></div>
+        <div class="chip-group" id="modal-tier-filters" role="group" aria-label="Arama katman filtresi"></div>
       </div>
       <div id="global-search-results" class="modal-results"></div>
       <div class="modal-footer">

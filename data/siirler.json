@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Hacı Bayram-ı Veli Şiir, Sözlükçe ve Şerh Külliyatı",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "Kamu malı 15. yüzyıl şiirlerinin yapılandırılmış dörtlükleri, sözlükçeleri, nüsha notları ve şerh özetleri."
   },
   "entries": [
@@ -14,6 +14,7 @@
       "meter": "8'li hece ölçüsü (4+4), Eski Anadolu Türkçesi",
       "central_metaphor": "Şehir (şâr), iki cihan ve taş yontma / inşa",
       "doc_path": "metinler-ve-serhler/01-calabim-bir-sar-yaratmis.md",
+      "related_ids": ["hbv-0104", "hbv-0106", "hbv-0119", "hbv-0411", "hbv-0412", "hbv-0604"],
       "variant_notes": "Bazı yazmalarda 'şâr' yerine 'şehr/şehir', 'âresinde/bâzâresinde' yerine 'arasında/pazarında' biçimleri görülür.",
       "themes": ["ontoloji", "emek", "sehir", "vahdet"],
       "stanzas": [
@@ -48,6 +49,7 @@
       "meter": "Lirik / tekrirli ilahi formu (mûsikî icrasına uygun)",
       "central_metaphor": "Gönül yanması ve benlik zırhının kırılması",
       "doc_path": "metinler-ve-serhler/02-noldu-bu-gonlum.md",
+      "related_ids": ["hbv-0108", "hbv-0115", "hbv-0202", "hbv-0614"],
       "variant_notes": "Tekrirli yapısı toplu zikir ve ilahi icrasına uygundur; kimi nüshalarda 'belâ-yı ekrem' dizesinde varyantlar bulunur.",
       "themes": ["ask", "benlik", "bayram"],
       "stanzas": [
@@ -78,6 +80,7 @@
       "meter": "7'li hece ölçüsü, didaktik–irfanî ilahi",
       "central_metaphor": "Can içre can (öz-bilgi / marifet-i nefs)",
       "doc_path": "metinler-ve-serhler/03-bilmek-istersen-seni.md",
+      "related_ids": ["hbv-0108", "hbv-0413", "hbv-0414", "hbv-0608"],
       "variant_notes": "Üçüncü mısra bazı nüshalarda 'Geç cisminden bul anı' biçiminde kayıtlıdır.",
       "themes": ["epistemoloji", "oz-bilgi", "tevhid"],
       "stanzas": [
@@ -109,6 +112,7 @@
       "meter": "Aruz/hece geçişli hikemî beyitler",
       "central_metaphor": "Pekçe yay (dünya düzeninin çetinliği ve tevekkül)",
       "doc_path": "metinler-ve-serhler/04-tartismali-ve-atfedilen-siirler.md",
+      "related_ids": ["hbv-0115", "hbv-0614", "hbv-0620"],
       "variant_notes": "Farklı mecmualarda değişik beyit sırası ve küçük söyleyiş farklarıyla yer alır.",
       "themes": ["hikmet", "tevekkul", "sir"],
       "stanzas": [
@@ -136,6 +140,7 @@
       "meter": "Çeşitli nazım biçimleri",
       "central_metaphor": "Bayramî mahlası ortaklığı ve nüsha tenkidi",
       "doc_path": "metinler-ve-serhler/04-tartismali-ve-atfedilen-siirler.md",
+      "related_ids": ["hbv-0110", "hbv-0115", "hbv-0609", "hbv-0614"],
       "variant_notes": "'Bilmem Nideyim' ve bazı geç dönem cönk kayıtları erken kaynaklarda teyit edilememektedir.",
       "themes": ["metin-tenkidi", "mahlas", "filoloji"],
       "stanzas": [],

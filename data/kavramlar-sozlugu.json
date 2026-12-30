@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Bayramiyye Kavramlar ve Istılahlar Sözlüğü",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "Hacı Bayram-ı Veli ve Bayramiyye literatüründeki tasavvufî, iktisadî, siyasî, edebî ve epistemolojik anahtar kavramların yapılandırılmış sözlüğü."
   },
   "categories": [
@@ -329,10 +329,80 @@
       "definition": "Anadolu şehirlerinde esnaf ve zanaatkârları mesleki kalite, dayanışma, misafirperverlik ve ahlaki denetim etrafında örgütleyen kurumsal yapı.",
       "bayrami_context": "1354 öncesinde bir 'Ahi Cumhuriyeti' gibi yönetilen Ankara'da Hacı Bayram-ı Veli, Ahîliğin üretim ahlâkını Bayramiyye'nin ilim ve irfan disipliniyle sentezleyerek kurumsal sürekliliği sağlamıştır.",
       "doc_path": "docs/04-iktisat-ahi-ahlaki-ve-sof.md",
-      "related_ids": ["hbv-0002", "hbv-0101", "hbv-0114", "hbv-0120"],
+      "related_ids": ["hbv-0002", "hbv-0101", "hbv-0114", "hbv-0121"],
       "sources": [
         { "author": "Halil İnalcık", "work": "Osmanlı İmparatorluğu Klasik Çağ (1300–1600)" },
         { "author": "Âşıkpaşazâde", "work": "Tevârîh-i Âl-i Osmân", "year": "15. yy sonu" }
+      ]
+    },
+    {
+      "id": "hbv-0419",
+      "title": "Mâddetü'l-Hayât ve Tohum Kuramı",
+      "term": "Mâddetü'l-Hayât",
+      "etymology": "Arapça mâddetü'l-hayât (hayatın öz maddesi); Akşemseddin'in tıp risalesi",
+      "category": "epistemoloji",
+      "period": "15. yüzyıl",
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["tip", "ilim", "aksemseddin", "epistemoloji"],
+      "definition": "Bulaşıcı hastalıkların gözle görülmeyen canlı 'tohumlar' yoluyla insandan insana aktarıldığını ileri süren erken dönem tıp yaklaşımı.",
+      "bayrami_context": "Bayramiyye'nin zahiri ilmi (tıp, astronomi, fıkıh) dışlamayan bütünleşik epistemolojisinin en somut meyvelerinden biri Hacı Bayram'ın baş halifesi Akşemseddin'in bu eseridir.",
+      "doc_path": "docs/06-halifeler-ve-kultur-ekosistemi.md",
+      "related_ids": ["hbv-0025", "hbv-0203"],
+      "sources": [
+        { "author": "TDV İslâm Ansiklopedisi", "work": "Akşemseddin maddesi" },
+        { "author": "Taşköprîzâde Ahmed Efendi", "work": "eş-Şakâiku'n-Nu'mâniyye", "year": "16. yy" }
+      ]
+    },
+    {
+      "id": "hbv-0420",
+      "title": "Aktif Tevekkül ve İsyan Ahlâkı",
+      "term": "Aktif Tevekkül",
+      "etymology": "Nurettin Topçu'nun hareket ve ahlâk felsefesi çerçevesinde yorumlanan çalışma etiği",
+      "category": "iktisat-emek",
+      "period": "20. yüzyıl (15. yy mirasına yorum)",
+      "epistemic_tier": "T4-ANALIZ",
+      "themes": ["emek", "ahlak", "hareket"],
+      "definition": "Tembel kaderciliği ve başkalarının sırtından geçinmeyi reddedip üretimi ve zanaatı ahlaki sorumluluk olarak gören tutum.",
+      "bayrami_context": "Topçu, Hacı Bayram-ı Veli'nin emeği ibadete katan çizgisini Batı'nın tüketici hırsı ile Doğu'nun atalet hastalığı arasında üçüncü ve sahici bir ahlâk yolu olarak konumlandırır.",
+      "doc_path": "aydinlar-ve-okumalar/02-cumhuriyet-aydinlari.md",
+      "related_ids": ["hbv-0111", "hbv-0403", "hbv-0611"],
+      "sources": [
+        { "author": "Nurettin Topçu", "work": "Hareket ve Ahlâk Felsefesi Yazıları" }
+      ]
+    },
+    {
+      "id": "hbv-0421",
+      "title": "Kişiselleştirilmiş İrşad Pedagojisi",
+      "term": "Farklılaştırılmış Pedagoji",
+      "etymology": "Tasavvuf eğitiminde müridin mizacına göre yöntem belirleme (meşreb/istidat)",
+      "category": "epistemoloji",
+      "period": "15. yüzyıl",
+      "epistemic_tier": "T4-ANALIZ",
+      "themes": ["pedagoji", "irşad", "egitim"],
+      "definition": "Tek tip mürid kalıbı üretmek yerine her talebenin karakteri, zekâ türü ve toplumsal eğilimine uygun eğitim ve hizmet alanı açma ilkesi.",
+      "bayrami_context": "Aynı tekkeden hem hekim-devlet rehberi Akşemseddin'in, hem zanaatkâr-melâmî Ömer Sikkînî'nin, hem de halk klasiği yazarı Yazıcıoğlu kardeşlerin çıkması bu pedagojik esnekliğin sonucudur.",
+      "doc_path": "docs/06-halifeler-ve-kultur-ekosistemi.md",
+      "related_ids": ["hbv-0117", "hbv-0203", "hbv-0204", "hbv-0205", "hbv-0617"],
+      "sources": [
+        { "author": "Ethem Cebecioğlu", "work": "Hacı Bayram-ı Veli" }
+      ]
+    },
+    {
+      "id": "hbv-0422",
+      "title": "Vakıf ve Çırağ / Sandık Dayanışması",
+      "term": "Vakıf & Çırağ Sandığı",
+      "etymology": "Ortak üretim gelirlerinin yoksullar, öğrenciler ve yolcular yararına toplandığı dayanışma fonu",
+      "category": "iktisat-emek",
+      "period": "15. yüzyıl",
+      "epistemic_tier": "T1-ARSIV",
+      "themes": ["vakif", "iktisat", "dayanisma"],
+      "definition": "Kolektif üretimden ve zekâttan elde edilen kaynağın bireysel tahakküme değil, toplumsal güvenliğe ve eğitime yönlendirildiği kurumsal ağ.",
+      "bayrami_context": "Fuat Bayramoğlu'nun yayımladığı vakfiyeler ve Ömer Lütfi Barkan'ın zaviye çözümlemeleri, Bayramî dayanışma ekonomisinin hukuki ve mali sürekliliğini belgelemektedir.",
+      "doc_path": "docs/04-iktisat-ahi-ahlaki-ve-sof.md",
+      "related_ids": ["hbv-0024", "hbv-0113", "hbv-0115", "hbv-0614"],
+      "sources": [
+        { "author": "Fuat Bayramoğlu", "work": "Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı", "year": "1983" },
+        { "author": "Ömer Lütfi Barkan", "work": "Kolonizatör Türk Dervişleri ve Zaviyeler", "year": "1942" }
       ]
     }
   ]

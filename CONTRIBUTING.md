@@ -44,6 +44,9 @@ Tüm yapılandırılmış kayıtlar `data/` altında tutulur ve `schemas/` altı
 * `data/dusunurler-matrisi.json` — `hbv-0101` .. `hbv-0199` aralığında benzersiz kimlikler
 * `data/secere-graf.json` — `hbv-0201` .. `hbv-0299` aralığında benzersiz düğüm kimlikleri
 * `data/siirler.json` — `hbv-0301` .. `hbv-0399` aralığında benzersiz kimlikler
+* `data/kavramlar-sozlugu.json` — `hbv-0401` .. `hbv-0499` aralığında benzersiz kimlikler
+* `data/mekanlar-haritasi.json` — `hbv-0501` .. `hbv-0599` aralığında benzersiz mekân kimlikleri
+* `data/kaynakca.json` — `hbv-0601` .. `hbv-0699` aralığında benzersiz kaynakça kimlikleri
 
 `site/data-bundle.js` dosyası **elle düzenlenmez**; `data/*.json` güncellendikten sonra betik ile yeniden üretilir:
 

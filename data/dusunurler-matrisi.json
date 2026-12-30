@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Düşünürler, Klasik Kaynaklar ve Araştırmacılar Matrisi",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "15. yüzyıldan günümüze Hacı Bayram-ı Veli ve Bayramiyye literatürünün disiplinlerarası okuma indeksi."
   },
   "categories": [
@@ -23,6 +23,8 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["devlet", "ahi", "ankara"],
       "summary": "Hacı Bayram'ı erken Osmanlı siyasi ve toplumsal ağı içinde konumlandırır; II. Murad devrindeki dikkat ve ardından gelen güven ortamını canlı hafıza içinden aktarır.",
+      "doc_path": "aydinlar-ve-okumalar/01-klasik-osmanli-tanikliklari.md",
+      "related_ids": ["hbv-0013", "hbv-0418", "hbv-0601"],
       "sources": [
         { "author": "Âşıkpaşazâde", "work": "Tevârîh-i Âl-i Osmân", "year": "15. yy sonu" }
       ]
@@ -39,6 +41,8 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["medrese", "fetih", "somuncu-baba"],
       "summary": "Hacı Bayram'ın müderrislik mertebesini, Kayseri'de Somuncu Baba ile buluşmasını ve Edirne Eski Cami vaazını klasik Osmanlı yazımına kazandıran ana biyografik kaynaktır.",
+      "doc_path": "aydinlar-ve-okumalar/01-klasik-osmanli-tanikliklari.md",
+      "related_ids": ["hbv-0003", "hbv-0005", "hbv-0014", "hbv-0602"],
       "sources": [
         { "author": "Taşköprîzâde Ahmed Efendi", "work": "eş-Şakâiku'n-Nu'mâniyye", "year": "16. yy" }
       ]
@@ -55,6 +59,8 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["silsile", "somuncu-baba", "bayramiyye"],
       "summary": "Abdurrahman Câmî'nin klasik tabakatına Anadolu sufilerini ekleyerek Hacı Bayram'ın silsilesini ve halife halkasını sistematik bir haritaya yerleştirir.",
+      "doc_path": "aydinlar-ve-okumalar/01-klasik-osmanli-tanikliklari.md",
+      "related_ids": ["hbv-0009", "hbv-0010", "hbv-0603"],
       "sources": [
         { "author": "Lâmiî Çelebi", "work": "Nefehâtü'l-Üns Tercümesi", "year": "16. yy" }
       ]
@@ -71,6 +77,8 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["melamet", "siir-serhi", "vahdet"],
       "summary": "Bürokrat ve Melâmî müellif olarak 'Çalabım bir şâr yaratmış' ilahisinin vahdet-i vücut ve insan-ı kâmil bağlamındaki en derin erken şerhlerinden birini sunar.",
+      "doc_path": "aydinlar-ve-okumalar/01-klasik-osmanli-tanikliklari.md",
+      "related_ids": ["hbv-0220", "hbv-0301", "hbv-0411", "hbv-0604"],
       "sources": [
         { "author": "Sarı Abdullah Efendi", "work": "Semerâtü'l-Fuâd", "year": "17. yy" }
       ]
@@ -87,6 +95,8 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["ankara", "sof", "ahi"],
       "summary": "Hacı Bayram Camii ve Türbesi'nin Ankara'nın yalnızca dinî değil, toplumsal ve ticari kalbi olduğunu gözlemler.",
+      "doc_path": "aydinlar-ve-okumalar/01-klasik-osmanli-tanikliklari.md",
+      "related_ids": ["hbv-0020", "hbv-0405", "hbv-0605"],
       "sources": [
         { "author": "Evliya Çelebi", "work": "Seyahatnâme", "year": "17. yy", "note": "Ankara bölümü" }
       ]
@@ -103,6 +113,8 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["celvetiyye", "siir-serhi", "ontoloji"],
       "summary": "İlahideki 'iki cihan arasında kurulan şehir' imgesini insan kalbinin madde ve mana âlemleri arasındaki köprü konumu olarak şerh eder.",
+      "doc_path": "aydinlar-ve-okumalar/01-klasik-osmanli-tanikliklari.md",
+      "related_ids": ["hbv-0213", "hbv-0301", "hbv-0411", "hbv-0606"],
       "sources": [
         { "author": "İsmail Hakkı Bursevî", "work": "Hacı Bayram-ı Veli İlahi Şerhleri" }
       ]
@@ -119,6 +131,8 @@
       "epistemic_tier": "T4-ANALIZ",
       "themes": ["ahlak", "egitim", "cumhuriyet"],
       "summary": "Cumhuriyet'in ilk yıllarında Hacı Bayram üzerine modern yöntemle yazılmış ilk müstakil monografiyi kaleme alarak onu akıl ile sezgiyi uzlaştıran bir düşünür olarak sunar.",
+      "doc_path": "aydinlar-ve-okumalar/02-cumhuriyet-aydinlari.md",
+      "related_ids": ["hbv-0023", "hbv-0607"],
       "sources": [
         { "author": "Mehmet Ali Aynî", "work": "Hacı Bayram Velî", "year": "1925" }
       ]
@@ -135,6 +149,8 @@
       "epistemic_tier": "T4-ANALIZ",
       "themes": ["turkce", "edebiyat", "yunus-emre"],
       "summary": "Hacı Bayram'ın duru Türkçe ilahilerini ve halifelerinin (Yazıcıoğlu, Eşrefoğlu) halk klasiklerini Osmanlı kültürünün mayası olarak değerlendirir.",
+      "doc_path": "aydinlar-ve-okumalar/02-cumhuriyet-aydinlari.md",
+      "related_ids": ["hbv-0018", "hbv-0303", "hbv-0608"],
       "sources": [
         { "author": "M. Fuat Köprülü", "work": "Türk Edebiyatında İlk Mutasavvıflar" }
       ]
@@ -151,6 +167,8 @@
       "epistemic_tier": "T4-ANALIZ",
       "themes": ["ankara", "augustus", "medeniyet"],
       "summary": "Augustus Tapınağı ile Hacı Bayram Camii'nin yan yanalığını yıkmadan aşan Anadolu sürekliliğinin en güçlü edebî ve tarih felsefesi metnine dönüştürür.",
+      "doc_path": "aydinlar-ve-okumalar/02-cumhuriyet-aydinlari.md",
+      "related_ids": ["hbv-0028", "hbv-0410", "hbv-0502", "hbv-0610"],
       "sources": [
         { "author": "Ahmet Hamdi Tanpınar", "work": "Beş Şehir", "note": "Ankara bölümü" }
       ]
@@ -167,6 +185,8 @@
       "epistemic_tier": "T4-ANALIZ",
       "themes": ["melamet", "emek", "metin-tenkidi"],
       "summary": "Hacı Bayram'ı İkinci Devre Melâmîliği'nin kaynağı olarak inceler; vakıf parasına tamah etmeyen, el emeğiyle geçinen derviş ahlâkını öne çıkarır.",
+      "doc_path": "aydinlar-ve-okumalar/02-cumhuriyet-aydinlari.md",
+      "related_ids": ["hbv-0204", "hbv-0305", "hbv-0402", "hbv-0609"],
       "sources": [
         { "author": "Abdülbaki Gölpınarlı", "work": "Melâmîlik ve Melâmîler", "year": "1931" }
       ]
@@ -183,6 +203,8 @@
       "epistemic_tier": "T4-ANALIZ",
       "themes": ["emek", "ahlak", "hareket"],
       "summary": "Çalışmayı manevi terbiyenin çekirdeği sayan Bayramî çizgisini, kapitalist hırs ile Doğu ataleti arasında üçüncü ve sahici bir ahlâk yolu olarak görür.",
+      "doc_path": "aydinlar-ve-okumalar/02-cumhuriyet-aydinlari.md",
+      "related_ids": ["hbv-0403", "hbv-0420", "hbv-0611"],
       "sources": [
         { "author": "Nurettin Topçu", "work": "Hareket ve Ahlâk Felsefesi Yazıları" }
       ]
@@ -199,6 +221,8 @@
       "epistemic_tier": "T4-ANALIZ",
       "themes": ["medeniyet", "fetih", "irfan"],
       "summary": "Mevlânâ ve Yunus Emre sonrasında Hacı Bayram halkasını, irfanın şehir ve fetih bilincine dönüştüğü sessiz inşa evresi olarak değerlendirir.",
+      "doc_path": "aydinlar-ve-okumalar/02-cumhuriyet-aydinlari.md",
+      "related_ids": ["hbv-0019", "hbv-0612"],
       "sources": [
         { "author": "Sezai Karakoç", "work": "Diriliş Yazıları ve Medeniyet Okumaları" }
       ]
@@ -215,6 +239,8 @@
       "epistemic_tier": "T4-ANALIZ",
       "themes": ["iktisat", "vakif", "imece"],
       "summary": "Vakıf belgeleriyle tekke ve zaviyelerin ekonomik işletme ve iskân işlevini ortaya koyar; Hacı Bayram'ın burçak imecesi bu modelin rafine örneğidir.",
+      "doc_path": "aydinlar-ve-okumalar/03-akademik-tarih-ve-sosyoloji.md",
+      "related_ids": ["hbv-0404", "hbv-0406", "hbv-0613"],
       "sources": [
         { "author": "Ömer Lütfi Barkan", "work": "Vakıflar Dergisi Sayı II — Kolonizatör Türk Dervişleri", "year": "1942" }
       ]
@@ -231,6 +257,8 @@
       "epistemic_tier": "T4-ANALIZ",
       "themes": ["fetret-devri", "vergi-muafiyeti", "ahi"],
       "summary": "Bayramî dervişlerine tanınan vergi muafiyetini Osmanlı maliyesi, vakıf sistemi ve tarikat gücü arasındaki yapısal gerilimin göstergesi olarak analiz eder.",
+      "doc_path": "aydinlar-ve-okumalar/03-akademik-tarih-ve-sosyoloji.md",
+      "related_ids": ["hbv-0008", "hbv-0015", "hbv-0407", "hbv-0615"],
       "sources": [
         { "author": "Halil İnalcık", "work": "Osmanlı İmparatorluğu Klasik Çağ (1300–1600)" }
       ]
@@ -247,6 +275,8 @@
       "epistemic_tier": "T1-ARSIV",
       "themes": ["arsiv", "vakif", "secere", "metin-tenkidi"],
       "summary": "İki ciltlik TTK eseriyle konuyu sözlü kültürden belgeli tarih zeminine taşımış, şiirlerin sahih metin tespiti için temel başvuru kaynağını üretmiştir.",
+      "doc_path": "aydinlar-ve-okumalar/03-akademik-tarih-ve-sosyoloji.md",
+      "related_ids": ["hbv-0024", "hbv-0417", "hbv-0422", "hbv-0614"],
       "sources": [
         { "author": "Fuat Bayramoğlu", "work": "Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı", "year": "1983" }
       ]
@@ -263,6 +293,8 @@
       "epistemic_tier": "T4-ANALIZ",
       "themes": ["seyh-bedreddin", "devlet", "zihniyet"],
       "summary": "Hacı Bayram'ın başarısını, Sünnî medrese çizgisinden kopmadan hem devlet-uyumlu hem eleştirel sivil kollara kaynaklık eden kapsayıcı şemsiyesinde görür.",
+      "doc_path": "aydinlar-ve-okumalar/03-akademik-tarih-ve-sosyoloji.md",
+      "related_ids": ["hbv-0012", "hbv-0409", "hbv-0616"],
       "sources": [
         { "author": "Ahmet Yaşar Ocak", "work": "Türk Sufiliğine Bakışlar" },
         { "author": "Ahmet Yaşar Ocak", "work": "Osmanlı Toplumunda Zındıklar ve Mülhidler" }
@@ -278,8 +310,10 @@
       "primary_work": "Hacı Bayram-ı Veli",
       "lens": "Kriz dönemi psikososyal rehabilitasyon ve farklılaştırılmış pedagoji",
       "epistemic_tier": "T4-ANALIZ",
-      "themes": ["pedagoji", "kriz", "irsat"],
+      "themes": ["pedagoji", "kriz", "irşad"],
       "summary": "1402 yenilgisi sonrası toplumsal travmanın onarılmasını ve her müridin mizacına göre farklı eğitim yollarının açılmasını sistematik biçimde inceler.",
+      "doc_path": "aydinlar-ve-okumalar/03-akademik-tarih-ve-sosyoloji.md",
+      "related_ids": ["hbv-0415", "hbv-0421", "hbv-0617"],
       "sources": [
         { "author": "Ethem Cebecioğlu", "work": "Hacı Bayram-ı Veli" }
       ]
@@ -296,6 +330,8 @@
       "epistemic_tier": "T4-ANALIZ",
       "themes": ["bursa", "ankara", "bayramiyye"],
       "summary": "Somuncu Baba'dan Hacı Bayram'a ve Akşemseddin'e uzanan hattı Osmanlı kültür coğrafyasının kurucu omurgası olarak tanımlar.",
+      "doc_path": "aydinlar-ve-okumalar/03-akademik-tarih-ve-sosyoloji.md",
+      "related_ids": ["hbv-0007", "hbv-0401", "hbv-0416", "hbv-0618"],
       "sources": [
         { "author": "Mustafa Kara", "work": "Tasavvuf ve Tarikatlar Tarihi" }
       ]
@@ -312,24 +348,63 @@
       "epistemic_tier": "T4-ANALIZ",
       "themes": ["mistisizm", "semiyotik", "siir"],
       "summary": "'Çalabım bir şâr yaratmış' ilahisini İslam mistisizmindeki insan–âlem özdeşliğinin Türkçedeki en zarif ifadelerinden biri olarak okur.",
+      "doc_path": "aydinlar-ve-okumalar/04-batili-literatur-ve-oryantalizm.md",
+      "related_ids": ["hbv-0301", "hbv-0411", "hbv-0619"],
       "sources": [
         { "author": "Annemarie Schimmel", "work": "Mystical Dimensions of Islam" }
       ]
     },
     {
       "id": "hbv-0120",
-      "title": "H. J. Kissling, Babinger, Wittek ve Clayer–Popovic Hattı",
-      "name": "Hans Joachim Kissling (ve Batılı Sosyal Tarih)",
+      "title": "Hans Joachim Kissling — Şemsiyye–Melâmiyye İkiliğinin Sosyo-Politik Analizi",
+      "name": "Hans Joachim Kissling",
+      "category": "batili-literatur",
+      "period": "20. yy",
+      "discipline": "Osmanlı Tarikatları ve Sosyal Tarihi",
+      "primary_work": "Osmanlı Tarikatları Üzerine Araştırmalar",
+      "lens": "Tek kurucudan iki zıt sosyolojik yörüngenin (Şemsiyye / Melâmiyye) doğuşu",
+      "epistemic_tier": "T4-ANALIZ",
+      "themes": ["sosyoloji", "semsiyye", "melamet"],
+      "summary": "Bayramiyye'nin tarihsel olarak en dikkat çekici özelliğinin, tek bir kurucudan hem devlet-medrese uyumlu Şemsiyye hem de sivil-eleştirel Melâmiyye damarlarını doğurabilmesi olduğunu vurgular.",
+      "doc_path": "aydinlar-ve-okumalar/04-batili-literatur-ve-oryantalizm.md",
+      "related_ids": ["hbv-0409", "hbv-0621"],
+      "sources": [
+        { "author": "Hans Joachim Kissling", "work": "Osmanlı Tarikatları Üzerine Araştırmalar" }
+      ]
+    },
+    {
+      "id": "hbv-0121",
+      "title": "Franz Babinger & Paul Wittek — Ahi ve Kurumsal Süreklilik",
+      "name": "Franz Babinger & Paul Wittek",
+      "category": "batili-literatur",
+      "period": "20. yy",
+      "discipline": "Erken Osmanlı Kuruluş Tarihi",
+      "primary_work": "Erken Osmanlı Kuruluş Literatürü",
+      "lens": "Ankara'nın Ahi Cumhuriyeti geçmişi ile tarikat-lonca ağının birleşmesi",
+      "epistemic_tier": "T4-ANALIZ",
+      "themes": ["ahi", "ankara", "kurulus"],
+      "summary": "1402 yenilgisinden sonra Osmanlı'nın Orta Anadolu'da hızla toparlanmasında, Ankara'daki yerleşik Ahi kurumları ile Hacı Bayram-ı Veli'nin örgütlediği sivil ağın belirleyici rolünü vurgularlar.",
+      "doc_path": "aydinlar-ve-okumalar/04-batili-literatur-ve-oryantalizm.md",
+      "related_ids": ["hbv-0002", "hbv-0418"],
+      "sources": [
+        { "author": "Franz Babinger & Paul Wittek", "work": "Erken Osmanlı Kuruluş ve Anadolu Çalışmaları" }
+      ]
+    },
+    {
+      "id": "hbv-0122",
+      "title": "Nathalie Clayer & Alexandre Popovic — Balkan Melâmî Ağları",
+      "name": "Nathalie Clayer & Alexandre Popovic",
       "category": "batili-literatur",
       "period": "20.–21. yy",
-      "discipline": "Osmanlı ve Balkan Sosyal Tarihi",
-      "primary_work": "Osmanlı Tarikatları ve Balkan Melâmî Ağları",
-      "lens": "Tek kökten iki sosyolojik kol, Ahi sürekliliği ve Balkan yayılımı",
+      "discipline": "Balkan İslamı ve Tarikat Ağları",
+      "primary_work": "Balkanlar'da Tarikat Ağları ve Melâmîlik",
+      "lens": "Hamzaviyye ve Melâmiyye'nin Bosna–Makedonya şehir ve esnaf ağlarındaki izi",
       "epistemic_tier": "T4-ANALIZ",
-      "themes": ["sosyoloji", "balkanlar", "melamet"],
-      "summary": "Kissling Şemsiyye–Melâmiyye ikiliğini, Babinger/Wittek Ahi–lonca sürekliliğini, Clayer ve Popovic ise Balkanlar'daki Hamzavî/Melâmî şehir ağlarını inceler.",
+      "themes": ["balkanlar", "melamet", "hamzaviyye"],
+      "summary": "Hacı Bayram-ı Veli'nin başlattığı sivil irfan damarının özellikle Hamzaviyye kolu üzerinden Bosna'dan Üsküp ve Prizren'e uzanan şehir kültüründe bıraktığı kalıcı izleri belgeler.",
+      "doc_path": "aydinlar-ve-okumalar/04-batili-literatur-ve-oryantalizm.md",
+      "related_ids": ["hbv-0022", "hbv-0219", "hbv-0512", "hbv-0516", "hbv-0622"],
       "sources": [
-        { "author": "Hans Joachim Kissling", "work": "Osmanlı Tarikatları Üzerine Araştırmalar" },
         { "author": "Nathalie Clayer & Alexandre Popovic", "work": "Balkanlar'da Tarikat Ağları ve Melâmîlik" }
       ]
     }

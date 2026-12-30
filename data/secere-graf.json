@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Bayramiyye Şeceresi, Kolları ve Kültür Ağı",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "Somuncu Baba'dan Hacı Bayram-ı Veli'ye ve ondan Şemsiyye, Melâmiyye, Celvetiyye ile edebiyat-tıp çevresine uzanan ilişki grafiği."
   },
   "branches": [
@@ -25,6 +25,8 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["kok", "somuncu-baba"],
       "summary": "Hacı Bayram-ı Veli'nin mürşidi. Kayseri'de ona 'Bayram' adını vermiş ve 1412'de Aksaray'daki vefatı öncesinde irşad icazetini aktarmıştır.",
+      "doc_path": "docs/01-biyografi-ve-donem.md",
+      "related_ids": ["hbv-0005", "hbv-0010", "hbv-0503", "hbv-0504"],
       "sources": [{ "author": "Taşköprîzâde Ahmed Efendi", "work": "eş-Şakâiku'n-Nu'mâniyye" }]
     },
     {
@@ -40,6 +42,8 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["kurucu", "ankara", "bayramiyye"],
       "summary": "Ankara'da ilim, emek (burçak imecesi), Ahi sof ticareti ve irfanı birleştiren yerli Anadolu tarikatı Bayramiyye'nin kurucusu.",
+      "doc_path": "docs/01-biyografi-ve-donem.md",
+      "related_ids": ["hbv-0011", "hbv-0017", "hbv-0301", "hbv-0502"],
       "sources": [{ "author": "Fuat Bayramoğlu", "work": "Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı", "year": "1983" }]
     },
     {
@@ -55,6 +59,8 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["semsiyye", "tip", "fetih"],
       "summary": "Hacı Bayram'ın cenazesini yıkayan baş halifesi; 1453 İstanbul'un fethinin manevi öncüsü ve bulaşıcı hastalıkların 'tohumlar' yoluyla geçtiğini yazan hekim.",
+      "doc_path": "docs/06-halifeler-ve-kultur-ekosistemi.md",
+      "related_ids": ["hbv-0019", "hbv-0025", "hbv-0419", "hbv-0507"],
       "sources": [{ "author": "TDV İslâm Ansiklopedisi", "work": "Akşemseddin maddesi" }]
     },
     {
@@ -70,6 +76,8 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["melamet", "zanaat"],
       "summary": "Taç ve hırka merasimini bırakarak bıçakçılık zanaatıyla geçinen, İkinci Devre Melâmîliği'nin (Bayramî Melâmîliği) kurucu halkası.",
+      "doc_path": "docs/03-bayramiyye-seceresi-ve-kollari.md",
+      "related_ids": ["hbv-0021", "hbv-0402", "hbv-0507"],
       "sources": [{ "author": "Abdülbaki Gölpınarlı", "work": "Melâmîlik ve Melâmîler", "year": "1931" }]
     },
     {
@@ -85,6 +93,8 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["edebiyat", "turkce"],
       "summary": "Yüzyıllar boyunca Anadolu, Kırım ve Balkan evlerinde okunan Türkçe manzum klasik Muhammediyye'nin müellifi.",
+      "doc_path": "docs/06-halifeler-ve-kultur-ekosistemi.md",
+      "related_ids": ["hbv-0018", "hbv-0508"],
       "sources": [{ "author": "M. Fuat Köprülü", "work": "Türk Edebiyatında İlk Mutasavvıflar" }]
     },
     {
@@ -100,6 +110,8 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["edebiyat", "turkce"],
       "summary": "Ağabeyi Yazıcıoğlu Mehmed'in çizgisini sade Türkçe nesirle geniş kitlelere taşıyan halk klasiği yazarı.",
+      "doc_path": "docs/06-halifeler-ve-kultur-ekosistemi.md",
+      "related_ids": ["hbv-0508"],
       "sources": [{ "author": "TDV İslâm Ansiklopedisi", "work": "Ahmed Bîcan maddesi" }]
     },
     {
@@ -115,6 +127,8 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["edebiyat", "kadirilik"],
       "summary": "Hacı Bayram'ın damadı ve öğrencisi; İznik'te Kâdirîlik'in Eşrefiyye kolunu kurarak Bayramî kültürünü farklı tarikat ağlarına taşıdı.",
+      "doc_path": "docs/06-halifeler-ve-kultur-ekosistemi.md",
+      "related_ids": ["hbv-0021", "hbv-0509"],
       "sources": [{ "author": "M. Fuat Köprülü", "work": "Türk Edebiyatında İlk Mutasavvıflar" }]
     },
     {
@@ -130,6 +144,8 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["edebiyat", "tip"],
       "summary": "Osmanlı klasik şiirinin erken kurucu ustalarından ve döneminin saygın göz hekimi.",
+      "doc_path": "docs/06-halifeler-ve-kultur-ekosistemi.md",
+      "related_ids": ["hbv-0513"],
       "sources": [{ "author": "TDV İslâm Ansiklopedisi", "work": "Şeyhî maddesi" }]
     },
     {
@@ -145,6 +161,8 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["semsiyye", "kayseri"],
       "summary": "Akşemseddin'in halifesi olarak Şemsiyye-i Bayramiyye'yi Kayseri ve Orta Anadolu'da kökleştirdi.",
+      "doc_path": "docs/03-bayramiyye-seceresi-ve-kollari.md",
+      "related_ids": ["hbv-0503"],
       "sources": [{ "author": "Mustafa Kara", "work": "Tasavvuf ve Tarikatlar Tarihi" }]
     },
     {
@@ -160,6 +178,8 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["celvetiyye", "bursa"],
       "summary": "Hacı Bayram ve Akşemseddin geleneğini Bursa'da temsil ederek Celvetiyye'ye uzanan çizgiyi besledi.",
+      "doc_path": "docs/03-bayramiyye-seceresi-ve-kollari.md",
+      "related_ids": ["hbv-0416", "hbv-0505"],
       "sources": [{ "author": "Mustafa Kara", "work": "Tasavvuf ve Tarikatlar Tarihi" }]
     },
     {
@@ -175,6 +195,8 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["celvetiyye", "bursa"],
       "summary": "Bayramî–Akbıyık çizgisini Aziz Mahmud Hüdâyî'ye bağlayan büyük Bursa mutasavvıfı.",
+      "doc_path": "docs/03-bayramiyye-seceresi-ve-kollari.md",
+      "related_ids": ["hbv-0416", "hbv-0505"],
       "sources": [{ "author": "Mustafa Kara", "work": "Tasavvuf ve Tarikatlar Tarihi" }]
     },
     {
@@ -190,6 +212,8 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["celvetiyye", "istanbul"],
       "summary": "Üftâde'nin halifesi olarak Celvetiyye'yi kurumsallaştırdı; Bayramî irfanının İstanbul merkezli en geniş yankılarından birini oluşturdu.",
+      "doc_path": "docs/03-bayramiyye-seceresi-ve-kollari.md",
+      "related_ids": ["hbv-0416", "hbv-0510"],
       "sources": [{ "author": "Mustafa Kara", "work": "Tasavvuf ve Tarikatlar Tarihi" }]
     },
     {
@@ -205,6 +229,8 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["celvetiyye", "siir-serhi"],
       "summary": "Hacı Bayram'ın ilahilerini felsefî ve kelamî derinlikle şerh eden büyük Celvetî âlimi.",
+      "doc_path": "metinler-ve-serhler/01-calabim-bir-sar-yaratmis.md",
+      "related_ids": ["hbv-0106", "hbv-0301", "hbv-0606"],
       "sources": [{ "author": "İsmail Hakkı Bursevî", "work": "Hacı Bayram-ı Veli İlahi Şerhleri" }]
     },
     {
@@ -220,6 +246,8 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["melamet", "ankara"],
       "summary": "Ömer Sikkînî'den sonra Bayramî Melâmîliği'ni Ayaş–Ankara çevresinde sürdüren halife.",
+      "doc_path": "docs/03-bayramiyye-seceresi-ve-kollari.md",
+      "related_ids": ["hbv-0514"],
       "sources": [{ "author": "Abdülbaki Gölpınarlı", "work": "Melâmîlik ve Melâmîler", "year": "1931" }]
     },
     {
@@ -235,6 +263,8 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["melamet", "aksaray"],
       "summary": "Bünyamin Ayâşî'nin ardından Melâmî halkasını Aksaray merkezinde devam ettirdi.",
+      "doc_path": "docs/03-bayramiyye-seceresi-ve-kollari.md",
+      "related_ids": ["hbv-0504"],
       "sources": [{ "author": "Abdülbaki Gölpınarlı", "work": "Melâmîlik ve Melâmîler", "year": "1931" }]
     },
     {
@@ -250,6 +280,8 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["melamet", "devlet-gerilimi"],
       "summary": "Pîr Ali Aksarâyî'nin oğlu; İstanbul'da genç yaşta büyük yankı uyandırmış, 1539'da devlet–Melâmî gerilimi sonucu idam edilmiştir.",
+      "doc_path": "docs/03-bayramiyye-seceresi-ve-kollari.md",
+      "related_ids": ["hbv-0026", "hbv-0510"],
       "sources": [{ "author": "Abdülbaki Gölpınarlı", "work": "Melâmîlik ve Melâmîler", "year": "1931" }]
     },
     {
@@ -265,6 +297,8 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["melamet", "trakya"],
       "summary": "Bayramî Melâmîliği'ni Trakya ve Rumeli'ye taşıyan önemli halka.",
+      "doc_path": "docs/03-bayramiyye-seceresi-ve-kollari.md",
+      "related_ids": ["hbv-0511"],
       "sources": [{ "author": "Abdülbaki Gölpınarlı", "work": "Melâmîlik ve Melâmîler", "year": "1931" }]
     },
     {
@@ -280,6 +314,8 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["melamet", "ankara"],
       "summary": "Ahmed Sârbân sonrası Melâmî halkasını yeniden Ankara çevresinde güçlendirdi.",
+      "doc_path": "docs/03-bayramiyye-seceresi-ve-kollari.md",
+      "related_ids": ["hbv-0502"],
       "sources": [{ "author": "Abdülbaki Gölpınarlı", "work": "Melâmîlik ve Melâmîler", "year": "1931" }]
     },
     {
@@ -295,6 +331,8 @@
       "epistemic_tier": "T4-ANALIZ",
       "themes": ["melamet", "balkanlar", "hamzaviyye"],
       "summary": "Bosna ve Balkan şehir kültüründe derin iz bırakan Hamzavî/Melâmî damarının sembol ismi.",
+      "doc_path": "aydinlar-ve-okumalar/04-batili-literatur-ve-oryantalizm.md",
+      "related_ids": ["hbv-0022", "hbv-0122", "hbv-0512", "hbv-0516"],
       "sources": [{ "author": "Nathalie Clayer & Alexandre Popovic", "work": "Balkanlar'da Tarikat Ağları ve Melâmîlik" }]
     },
     {
@@ -310,13 +348,85 @@
       "epistemic_tier": "T2-KRONIK",
       "themes": ["melamet", "siir-serhi", "burokrasi"],
       "summary": "Melâmî geleneğini klasik Osmanlı yüksek kültürüyle buluşturan ve Hacı Bayram'ın ilahisini şerh eden müellif.",
+      "doc_path": "aydinlar-ve-okumalar/01-klasik-osmanli-tanikliklari.md",
+      "related_ids": ["hbv-0104", "hbv-0301", "hbv-0604"],
       "sources": [{ "author": "Sarı Abdullah Efendi", "work": "Semerâtü'l-Fuâd", "year": "17. yy" }]
+    },
+    {
+      "id": "hbv-0221",
+      "title": "Şeyh Salâhaddin Tavîl (Uzun Selâhaddin)",
+      "name": "Salâhaddin Tavîl",
+      "role": "Bayramî Halifesi",
+      "branch": "semsiyye",
+      "generation": 2,
+      "period": "15. yy",
+      "center": "Bolu",
+      "works": ["Bolu irşad halkası"],
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["halife", "bolu", "bayramiyye"],
+      "summary": "Hacı Bayram-ı Veli'nin erken dönem halifelerinden; Batı Karadeniz ve Bolu çevresinde Bayramî irşadının yayılmasına öncülük etti.",
+      "doc_path": "docs/06-halifeler-ve-kultur-ekosistemi.md",
+      "related_ids": ["hbv-0202", "hbv-0507"],
+      "sources": [{ "author": "Lâmiî Çelebi", "work": "Nefehâtü'l-Üns Tercümesi", "year": "16. yy" }]
+    },
+    {
+      "id": "hbv-0222",
+      "title": "Baba Yusuf Sivrihisarî",
+      "name": "Baba Yusuf Sivrihisarî",
+      "role": "Bayramî Halifesi / Müellif",
+      "branch": "semsiyye",
+      "generation": 2,
+      "period": "ö. 1512",
+      "center": "Sivrihisar",
+      "works": ["Mevhibetü'l-Mahbûb"],
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["halife", "sivrihisar", "bayramiyye"],
+      "summary": "Ankara–Eskişehir hattında irşad yürüten Hacı Bayram halifesi ve Mevhibetü'l-Mahbûb müellifi.",
+      "doc_path": "docs/06-halifeler-ve-kultur-ekosistemi.md",
+      "related_ids": ["hbv-0202", "hbv-0515"],
+      "sources": [{ "author": "TDV İslâm Ansiklopedisi", "work": "Bayramiyye maddesi" }]
+    },
+    {
+      "id": "hbv-0223",
+      "title": "İdris-i Muhtefî (Hacı Ali Bey)",
+      "name": "İdris-i Muhtefî",
+      "role": "Melâmî Kutbu / Esnaf-Tüccar",
+      "branch": "melamiyye",
+      "generation": 7,
+      "period": "ö. 1615",
+      "center": "İstanbul",
+      "works": ["Gizli irşad ve esnaf sohbet geleneği"],
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["melamet", "istanbul", "esnaf"],
+      "summary": "Hamza Bâlî sonrası baskı ortamında kimliğini tüccar-esnaf hayatı içinde gizleyerek ('muhtefî') Bayramî Melâmîliği'ni İstanbul'da yaşatan halka.",
+      "doc_path": "docs/03-bayramiyye-seceresi-ve-kollari.md",
+      "related_ids": ["hbv-0027", "hbv-0510"],
+      "sources": [{ "author": "Abdülbaki Gölpınarlı", "work": "Melâmîlik ve Melâmîler", "year": "1931" }]
+    },
+    {
+      "id": "hbv-0224",
+      "title": "Sütçü Beşir Ağa",
+      "name": "Sütçü Beşir Ağa",
+      "role": "Melâmî Kutbu / İstanbul",
+      "branch": "melamiyye",
+      "generation": 8,
+      "period": "ö. 1662",
+      "center": "İstanbul",
+      "works": ["Sivil Melâmî irşadı"],
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["melamet", "istanbul", "devlet-gerilimi"],
+      "summary": "17. yüzyılda Bayramî-Melâmî damarını temsil eden ve devlet–tarikat gerilimlerinin yeniden alevlendiği dönemde idam edilen kutup.",
+      "doc_path": "docs/03-bayramiyye-seceresi-ve-kollari.md",
+      "related_ids": ["hbv-0223", "hbv-0510"],
+      "sources": [{ "author": "Abdülbaki Gölpınarlı", "work": "Melâmîlik ve Melâmîler", "year": "1931" }]
     }
   ],
   "edges": [
     { "source": "hbv-0201", "target": "hbv-0202", "relation": "irşad icazeti", "epistemic_tier": "T2-KRONIK", "note": "Kayseri buluşması ve Aksaray icazeti" },
     { "source": "hbv-0202", "target": "hbv-0203", "relation": "halife (Şemsiyye)", "epistemic_tier": "T2-KRONIK" },
     { "source": "hbv-0202", "target": "hbv-0204", "relation": "halife (Melâmiyye)", "epistemic_tier": "T2-KRONIK" },
+    { "source": "hbv-0202", "target": "hbv-0221", "relation": "halife (Bolu)", "epistemic_tier": "T2-KRONIK" },
+    { "source": "hbv-0202", "target": "hbv-0222", "relation": "halife (Sivrihisar)", "epistemic_tier": "T2-KRONIK" },
     { "source": "hbv-0202", "target": "hbv-0205", "relation": "mürid / kültür halkası", "epistemic_tier": "T2-KRONIK" },
     { "source": "hbv-0202", "target": "hbv-0206", "relation": "mürid / kültür halkası", "epistemic_tier": "T2-KRONIK" },
     { "source": "hbv-0202", "target": "hbv-0207", "relation": "damat / halife", "epistemic_tier": "T2-KRONIK" },
@@ -332,6 +442,8 @@
     { "source": "hbv-0215", "target": "hbv-0217", "relation": "Melâmî silsilesi", "epistemic_tier": "T2-KRONIK" },
     { "source": "hbv-0217", "target": "hbv-0218", "relation": "Melâmî silsilesi", "epistemic_tier": "T2-KRONIK" },
     { "source": "hbv-0218", "target": "hbv-0219", "relation": "Melâmî silsilesi (Hamzaviyye)", "epistemic_tier": "T4-ANALIZ" },
-    { "source": "hbv-0219", "target": "hbv-0220", "relation": "kültürel ve Melâmî etki", "epistemic_tier": "T4-ANALIZ" }
+    { "source": "hbv-0218", "target": "hbv-0223", "relation": "Melâmî silsilesi (İstanbul)", "epistemic_tier": "T2-KRONIK" },
+    { "source": "hbv-0219", "target": "hbv-0220", "relation": "kültürel ve Melâmî etki", "epistemic_tier": "T4-ANALIZ" },
+    { "source": "hbv-0223", "target": "hbv-0224", "relation": "Melâmî silsilesi", "epistemic_tier": "T2-KRONIK" }
   ]
 }

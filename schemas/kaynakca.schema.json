@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/bahattinyunus/haci-bayrami-veli/schemas/kaynakca.schema.json",
+  "title": "HaciBayramiVeliKaynakca",
+  "description": "Hacı Bayram-ı Veli ve Bayramiyye literatürü için yapılandırılmış kaynakça veri şeması.",
+  "type": "object",
+  "required": ["meta", "categories", "entries"],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["title", "version", "description"],
+      "properties": {
+        "title": { "type": "string" },
+        "version": { "type": "string" },
+        "description": { "type": "string" }
+      }
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "label"],
+        "properties": {
+          "id": { "type": "string" },
+          "label": { "type": "string" }
+        }
+      }
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "allOf": [
+          { "$ref": "entry-metadata.schema.json" },
+          {
+            "type": "object",
+            "required": [
+              "author",
+              "work",
+              "year",
+              "category",
+              "source_type",
+              "language",
+              "summary"
+            ],
+            "properties": {
+              "author": { "type": "string", "minLength": 1 },
+              "work": { "type": "string", "minLength": 1 },
+              "year": { "type": "string", "minLength": 1 },
+              "category": {
+                "type": "string",
+                "enum": [
+                  "birincil-kronik",
+                  "cumhuriyet-edebiyat",
+                  "akademik-monografi",
+                  "uluslararasi-ansiklopedi"
+                ]
+              },
+              "source_type": {
+                "type": "string",
+                "enum": [
+                  "kronik",
+                  "tabakat",
+                  "serh",
+                  "seyahatname",
+                  "monografi",
+                  "makale",
+                  "deneme",
+                  "ansiklopedi"
+                ]
+              },
+              "language": { "type": "string", "minLength": 1 },
+              "summary": { "type": "string", "minLength": 1 },
+              "publisher_or_context": { "type": "string" },
+              "key_contributions": {
+                "type": "array",
+                "items": { "type": "string", "minLength": 1 }
+              },
+              "bibtex_key": { "type": "string", "minLength": 1 }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

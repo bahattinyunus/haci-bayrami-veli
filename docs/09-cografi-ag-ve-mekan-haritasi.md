@@ -10,10 +10,10 @@ Bayramiyye geleneği Ankara merkezli yerli bir sentez olarak doğmuş, ancak kı
 
 | Bölge | Başlıca Merkezler | Kurumsal ve Kültürel İşlev | Epistemik Katman |
 | :--- | :--- | :--- | :--- |
-| **Ankara Merkezi** | Solfasol, Ulus (Kara Medrese, Hacı Bayram Külliyesi) | Doğum, müderrislik, burçak imecesi, sof ticareti, türbe ve vakıf merkezi | `T1-ARSIV` / `T2-KRONIK` |
-| **İç Anadolu İrşad Kökü** | Kayseri, Aksaray | Somuncu Baba ile buluşma, *Bayram* mahlası ve 1412 irşad icazeti | `T2-KRONIK` |
+| **Ankara Merkezi** | Solfasol, Ulus (Kara Medrese, Hacı Bayram Külliyesi), Ayaş | Doğum, müderrislik, burçak imecesi, sof ticareti, türbe ve Melâmî kolu | `T1-ARSIV` / `T2-KRONIK` |
+| **İç Anadolu İrşad Kökü** | Kayseri, Aksaray, Sivrihisar, Kütahya | Somuncu Baba ile buluşma, *Bayram* mahlası, 1412 icazeti, Baba Yusuf Sivrihisarî ve Şeyhî çevresi | `T2-KRONIK` |
 | **Marmara–Bursa–İstanbul Hattı** | Bursa, Göynük, İznik, Gelibolu, İstanbul/Üsküdar | Ulu Camii çevresi, Şemsiyye, Türkçe halk klasikleri (*Muhammediyye*), 1453 Fethi ve Celvetiyye | `T2-KRONIK` |
-| **Trakya–Balkanlar Ağı** | Edirne, Hayrabolu, Bosna (Saraybosna) | II. Murad görüşmesi, Eski Cami vaazları ve Balkan Melâmî/Hamzavî esnaf ağı | `T2-KRONIK` / `T4-ANALIZ` |
+| **Trakya–Balkanlar Ağı** | Edirne, Hayrabolu, Üsküp/Prizren, Bosna (Saraybosna) | II. Murad görüşmesi, Eski Cami vaazları ve Balkan Melâmî/Hamzavî esnaf ağı | `T2-KRONIK` / `T4-ANALIZ` |
 
 ---
 
@@ -34,8 +34,13 @@ Bayramiyye geleneği Ankara merkezli yerli bir sentez olarak doğmuş, ancak kı
 * **İznik:** Eşrefoğlu Rûmî üzerinden Bayramî–Kâdirî (Eşrefiyye) etkileşimi.
 * **İstanbul ve Üsküdar:** 1453 Fethi'nde Akşemseddin, 16.–17. yüzyılda Üsküdar'da Aziz Mahmud Hüdâyî (Celvetiyye) ve Sarı Abdullah Efendi (*Semerâtü'l-Fuâd*).
 
-### 2.4. Balkanlara Açılan Sivil Damar: Hayrabolu → Bosna
-Ahmed Sârbân (Hayrabolu), Hüsameddin Ankaravî ve **Hamza Bâlî** (Bosna) hattı, Bayramî Melâmîliği'ni Rumeli ve Balkan şehirlerinin esnaf loncalarına ve sivil dindarlık kültürüne taşımıştır. Ayrıntı için [04-batili-literatur-ve-oryantalizm.md](../aydinlar-ve-okumalar/04-batili-literatur-ve-oryantalizm.md).
+### 2.4. Balkanlara Açılan Sivil Damar: Hayrabolu → Üsküp / Prizren → Bosna
+Ahmed Sârbân (Hayrabolu), Hüsameddin Ankaravî ve **Hamza Bâlî** (Bosna) hattı, Bayramî Melâmîliği'ni Rumeli'de Üsküp–Prizren üzerinden Bosna şehirlerinin esnaf loncalarına ve sivil dindarlık kültürüne taşımıştır. Ayrıntı için [04-batili-literatur-ve-oryantalizm.md](../aydinlar-ve-okumalar/04-batili-literatur-ve-oryantalizm.md).
+
+### 2.5. İç Anadolu ve Ankara Çevresi Yayılımı: Ayaş, Sivrihisar ve Kütahya
+* **Ayaş:** Ömer Sikkînî sonrasında Bünyamin Ayâşî eliyle Bayramî Melâmîliği'nin Ankara çevresindeki başlıca merkezidir.
+* **Sivrihisar:** Hacı Bayram halifelerinden Baba Yusuf Sivrihisarî'nin (*Mevhibetü'l-Mahbûb*) irşad ve telif ocağıdır.
+* **Kütahya:** Şair ve göz hekimi Şeyhî (Yusuf Sinan) üzerinden Bayramî irfanının klasik Türk şiiri ve tıp kültürüyle kesiştiği merkezdir.
 
 ---
 

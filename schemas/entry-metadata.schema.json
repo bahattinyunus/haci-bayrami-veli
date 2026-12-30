@@ -39,6 +39,19 @@
         "minLength": 1
       }
     },
+    "doc_path": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Depo içi ilgili Markdown inceleme dosyası yolu."
+    },
+    "related_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^hbv-[0-9]{4}$"
+      },
+      "description": "Çapraz referans verilen diğer arşiv kayıt kimlikleri."
+    },
     "sources": {
       "type": "array",
       "minItems": 1,

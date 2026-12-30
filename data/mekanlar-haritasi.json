@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Hacı Bayram-ı Veli ve Bayramiyye Tarihsel Coğrafya Ağı",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "Solfasol ve Ankara merkezinden Kayseri, Bursa, Aksaray, Edirne, Göynük, Gelibolu, İznik, İstanbul ve Balkanlar'a uzanan kültürel-manevî coğrafya."
   },
   "regions": [
@@ -229,7 +229,79 @@
       "themes": ["balkanlar", "melamet", "hamzaviyye"],
       "summary": "Hamza Bâlî üzerinden Bosna ve Makedonya şehir kültüründe, esnaf çevrelerinde ve sivil dindarlık biçimlerinde derin iz bırakan Bayramî-Melâmî yayılımının batı ucu.",
       "doc_path": "aydinlar-ve-okumalar/04-batili-literatur-ve-oryantalizm.md",
-      "related_ids": ["hbv-0120", "hbv-0219"],
+      "related_ids": ["hbv-0122", "hbv-0219", "hbv-0622"],
+      "sources": [
+        { "author": "Nathalie Clayer & Alexandre Popovic", "work": "Balkanlar'da Tarikat Ağları ve Melâmîlik" }
+      ]
+    },
+    {
+      "id": "hbv-0513",
+      "title": "Kütahya (Şeyhî — Edebiyat ve Tıp)",
+      "name": "Kütahya",
+      "region": "ic-anadolu",
+      "role": "Klasik Şiir ve Göz Hekimliği Merkezi",
+      "period": "15. yüzyıl başı",
+      "lat": 39.42,
+      "lon": 29.98,
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["edebiyat", "tip", "kultur"],
+      "summary": "Hacı Bayram-ı Veli ile irfan bağı bulunan şair ve göz hekimi Şeyhî'nin (Yusuf Sinan) merkezi; Harnâme ve Hüsrev ü Şîrîn'in doğduğu kültür havzası.",
+      "doc_path": "docs/06-halifeler-ve-kultur-ekosistemi.md",
+      "related_ids": ["hbv-0208"],
+      "sources": [
+        { "author": "TDV İslâm Ansiklopedisi", "work": "Şeyhî maddesi" }
+      ]
+    },
+    {
+      "id": "hbv-0514",
+      "title": "Ayaş, Ankara (Bünyamin Ayâşî)",
+      "name": "Ayaş",
+      "region": "ankara-merkez",
+      "role": "Bayramî Melâmîliği Ankara Kolu Merkezi",
+      "period": "15.–16. yüzyıl",
+      "lat": 40.02,
+      "lon": 32.33,
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["melamet", "ankara", "silsile"],
+      "summary": "Bıçakçı Ömer Dede sonrasında Bayramî Melâmîliği'nin Bünyamin Ayâşî eliyle sürdürüldüğü Ankara çevresi merkezi.",
+      "doc_path": "docs/03-bayramiyye-seceresi-ve-kollari.md",
+      "related_ids": ["hbv-0214"],
+      "sources": [
+        { "author": "Abdülbaki Gölpınarlı", "work": "Melâmîlik ve Melâmîler", "year": "1931" }
+      ]
+    },
+    {
+      "id": "hbv-0515",
+      "title": "Sivrihisar (Baba Yusuf Sivrihisarî)",
+      "name": "Sivrihisar",
+      "region": "ic-anadolu",
+      "role": "Bayramî Halifesi ve Telif Merkezi",
+      "period": "15.–16. yüzyıl başı",
+      "lat": 39.45,
+      "lon": 31.53,
+      "epistemic_tier": "T2-KRONIK",
+      "themes": ["halife", "sivrihisar", "bayramiyye"],
+      "summary": "Hacı Bayram halifelerinden Baba Yusuf Sivrihisarî'nin (ö. 1512) irşad yürüttüğü ve Mevhibetü'l-Mahbûb'u telif ettiği İç Anadolu durağı.",
+      "doc_path": "docs/06-halifeler-ve-kultur-ekosistemi.md",
+      "related_ids": ["hbv-0222"],
+      "sources": [
+        { "author": "TDV İslâm Ansiklopedisi", "work": "Bayramiyye maddesi" }
+      ]
+    },
+    {
+      "id": "hbv-0516",
+      "title": "Üsküp & Prizren (Rumeli Melâmî Şehir Ağı)",
+      "name": "Üsküp / Prizren",
+      "region": "trakya-balkan",
+      "role": "Balkan Esnaf ve Sivil İrfan Merkezi",
+      "period": "16.–18. yüzyıl",
+      "lat": 42.0,
+      "lon": 21.43,
+      "epistemic_tier": "T4-ANALIZ",
+      "themes": ["balkanlar", "melamet", "hamzaviyye"],
+      "summary": "Trakya ile Bosna arasındaki güzergâhta Bayramî Melâmîliği ve Hamzaviyye'nin şehir ve esnaf kültürünü beslediği başlıca Rumeli durakları.",
+      "doc_path": "docs/09-cografi-ag-ve-mekan-haritasi.md",
+      "related_ids": ["hbv-0122", "hbv-0219", "hbv-0622"],
       "sources": [
         { "author": "Nathalie Clayer & Alexandre Popovic", "work": "Balkanlar'da Tarikat Ağları ve Melâmîlik" }
       ]
@@ -246,8 +318,13 @@
     { "source": "hbv-0507", "target": "hbv-0510", "label": "Göynük → İstanbul (1453 Fethi)", "epistemic_tier": "T2-KRONIK" },
     { "source": "hbv-0502", "target": "hbv-0508", "label": "Ankara → Gelibolu (Yazıcıoğlu Ekolü)", "epistemic_tier": "T2-KRONIK" },
     { "source": "hbv-0502", "target": "hbv-0509", "label": "Ankara → İznik (Eşrefoğlu Rûmî)", "epistemic_tier": "T2-KRONIK" },
+    { "source": "hbv-0502", "target": "hbv-0514", "label": "Ankara → Ayaş (Bünyamin Ayâşî)", "epistemic_tier": "T2-KRONIK" },
+    { "source": "hbv-0502", "target": "hbv-0515", "label": "Ankara → Sivrihisar (Baba Yusuf Sivrihisarî)", "epistemic_tier": "T2-KRONIK" },
+    { "source": "hbv-0502", "target": "hbv-0513", "label": "Ankara → Kütahya (Şeyhî & Tıp/Edebiyat)", "epistemic_tier": "T2-KRONIK" },
     { "source": "hbv-0505", "target": "hbv-0510", "label": "Bursa → Üsküdar (Celvetî Hattı)", "epistemic_tier": "T2-KRONIK" },
     { "source": "hbv-0506", "target": "hbv-0511", "label": "Edirne → Hayrabolu (Melâmî Yayılımı)", "epistemic_tier": "T2-KRONIK" },
+    { "source": "hbv-0511", "target": "hbv-0516", "label": "Hayrabolu → Üsküp / Prizren (Rumeli Ağı)", "epistemic_tier": "T4-ANALIZ" },
+    { "source": "hbv-0516", "target": "hbv-0512", "label": "Üsküp / Prizren → Bosna (Hamzavî Ağı)", "epistemic_tier": "T4-ANALIZ" },
     { "source": "hbv-0511", "target": "hbv-0512", "label": "Trakya → Bosna (Hamzavî Ağı)", "epistemic_tier": "T4-ANALIZ" }
   ]
 }

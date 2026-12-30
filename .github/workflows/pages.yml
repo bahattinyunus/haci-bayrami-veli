@@ -6,6 +6,9 @@ on:
     paths:
       - "site/**"
       - "data/**"
+      - "docs/**"
+      - "aydinlar-ve-okumalar/**"
+      - "metinler-ve-serhler/**"
       - "scripts/build_site_data.py"
       - ".github/workflows/pages.yml"
   workflow_dispatch:

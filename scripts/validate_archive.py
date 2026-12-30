@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate repository structure, JSON schemas, references, links, anchors, and bundle sync."""
+"""Validate repository structure, JSON schemas, DAG integrity, references, links, and bundle sync."""
 
 from __future__ import annotations
 
@@ -7,7 +7,7 @@ import json
 import re
 import sys
 import unicodedata
-from collections import Counter
+from collections import Counter, deque
 from pathlib import Path
 from urllib.parse import unquote
 
@@ -28,6 +28,22 @@ VALID_KAVRAM_CATEGORIES = {
     "edebiyat-semiyotik",
     "epistemoloji",
 }
+VALID_KAYNAKCA_CATEGORIES = {
+    "birincil-kronik",
+    "cumhuriyet-edebiyat",
+    "akademik-monografi",
+    "uluslararasi-ansiklopedi",
+}
+VALID_SOURCE_TYPES = {
+    "kronik",
+    "tabakat",
+    "serh",
+    "seyahatname",
+    "monografi",
+    "makale",
+    "deneme",
+    "ansiklopedi",
+}
 
 REQUIRED_FILES = [
     "README.md",
@@ -45,6 +61,7 @@ REQUIRED_FILES = [
     "docs/07-epistemik-metodoloji.md",
     "docs/08-kavramlar-ve-istilahlar-sozlugu.md",
     "docs/09-cografi-ag-ve-mekan-haritasi.md",
+    "docs/10-kaynakca-ve-literatur-haritasi.md",
     "aydinlar-ve-okumalar/01-klasik-osmanli-tanikliklari.md",
     "aydinlar-ve-okumalar/02-cumhuriyet-aydinlari.md",
     "aydinlar-ve-okumalar/03-akademik-tarih-ve-sosyoloji.md",
@@ -59,6 +76,7 @@ REQUIRED_FILES = [
     "data/siirler.json",
     "data/kavramlar-sozlugu.json",
     "data/mekanlar-haritasi.json",
+    "data/kaynakca.json",
     "schemas/entry-metadata.schema.json",
     "schemas/kronoloji.schema.json",
     "schemas/dusunurler-matrisi.schema.json",
@@ -66,6 +84,7 @@ REQUIRED_FILES = [
     "schemas/siirler.schema.json",
     "schemas/kavramlar-sozlugu.schema.json",
     "schemas/mekanlar-haritasi.schema.json",
+    "schemas/kaynakca.schema.json",
     "scripts/build_site_data.py",
     "scripts/validate_archive.py",
     "tests/test_archive.py",
@@ -83,11 +102,9 @@ FENCE_RE = re.compile(r"^(`{3,}|~{3,})")
 def github_slug(heading: str) -> str:
     """Approximate GitHub Markdown heading slugification with Turkish character handling."""
     text = heading.strip()
-    # Strip simple inline Markdown formatting (backticks, emphasis, links)
     text = re.sub(r"`([^`]*)`", r"\1", text)
     text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
     text = text.replace("*", "").replace("_", "")
-    # Map Turkish dotted capital İ -> i before lowercasing to avoid combining dot artifacts
     text = text.replace("İ", "i").lower()
     text = unicodedata.normalize("NFC", text)
 
@@ -95,13 +112,10 @@ def github_slug(heading: str) -> str:
     for ch in text:
         cat = unicodedata.category(ch)
         if ch.isspace() or ch == "-":
-            chars.append("-" if ch.isspace() else "-")
+            chars.append("-")
         elif cat.startswith(("L", "N")):
             chars.append(ch)
-        # Drop punctuation / symbols (GitHub removes them without inserting hyphens)
-    slug = "".join(chars)
-    slug = slug.strip("-")
-    return slug
+    return "".join(chars).strip("-")
 
 
 def extract_headings(md_path: Path) -> set[str]:
@@ -162,11 +176,56 @@ def iter_markdown_links(md_path: Path) -> list[tuple[int, str]]:
     return links
 
 
+def check_secere_dag_and_reachability(
+    node_ids: set[str], edges: list[dict], errors: list[str]
+) -> None:
+    adj: dict[str, list[str]] = {nid: [] for nid in node_ids}
+    indegree: dict[str, int] = {nid: 0 for nid in node_ids}
+    for edge in edges:
+        src = edge.get("source")
+        tgt = edge.get("target")
+        if src in node_ids and tgt in node_ids:
+            adj[src].append(tgt)
+            indegree[tgt] += 1
+
+    # Topological sort (Kahn's algorithm) for DAG check
+    q = deque([nid for nid, deg in indegree.items() if deg == 0])
+    visited_order: list[str] = []
+    while q:
+        curr = q.popleft()
+        visited_order.append(curr)
+        for nxt in adj[curr]:
+            indegree[nxt] -= 1
+            if indegree[nxt] == 0:
+                q.append(nxt)
+
+    if len(visited_order) != len(node_ids):
+        errors.append("data/secere-graf.json: şecere grafiğinde döngü (cycle) tespit edildi.")
+
+    # Reachability from Somuncu Baba root (hbv-0201)
+    root_id = "hbv-0201"
+    if root_id in node_ids:
+        seen: set[str] = {root_id}
+        bfs = deque([root_id])
+        while bfs:
+            curr = bfs.popleft()
+            for nxt in adj[curr]:
+                if nxt not in seen:
+                    seen.add(nxt)
+                    bfs.append(nxt)
+        unreachable = sorted(node_ids - seen)
+        if unreachable:
+            errors.append(
+                f"data/secere-graf.json: kök düğümden ({root_id}) erişilemeyen düğümler: {unreachable}"
+            )
+
+
 def validate_entry_base(
     entry: dict,
     source_name: str,
     seen_ids: dict[str, str],
     tier_counts: Counter[str],
+    pending_related_checks: list[tuple[str, str, list[str]]],
     errors: list[str],
 ) -> None:
     if not isinstance(entry, dict):
@@ -197,6 +256,20 @@ def validate_entry_base(
             isinstance(t, str) and t.strip() for t in entry["themes"]
         ):
             errors.append(f"{source_name} [{eid}]: 'themes' geçerli string dizisi olmalı.")
+
+    doc_path = entry.get("doc_path")
+    if doc_path is not None:
+        if not isinstance(doc_path, str) or not doc_path.strip() or not (ROOT / doc_path).exists():
+            errors.append(f"{source_name} [{eid}]: doc_path bulunamadı: {doc_path!r}")
+
+    rel_ids = entry.get("related_ids")
+    if rel_ids is not None:
+        if not isinstance(rel_ids, list) or not all(
+            isinstance(r, str) and ID_PATTERN.match(r) for r in rel_ids
+        ):
+            errors.append(f"{source_name} [{eid}]: 'related_ids' geçerli hbv-XXXX dizisi olmalı.")
+        else:
+            pending_related_checks.append((source_name, str(eid), rel_ids))
 
     sources = entry.get("sources")
     if not isinstance(sources, list) or len(sources) < 1:
@@ -236,6 +309,7 @@ def main() -> int:
     seen_ids: dict[str, str] = {}
     tier_counts: Counter[str] = Counter()
     dataset_counts: dict[str, int] = {}
+    pending_related_checks: list[tuple[str, str, list[str]]] = []
 
     def load_json(rel: str) -> dict | None:
         path = ROOT / rel
@@ -253,7 +327,9 @@ def main() -> int:
         entries = kron.get("entries", [])
         dataset_counts["kronoloji"] = len(entries)
         for entry in entries:
-            validate_entry_base(entry, "data/kronoloji.json", seen_ids, tier_counts, errors)
+            validate_entry_base(
+                entry, "data/kronoloji.json", seen_ids, tier_counts, pending_related_checks, errors
+            )
             if not isinstance(entry.get("year_start"), int):
                 errors.append(f"data/kronoloji.json [{entry.get('id')}]: year_start tam sayı olmalı.")
             if not isinstance(entry.get("approximate"), bool):
@@ -269,7 +345,14 @@ def main() -> int:
         dataset_counts["dusunurler"] = len(entries)
         cat_ids = {c.get("id") for c in dus.get("categories", []) if isinstance(c, dict)}
         for entry in entries:
-            validate_entry_base(entry, "data/dusunurler-matrisi.json", seen_ids, tier_counts, errors)
+            validate_entry_base(
+                entry,
+                "data/dusunurler-matrisi.json",
+                seen_ids,
+                tier_counts,
+                pending_related_checks,
+                errors,
+            )
             cat = entry.get("category")
             if cat not in VALID_CATEGORIES or cat not in cat_ids:
                 errors.append(f"data/dusunurler-matrisi.json [{entry.get('id')}]: geçersiz category: {cat!r}")
@@ -288,7 +371,9 @@ def main() -> int:
         dataset_counts["secere_edges"] = len(edges)
         node_ids: set[str] = set()
         for node in nodes:
-            validate_entry_base(node, "data/secere-graf.json", seen_ids, tier_counts, errors)
+            validate_entry_base(
+                node, "data/secere-graf.json", seen_ids, tier_counts, pending_related_checks, errors
+            )
             nid = node.get("id")
             if isinstance(nid, str):
                 node_ids.add(nid)
@@ -319,28 +404,35 @@ def main() -> int:
             if not isinstance(edge.get("relation"), str) or not edge["relation"].strip():
                 errors.append(f"data/secere-graf.json edge[{idx}]: 'relation' boş.")
 
+        check_secere_dag_and_reachability(node_ids, edges, errors)
+
     # Şiirler
     sii = load_json("data/siirler.json")
     if isinstance(sii, dict):
         entries = sii.get("entries", [])
         dataset_counts["siirler"] = len(entries)
         for entry in entries:
-            validate_entry_base(entry, "data/siirler.json", seen_ids, tier_counts, errors)
+            validate_entry_base(
+                entry, "data/siirler.json", seen_ids, tier_counts, pending_related_checks, errors
+            )
             if entry.get("authenticity_status") not in VALID_AUTH_STATUS:
                 errors.append(f"data/siirler.json [{entry.get('id')}]: geçersiz authenticity_status.")
-            doc_path = entry.get("doc_path")
-            if doc_path and not (ROOT / doc_path).exists():
-                errors.append(f"data/siirler.json [{entry.get('id')}]: doc_path bulunamadı: {doc_path}")
 
     # Kavramlar Sözlüğü
-    pending_related_checks: list[tuple[str, str, list[str]]] = []
     kav = load_json("data/kavramlar-sozlugu.json")
     if isinstance(kav, dict):
         entries = kav.get("entries", [])
         dataset_counts["kavramlar"] = len(entries)
         kav_cat_ids = {c.get("id") for c in kav.get("categories", []) if isinstance(c, dict)}
         for entry in entries:
-            validate_entry_base(entry, "data/kavramlar-sozlugu.json", seen_ids, tier_counts, errors)
+            validate_entry_base(
+                entry,
+                "data/kavramlar-sozlugu.json",
+                seen_ids,
+                tier_counts,
+                pending_related_checks,
+                errors,
+            )
             eid = entry.get("id")
             cat = entry.get("category")
             if cat not in VALID_KAVRAM_CATEGORIES or cat not in kav_cat_ids:
@@ -348,12 +440,6 @@ def main() -> int:
             for req in ("term", "definition", "bayrami_context"):
                 if not isinstance(entry.get(req), str) or not entry[req].strip():
                     errors.append(f"data/kavramlar-sozlugu.json [{eid}]: '{req}' boş veya eksik.")
-            doc_path = entry.get("doc_path")
-            if doc_path and not (ROOT / doc_path).exists():
-                errors.append(f"data/kavramlar-sozlugu.json [{eid}]: doc_path bulunamadı: {doc_path}")
-            rel_ids = entry.get("related_ids")
-            if isinstance(rel_ids, list):
-                pending_related_checks.append(("data/kavramlar-sozlugu.json", str(eid), rel_ids))
 
     # Mekânlar Haritası
     mek = load_json("data/mekanlar-haritasi.json")
@@ -366,7 +452,14 @@ def main() -> int:
         dataset_counts["guzergahlar"] = len(routes)
         place_ids: set[str] = set()
         for place in places:
-            validate_entry_base(place, "data/mekanlar-haritasi.json", seen_ids, tier_counts, errors)
+            validate_entry_base(
+                place,
+                "data/mekanlar-haritasi.json",
+                seen_ids,
+                tier_counts,
+                pending_related_checks,
+                errors,
+            )
             pid = place.get("id")
             if isinstance(pid, str):
                 place_ids.add(pid)
@@ -381,13 +474,8 @@ def main() -> int:
                 errors.append(f"data/mekanlar-haritasi.json [{pid}]: geçersiz lat: {lat!r}")
             if not isinstance(lon, (int, float)) or not (15 <= lon <= 45):
                 errors.append(f"data/mekanlar-haritasi.json [{pid}]: geçersiz lon: {lon!r}")
-            doc_path = place.get("doc_path")
-            if doc_path and not (ROOT / doc_path).exists():
-                errors.append(f"data/mekanlar-haritasi.json [{pid}]: doc_path bulunamadı: {doc_path}")
-            rel_ids = place.get("related_ids")
-            if isinstance(rel_ids, list):
-                pending_related_checks.append(("data/mekanlar-haritasi.json", str(pid), rel_ids))
 
+        seen_routes: set[tuple[str, str]] = set()
         for idx, rt in enumerate(routes):
             src = rt.get("source")
             tgt = rt.get("target")
@@ -397,10 +485,44 @@ def main() -> int:
                 errors.append(f"data/mekanlar-haritasi.json route[{idx}]: tanımsız target: {tgt!r}")
             if src == tgt:
                 errors.append(f"data/mekanlar-haritasi.json route[{idx}]: self-loop tespit edildi ({src}).")
+            pair = (src, tgt)
+            if pair in seen_routes:
+                errors.append(f"data/mekanlar-haritasi.json route[{idx}]: yinelenen güzergâh {pair}.")
+            seen_routes.add(pair)
             if rt.get("epistemic_tier") not in VALID_TIERS:
                 errors.append(f"data/mekanlar-haritasi.json route[{idx}]: geçersiz epistemic_tier.")
             if not isinstance(rt.get("label"), str) or not rt["label"].strip():
                 errors.append(f"data/mekanlar-haritasi.json route[{idx}]: 'label' boş.")
+
+    # Kaynakça
+    kay = load_json("data/kaynakca.json")
+    if isinstance(kay, dict):
+        entries = kay.get("entries", [])
+        dataset_counts["kaynakca"] = len(entries)
+        kay_cat_ids = {c.get("id") for c in kay.get("categories", []) if isinstance(c, dict)}
+        seen_bib_keys: set[str] = set()
+        for entry in entries:
+            validate_entry_base(
+                entry, "data/kaynakca.json", seen_ids, tier_counts, pending_related_checks, errors
+            )
+            eid = entry.get("id")
+            cat = entry.get("category")
+            if cat not in VALID_KAYNAKCA_CATEGORIES or cat not in kay_cat_ids:
+                errors.append(f"data/kaynakca.json [{eid}]: geçersiz category: {cat!r}")
+            stype = entry.get("source_type")
+            if stype not in VALID_SOURCE_TYPES:
+                errors.append(f"data/kaynakca.json [{eid}]: geçersiz source_type: {stype!r}")
+            for req in ("author", "work", "year", "language", "summary"):
+                if not isinstance(entry.get(req), str) or not entry[req].strip():
+                    errors.append(f"data/kaynakca.json [{eid}]: '{req}' boş veya eksik.")
+            bkey = entry.get("bibtex_key")
+            if bkey is not None:
+                if not isinstance(bkey, str) or not bkey.strip():
+                    errors.append(f"data/kaynakca.json [{eid}]: geçersiz bibtex_key.")
+                elif bkey in seen_bib_keys:
+                    errors.append(f"data/kaynakca.json [{eid}]: yinelenen bibtex_key: {bkey!r}")
+                else:
+                    seen_bib_keys.add(bkey)
 
     # Cross-reference check for all related_ids
     for src_file, owner_id, rel_ids in pending_related_checks:
@@ -453,23 +575,35 @@ def main() -> int:
                         f"{md_path.relative_to(ROOT)}:{lineno}: kırık başlık çapası -> {raw_target}"
                     )
 
-    # 5. Verify site/data-bundle.js sync
+    # 5. Ensure GitHub Pages-published site files contain no broken ../ links
+    for site_rel in ("site/index.html", "site/app.js"):
+        site_file = ROOT / site_rel
+        if site_file.exists():
+            content = site_file.read_text(encoding="utf-8")
+            if 'href="../' in content or "`../${" in content or "'../" in content:
+                errors.append(
+                    f"{site_rel}: GitHub Pages'te 404 verecek göreli '../' bağlantısı tespit edildi."
+                )
+
+    # 6. Verify site/data-bundle.js sync
+    belge_count = 0
     try:
         sys.path.insert(0, str(ROOT / "scripts"))
         import build_site_data  # type: ignore
 
+        belge_count = len(build_site_data.collect_markdown_docs())
         bundle_path = ROOT / "site" / "data-bundle.js"
         if bundle_path.exists():
             expected = build_site_data.build_bundle_content()
             actual = bundle_path.read_text(encoding="utf-8")
             if actual != expected:
-                errors.append("site/data-bundle.js data/*.json ile güncel değil.")
+                errors.append("site/data-bundle.js data/*.json ve belgelerle güncel değil.")
     except Exception as exc:
         errors.append(f"site/data-bundle.js senkronizasyon kontrolü başarısız: {exc}")
 
     # Report
     print("=== Hacı Bayram-ı Veli Arşiv Doğrulama Raporu ===")
-    print(f"Markdown dosyası: {len(md_files)} | Denetlenen yerel bağlantı/çapa: {checked_links}")
+    print(f"Markdown dosyası: {len(md_files)} (paketlenmiş inceleme: {belge_count}) | Denetlenen yerel bağlantı/çapa: {checked_links}")
     print(
         "Veri kayıtları: "
         f"kronoloji={dataset_counts.get('kronoloji', 0)}, "
@@ -479,7 +613,8 @@ def main() -> int:
         f"şiirler={dataset_counts.get('siirler', 0)}, "
         f"kavramlar={dataset_counts.get('kavramlar', 0)}, "
         f"mekânlar={dataset_counts.get('mekanlar', 0)}, "
-        f"güzergâhlar={dataset_counts.get('guzergahlar', 0)}"
+        f"güzergâhlar={dataset_counts.get('guzergahlar', 0)}, "
+        f"kaynakça={dataset_counts.get('kaynakca', 0)}"
     )
     print(
         "Epistemik dağılım: "
@@ -492,7 +627,7 @@ def main() -> int:
             print(f"  - {err}")
         return 1
 
-    print("\n[TAMAM] Tüm şema, bütünlük, bağlantı, çapa ve paket kontrolleri başarıyla geçti.")
+    print("\n[TAMAM] Tüm şema, DAG, bütünlük, bağlantı, çapa, Pages ve paket kontrolleri başarıyla geçti.")
     return 0
 
 

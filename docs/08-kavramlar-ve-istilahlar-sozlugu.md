@@ -37,6 +37,12 @@ Ankara keçisi tiftiğinden dokunan ve 15.–17. yüzyıllarda uluslararası paz
 ### Fütüvvet ve Ahîlik (`T4-ANALIZ`)
 Anadolu şehirlerinde esnaf ve zanaatkârları mesleki kalite, cömertlik, misafirperverlik ve ahlaki denetim etrafında örgütleyen kurumsal yapı. 1354 öncesinde uzun süre Ahi yönetiminde kalan Ankara'da Hacı Bayram-ı Veli, Ahîlik etiği ile Bayramiyye irfanını bütünleştirmiştir.
 
+### Aktif Tevekkül ve İsyan Ahlâkı (`T4-ANALIZ`)
+Nurettin Topçu'nun hareket felsefesi çerçevesinde yorumladığı çalışma etiği: tembel kaderciliği reddederek üretimi ve zanaatı manevi sorumluluğun merkezine alır. Ayrıntı için [../aydinlar-ve-okumalar/02-cumhuriyet-aydinlari.md](../aydinlar-ve-okumalar/02-cumhuriyet-aydinlari.md).
+
+### Vakıf ve Çırağ / Sandık Dayanışması (`T1-ARSIV`)
+Kolektif üretimden ve zekâttan elde edilen kaynağın bireysel tahakküme değil, öğrencilerin, yoksulların ve yolcuların toplumsal güvenliğine aktarıldığı kurumsal dayanışma fonu. Fuat Bayramoğlu'nun yayımladığı vakfiyeler bu sürekliliği belgeler.
+
 ---
 
 ## 3. Siyaset, Toplum ve Mekân Kavramları
@@ -68,6 +74,12 @@ Roma İmparatoru Augustus'un Tapınağı (*Monumentum Ancyranum*) ile 1427–142
 
 ### Dört Katmanlı Epistemik Doğrulama (`T4-ANALIZ`)
 Bu arşivin metodolojik omurgası olan `T1-ARSIV`, `T2-KRONIK`, `T3-MENKIBE` ve `T4-ANALIZ` katmanlandırması. Ayrıntı için [07-epistemik-metodoloji.md](07-epistemik-metodoloji.md).
+
+### Mâddetü'l-Hayât ve Tohum Kuramı (`T2-KRONIK`)
+Hacı Bayram-ı Veli'nin baş halifesi ve tabip Akşemseddin'in bulaşıcı hastalıkların gözle görülmeyen canlı "tohumlar" yoluyla aktarıldığını ifade eden tıp yaklaşımı. Bayramiyye'nin zahiri ilmi dışlamayan bütüncül epistemolojisinin somut örneğidir. Ayrıntı için [06-halifeler-ve-kultur-ekosistemi.md](06-halifeler-ve-kultur-ekosistemi.md).
+
+### Kişiselleştirilmiş İrşad Pedagojisi (`T4-ANALIZ`)
+Ethem Cebecioğlu'nun öne çıkardığı mizaç temelli eğitim ilkesi: tek tip mürid kalıbı üretmek yerine Akşemseddin'e ilim–devlet, Ömer Sikkînî'ye zanaat–melâmet, Yazıcıoğlu kardeşlere ise Türkçe telif yolunun açılması.
 
 ---
 
